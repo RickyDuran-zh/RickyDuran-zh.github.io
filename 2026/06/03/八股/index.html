@@ -19,16 +19,16 @@
   <meta name="author" content="RickyDuran">
   <meta name="keywords" content="Linux, Life, Coding, Music, Movies, Books">
   
-    <meta name="description" content="概述这是一辑 OS, Coding Language(主要是 C&#x2F;C++)，Linux 驱动和应用相关的八股。可以作为扫盲和拾遗(持续连载中)。 语言(C&#x2F;C++)1 封装、继承、多态的概念？（经纬恒润）封装：把数据和操作数据的函数包在类里，对外只暴露必要接口，隐藏实现细节。好处是降低耦合、提高安全性，比如成员变量私有，只通过 getter&#x2F;setter 访问。 继承">
+    <meta name="description" content="概述 这是一辑 OS，Coding Language(主要是 C&#x2F;C++)，数据结构实现，Linux 驱动和应用相关的八股。可以作为拾遗和复盘(持续连载中)。  语言(C&#x2F;C++)1 封装、继承、多态的概念？（经纬恒润、博世）封装：把数据和操作数据的函数包在类里，对外只暴露必要接口，隐藏实现细节。好处是降低耦合、提高安全性，比如成员变量私有，只通过 getter&#x2F;se">
 <meta property="og:type" content="article">
 <meta property="og:title" content="八股">
 <meta property="og:url" content="http://example.com/2026/06/03/%E5%85%AB%E8%82%A1/index.html">
 <meta property="og:site_name" content="RickyDuran&#39;s Blog">
-<meta property="og:description" content="概述这是一辑 OS, Coding Language(主要是 C&#x2F;C++)，Linux 驱动和应用相关的八股。可以作为扫盲和拾遗(持续连载中)。 语言(C&#x2F;C++)1 封装、继承、多态的概念？（经纬恒润）封装：把数据和操作数据的函数包在类里，对外只暴露必要接口，隐藏实现细节。好处是降低耦合、提高安全性，比如成员变量私有，只通过 getter&#x2F;setter 访问。 继承">
+<meta property="og:description" content="概述 这是一辑 OS，Coding Language(主要是 C&#x2F;C++)，数据结构实现，Linux 驱动和应用相关的八股。可以作为拾遗和复盘(持续连载中)。  语言(C&#x2F;C++)1 封装、继承、多态的概念？（经纬恒润、博世）封装：把数据和操作数据的函数包在类里，对外只暴露必要接口，隐藏实现细节。好处是降低耦合、提高安全性，比如成员变量私有，只通过 getter&#x2F;se">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="http://example.com/img/posts/2026-06-03/cover.png">
 <meta property="article:published_time" content="2026-06-03T12:30:49.000Z">
-<meta property="article:modified_time" content="2026-11-25T14:14:01.598Z">
+<meta property="article:modified_time" content="2026-12-14T14:47:52.145Z">
 <meta property="article:author" content="RickyDuran">
 <meta property="article:tag" content="八股">
 <meta name="twitter:card" content="summary_large_image">
@@ -336,7 +336,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          17k 字
+          18k 字
         
       </span>
     
@@ -347,7 +347,7 @@
         
         
         
-          144 分钟
+          147 分钟
         
       </span>
     
@@ -395,12 +395,15 @@
             
               <div class="markdown-body">
                 
-                <h2 id="概述"><a href="#概述" class="headerlink" title="概述"></a>概述</h2><p>这是一辑 OS, Coding Language(主要是 C&#x2F;C++)，Linux 驱动和应用相关的八股。可以作为扫盲和拾遗(持续连载中)。</p>
-<h2 id="语言-C-C"><a href="#语言-C-C" class="headerlink" title="语言(C&#x2F;C++)"></a>语言(C&#x2F;C++)</h2><h3 id="1-封装、继承、多态的概念？（经纬恒润）"><a href="#1-封装、继承、多态的概念？（经纬恒润）" class="headerlink" title="1 封装、继承、多态的概念？（经纬恒润）"></a>1 封装、继承、多态的概念？（经纬恒润）</h3><p><em>封装：把数据和操作数据的函数包在类里，对外只暴露必要接口，隐藏实现细节。好处是降低耦合、提高安全性，比如成员变量私有，只通过 getter&#x2F;setter 访问。</em></p>
+                <h2 id="概述"><a href="#概述" class="headerlink" title="概述"></a>概述</h2><blockquote>
+<p>这是一辑 OS，Coding Language(主要是 C&#x2F;C++)，数据结构实现，Linux 驱动和应用相关的八股。可以作为拾遗和复盘(持续连载中)。</p>
+</blockquote>
+<h2 id="语言-C-C"><a href="#语言-C-C" class="headerlink" title="语言(C&#x2F;C++)"></a>语言(C&#x2F;C++)</h2><h3 id="1-封装、继承、多态的概念？（经纬恒润、博世）"><a href="#1-封装、继承、多态的概念？（经纬恒润、博世）" class="headerlink" title="1 封装、继承、多态的概念？（经纬恒润、博世）"></a>1 封装、继承、多态的概念？（经纬恒润、博世）</h3><p><em>封装：把数据和操作数据的函数包在类里，对外只暴露必要接口，隐藏实现细节。好处是降低耦合、提高安全性，比如成员变量私有，只通过 getter&#x2F;setter 访问。</em></p>
 <p><em>继承：子类复用父类的属性和方法，实现代码复用和层次化设计。比如 Derived : public Base，子类自动拥有父类能力，还能扩展自己的。</em></p>
-<p><em>多态：同一个接口根据对象的实际类型执行不同的实现。父类指针指向子类对象时，调用虚函数会执行子类的版本，运行时的动态绑定。</em></p>
-<h3 id="2-虚函数的实现和底层机制？（经纬恒润）"><a href="#2-虚函数的实现和底层机制？（经纬恒润）" class="headerlink" title="2 虚函数的实现和底层机制？（经纬恒润）"></a>2 虚函数的实现和底层机制？（经纬恒润）</h3><p><em>每个含有虚函数的类，编译器都会为它生成一张虚函数表(vtable，本质上是一个函数指针数组，放在 .rodata 只读数据段);在每个该类的对象里，会隐式插入一个虚表的指针(vptr)指向这张表(头部插入)。调用虚函数时，通过 vptr 找到 vtable，再取对应函数地址调用，这就是动态绑定。</em></p>
-<h3 id="3-map-unordered-map-怎么解决哈希冲突？（经纬恒润）"><a href="#3-map-unordered-map-怎么解决哈希冲突？（经纬恒润）" class="headerlink" title="3 map &#x2F; unordered_map + 怎么解决哈希冲突？（经纬恒润）"></a>3 map &#x2F; unordered_map + 怎么解决哈希冲突？（经纬恒润）</h3><p><em>map 底层是红黑树(平衡二叉搜索树)，有序，增筛改查都是 O(logn)级别，内存开销较小。适用于需要有序遍历的场景。</em></p>
+<p><em>多态：C++ 中的多态可以分为编译期多态和运行期多态。编译器多态包括函数重载、运算符重载和模板。运行期多态主要通过虚函数实现。同一个接口根据对象的实际类型执行不同的实现。父类指针指向子类对象时，调用虚函数会执行子类的版本，运行时的动态绑定。(多态很重要 因为直接牵扯到虚函数 可能问及关于虚函数底层的实现原理？)</em></p>
+<h3 id="2-函数重载为什么可以实现静态多态-编译期多态？运算符重载的原理？（博世）"><a href="#2-函数重载为什么可以实现静态多态-编译期多态？运算符重载的原理？（博世）" class="headerlink" title="2 函数重载为什么可以实现静态多态-编译期多态？运算符重载的原理？（博世）"></a>2 函数重载为什么可以实现静态多态-编译期多态？运算符重载的原理？（博世）</h3><p><em>函数重载允许同名函数拥有不同参数列表，编译器在编译期根据调用点的实参类型完成重载决议(Overload Resolution)，静态地唯一确定目标函数并生成直接调用指令，在运行前行为就已经确定，属于编译器多态。编译器会把函数名和参数类型编码成唯一的符号名，使得同名不同参的函数在二进制层面是不同的符号，可以共存并正确链接，这个过程称为名称修饰(Name Mangling)。运算符重载本质上就是函数重载地一种语法糖。</em></p>
+<h3 id="3-虚函数的实现和底层机制？（经纬恒润、博世）"><a href="#3-虚函数的实现和底层机制？（经纬恒润、博世）" class="headerlink" title="3 虚函数的实现和底层机制？（经纬恒润、博世）"></a>3 虚函数的实现和底层机制？（经纬恒润、博世）</h3><p><em>每个含有虚函数的类，编译器都会为它生成一张虚函数表(vtable，本质上是一个函数指针数组，放在 .rodata 只读数据段);在每个该类的对象里，会隐式插入一个虚表的指针(vptr)指向这张表(头部插入)。调用虚函数时，通过 vptr 找到 vtable，再取对应函数地址调用，这就是动态绑定。当然这也意味着虚函数带来了更多的开销，虚表和虚表指针占用更多内存，另外运行期间多次跳转调用多次内存访问带来了更多性能上的开销。</em></p>
+<h2 id="数据结构实现"><a href="#数据结构实现" class="headerlink" title="数据结构实现"></a>数据结构实现</h2><h3 id="1-map-unordered-map-怎么解决哈希冲突？（经纬恒润）"><a href="#1-map-unordered-map-怎么解决哈希冲突？（经纬恒润）" class="headerlink" title="1 map &#x2F; unordered_map + 怎么解决哈希冲突？（经纬恒润）"></a>1 map &#x2F; unordered_map + 怎么解决哈希冲突？（经纬恒润）</h3><p><em>map 底层是红黑树(平衡二叉搜索树)，有序，增筛改查都是 O(logn)级别，内存开销较小。适用于需要有序遍历的场景。</em></p>
 <p><em>unordered_map 底层是哈希表(数组 + 链表&#x2F;红黑树)，无序，增筛改查平均 O(1) 最坏 O(n)，内存开销较大(桶数组+链表指针)。适用于只做快速查找不关心顺序的场景。</em></p>
 <p><em>哈希冲突：两个不同的 key，经过哈希函数计算出了同一个桶下标。链地址法：每个桶挂一个链表，冲突的 key 塞进同一个链表。实现简单，但链表长时会退化成 O(n)。负载因子(元素数 &#x2F; 桶数)可 &gt; 1。开放定址法：冲突时按照某种探测序列找下一个空槽。线性探测，二次探测，双重哈希。</em></p>
 <h2 id="Linux-系统编程"><a href="#Linux-系统编程" class="headerlink" title="Linux 系统编程"></a>Linux 系统编程</h2><h3 id="1-kill、kill-9"><a href="#1-kill、kill-9" class="headerlink" title="1 kill、kill-9"></a>1 kill、kill-9</h3><p><em>kill <PID> 给指定 PID 发信号，默认发 SIGTERM(15)，表示请求进程正常退出，进程可以捕获并进行清理。killall <name> 表示按进程名杀。pkill <pattern> 表示按模式匹配。kill -9 发 SIGKILL(9) 表示直接处死，进程无法捕获、无法忽略，由内核直接终止。</em></p>
