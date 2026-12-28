@@ -1,36 +1,57 @@
-/**
- * 导航栏滚动样式切换
- * 页面滚动超过 50px 后，导航栏背景变为不透明白色 + 阴影
- */
-(function() {
+(() => {
   'use strict';
-
-  var navbar = document.querySelector('.navbar');
-  if (!navbar) return;
-
-  var SCROLL_THRESHOLD = 50;
-
-  function updateNavbar() {
-    if (window.scrollY > SCROLL_THRESHOLD) {
-      navbar.classList.add('navbar-scrolled');
-    } else {
-      navbar.classList.remove('navbar-scrolled');
-    }
+  const nav = document.querySelector('#site-nav');
+  if (!nav) return;
+  const menu = document.querySelector('#open-nav');
+  const toggle = document.querySelector('#color-toggle-btn');
+  const search = document.querySelector('#search-btn');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const art = document.querySelector('.home-page .mast-art');
+  function open(value) {
+    menu.setAttribute('aria-expanded', String(value));
+    nav.classList.toggle('open', value);
   }
-
-  // 节流处理
-  var ticking = false;
-  function onScroll() {
-    if (!ticking) {
-      requestAnimationFrame(function() {
-        updateNavbar();
-        ticking = false;
-      });
-      ticking = true;
+  document.addEventListener('click', e => open(menu.contains(e.target) && !nav.classList.contains('open')));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') open(false);
+    if (search && (e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      if (!document.querySelector('.modal.show')) search.click();
+      else document.getElementById('local-search-input').focus();
     }
+  });
+  if (document.startViewTransition) {
+    toggle.addEventListener('click', e => {
+      if (!e.isTrusted || motion.matches) return;
+      e.stopImmediatePropagation();
+      const box = toggle.getBoundingClientRect();
+      const style = document.documentElement.style;
+      style.setProperty('--x', box.left + box.width/2 + 'px');
+      style.setProperty('--y', box.top + box.height/2 + 'px');
+      document.startViewTransition(() => toggle.click());
+    }, true);
   }
-
-  window.addEventListener('scroll', onScroll, { passive: true });
-  // 初始检查
-  updateNavbar();
+  let previous = scrollY, pending = false;
+  function paint() {
+    const y = Math.max(0, scrollY);
+    nav.classList.toggle('scrolled', y > 24);
+    if (Math.abs(y - previous) > 6 || y < 90) {
+      nav.classList.toggle('away', y > 100 && y > previous);
+      previous = y;
+    }
+    if (art && !motion.matches && innerWidth > 780 && y < 700) {
+      art.style.transform = 'translateY(' + y * .13 + 'px)';
+    }
+    pending = false;
+  }
+  paint();
+  window.addEventListener('scroll', () => {
+    if (!pending) requestAnimationFrame(paint);
+    pending = true;
+  }, { passive:true });
+  window.addEventListener('resize', () => {
+    open(false);
+    if (art) art.style.transform = '';
+    paint();
+  });
 })();

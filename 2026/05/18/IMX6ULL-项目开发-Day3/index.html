@@ -1,8 +1,6 @@
 
-
 <!DOCTYPE html>
-<html lang="zh-CN" data-default-color-scheme=auto>
-
+<html lang="zh-CN" data-default-color-scheme="auto">
 
 
 <head><!-- hexo injector head_begin start --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><!-- hexo injector head_begin end -->
@@ -22,18 +20,18 @@
     <meta name="description" content="概述 EdgeGuard-6ULL Sensor_hubd 进行周期采集 + 状态判断。LED 显示系统状态；Buzzer 执行警告；Key 清除告警或切换状态。Systemd 管理开机自启动将 Sensor_hubd 设置为守护进程。  一、Sensor_hubd 实现周期性读取传感器数据，根据阈值判断状态。正常状态：LED 绿灯，蜂鸣器关闭光照(als)异常&#x2F;接近异常(ps)：LED">
 <meta property="og:type" content="article">
 <meta property="og:title" content="IMX6ULL-项目开发-Day3">
-<meta property="og:url" content="http://example.com/2026/05/18/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day3/index.html">
+<meta property="og:url" content="https://rickyduran-zh.github.io/2026/05/18/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day3/index.html">
 <meta property="og:site_name" content="RickyDuran&#39;s Blog">
 <meta property="og:description" content="概述 EdgeGuard-6ULL Sensor_hubd 进行周期采集 + 状态判断。LED 显示系统状态；Buzzer 执行警告；Key 清除告警或切换状态。Systemd 管理开机自启动将 Sensor_hubd 设置为守护进程。  一、Sensor_hubd 实现周期性读取传感器数据，根据阈值判断状态。正常状态：LED 绿灯，蜂鸣器关闭光照(als)异常&#x2F;接近异常(ps)：LED">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="http://example.com/img/posts/shared/imx6ull.png">
+<meta property="og:image" content="https://rickyduran-zh.github.io/img/posts/shared/imx6ull.png">
 <meta property="article:published_time" content="2026-05-18T02:10:38.000Z">
 <meta property="article:modified_time" content="2026-09-08T08:26:36.880Z">
 <meta property="article:author" content="RickyDuran">
 <meta property="article:tag" content="技术">
 <meta property="article:tag" content="项目开发">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="http://example.com/img/posts/shared/imx6ull.png">
+<meta name="twitter:image" content="https://rickyduran-zh.github.io/img/posts/shared/imx6ull.png">
   
   
   
@@ -76,14 +74,16 @@
 <link rel="stylesheet" href="/fonts/jetbrains-mono/400.css">
 <link rel="stylesheet" href="/fonts/jetbrains-mono/400-italic.css">
 <link rel="stylesheet" href="/fonts/jetbrains-mono/700.css">
-<link rel="stylesheet" href="/css/custom.css?v=20260918-03.css">
+<link rel="stylesheet" href="/css/custom.css">
+<link rel="stylesheet" href="/css/journal.css">
+<link rel="stylesheet" href="/css/reading.css">
 
 
 
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"example.com","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":true,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"rickyduran-zh.github.io","root":"/","version":"1.9.9","typing":{"enable":false,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":false,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":false,"default":"TEXT"},"copy_btn":false,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":false,"loading_img":"/img/loading.gif","onlypost":true,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -98,228 +98,46 @@
   
 <meta name="generator" content="Hexo 8.1.1"></head>
 
-
-<body>
+<body class="reading-page">
   
-
   <header>
-    
-
-<div class="header-inner" style="height: 70vh;">
-  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
-  <div class="container">
-    <a class="navbar-brand" href="/">
-      <strong>RickyDuran&#39;s Blog</strong>
+<nav id="site-nav" aria-label="主导航">
+  <div class="nav-inner">
+    <a class="wordmark" href="/">
+      <img width="30" height="30" src="/img/site/favicon-32x32.png" alt="">RickyDuran<span>.</span>
     </a>
-
-    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
-            data-target="#navbarSupportedContent"
-            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <div class="animated-icon"><span></span><span></span><span></span></div>
-    </button>
-
-    <!-- Collapsible content (desktop) -->
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ml-auto text-center">
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/" target="_self">
-                <i class="fa-solid fa-house"></i>
-                <span>首页</span>
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/archives/" target="_self">
-                <i class="fa-solid fa-box-archive"></i>
-                <span>归档</span>
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/categories/" target="_self">
-                <i class="fa-solid fa-layer-group"></i>
-                <span>分类</span>
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/tags/" target="_self">
-                <i class="fa-solid fa-tags"></i>
-                <span>标签</span>
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/about/" target="_self">
-                <i class="fa-solid fa-circle-user"></i>
-                <span>关于</span>
-              </a>
-            </li>
-          
-        
-        
-          <li class="nav-item" id="search-btn">
-            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
-              <i class="iconfont icon-search"></i>
-            </a>
-          </li>
-          
-        
-        
-          <li class="nav-item" id="color-toggle-btn">
-            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
-              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
-            </a>
-          </li>
-        
-      </ul>
+    <div id="nav-links">
+      
+        <a href="/" >首页</a>
+      
+        <a href="/projects/" >项目</a>
+      
+        <a href="/archives/" >归档</a>
+      
+        <a href="/categories/" >分类</a>
+      
+        <a href="/tags/" >标签</a>
+      
+        <a href="/about/" >关于</a>
+      
     </div>
+    
+      <button id="search-btn" type="button" aria-label="搜索文章" title="搜索文章 (Ctrl / ⌘ + K)" data-toggle="modal" data-target="#modalSearch">
+        <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5 5"/></svg>
+      </button>
+    
+    <button id="color-toggle-btn" type="button" aria-label="切换明暗主题"><i class="iconfont icon-dark" id="color-toggle-icon"></i></button>
+    <button id="open-nav" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="菜单">
+      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
   </div>
 </nav>
 
-<!-- Mobile grid menu overlay -->
-<div id="mobile-grid-menu" class="d-lg-none">
-  <div class="mobile-grid-menu-inner">
-    <div class="container">
-      <div class="row">
-        
-          
-          
-          
-          
-            <div class="col-4 mobile-grid-cell">
-              <a href="/" target="_self">
-                <div class="mobile-grid-item">
-                  <i class="fa-solid fa-house"></i>
-                  <span>首页</span>
-                </div>
-              </a>
-            </div>
-          
-        
-          
-          
-          
-          
-            <div class="col-4 mobile-grid-cell">
-              <a href="/archives/" target="_self">
-                <div class="mobile-grid-item">
-                  <i class="fa-solid fa-box-archive"></i>
-                  <span>归档</span>
-                </div>
-              </a>
-            </div>
-          
-        
-          
-          
-          
-          
-            <div class="col-4 mobile-grid-cell">
-              <a href="/categories/" target="_self">
-                <div class="mobile-grid-item">
-                  <i class="fa-solid fa-layer-group"></i>
-                  <span>分类</span>
-                </div>
-              </a>
-            </div>
-          
-        
-          
-          
-          
-          
-            <div class="col-4 mobile-grid-cell">
-              <a href="/tags/" target="_self">
-                <div class="mobile-grid-item">
-                  <i class="fa-solid fa-tags"></i>
-                  <span>标签</span>
-                </div>
-              </a>
-            </div>
-          
-        
-          
-          
-          
-          
-            <div class="col-4 mobile-grid-cell">
-              <a href="/about/" target="_self">
-                <div class="mobile-grid-item">
-                  <i class="fa-solid fa-circle-user"></i>
-                  <span>关于</span>
-                </div>
-              </a>
-            </div>
-          
-        
-        
-          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
-            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
-              <div class="mobile-grid-item">
-                <i class="iconfont icon-search"></i>
-                <span>搜索</span>
-              </div>
-            </a>
-          </div>
-        
-        
-          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
-               data-label-light="开灯"
-               data-label-dark="关灯">
-            <a href="javascript:;" aria-label="Color Toggle">
-              <div class="mobile-grid-item">
-                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
-                <span id="mobile-color-toggle-label">关灯</span>
-              </div>
-            </a>
-          </div>
-        
-      </div>
-    </div>
-  </div>
-</div>
-
-  
-
-<div id="banner" class="banner" parallax=true
-     style="background: url('/img/posts/shared/imx6ull.png') no-repeat center center; background-size: cover;">
-  <div class="full-bg-img">
-    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
-      <div class="banner-text text-center fade-in-up">
-        <div class="h2">
-          
-            <span id="subtitle" data-typed-text="IMX6ULL-项目开发-Day3"></span>
-          
-        </div>
-
-        
-          
+  <div class="story-heading">
+    <div>
+      <div class="kicker"><a href="/categories/IMX6ULL/">IMX6ULL</a> </div>
+      <h1>IMX6ULL-项目开发-Day3</h1>
+      <div class="story-meta">
   <div class="mt-3">
     
     
@@ -348,7 +166,7 @@
         
         
         
-          18 分钟
+          5 分钟
         
       </span>
     
@@ -357,25 +175,12 @@
     
   </div>
 
-
-        
-      </div>
-
-      
-        <div class="scroll-down-bar">
-          <i class="iconfont icon-arrowdown"></i>
-        </div>
-      
+</div>
     </div>
+    <img class="story-cover" src="/img/responsive/cf3170b0312dfbb9-755.webp" fetchpriority="high" alt="">
   </div>
-</div>
 
-
-
-</div>
-
-  </header>
-
+</header>
   <main>
     
       
@@ -418,6 +223,12 @@
             <hr/>
             <div>
               
+
+<details class="series"><summary>EdgeGuard · 第 3 / 8 篇</summary>
+  <ol><li><a href="/2026/05/09/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day1/" >IMX6ULL-项目开发-Day1</a></li><li><a href="/2026/05/13/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day2/" >IMX6ULL-项目开发-Day2</a></li><li><a href="/2026/05/18/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day3/" aria-current="page">IMX6ULL-项目开发-Day3</a></li><li><a href="/2026/05/20/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day4/" >IMX6ULL-项目开发-Day4</a></li><li><a href="/2026/05/23/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day5/" >IMX6ULL-项目开发-Day5</a></li><li><a href="/2026/05/27/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day6/" >IMX6ULL-项目开发-Day6</a></li><li><a href="/2026/06/13/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day7/" >IMX6ULL-项目开发-Day7</a></li><li><a href="/2026/06/26/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day8/" >IMX6ULL-项目开发-Day8</a></li></ol>
+</details>
+
+
 <div
   id="blog-like-config"
   data-post-id="post-20260518-ac5362f8bc"
@@ -470,7 +281,7 @@
   <div class="license-box my-3">
     <div class="license-title">
       <div>IMX6ULL-项目开发-Day3</div>
-      <div>http://example.com/2026/05/18/IMX6ULL-项目开发-Day3/</div>
+      <div>https://rickyduran-zh.github.io/2026/05/18/IMX6ULL-项目开发-Day3/</div>
     </div>
     <div class="license-meta">
       
@@ -586,179 +397,16 @@
     </div>
 
     <div class="side-col d-none d-lg-block col-lg-2">
-      
-
-<div class="widget-panel widget-panel--post" id="post-widget-panel">
-  <div class="widget-panel-inner">
-    <div class="widget-card widget-profile">
-      <span class="widget-avatar-shell">
-        <img
-          class="widget-avatar"
-          src="/img/site/avatar.png"
-          alt="avatar"
-          onerror="this.style.display='none'"
-        />
-      </span>
-      <div class="widget-profile-info">
-        <p class="widget-name">RickyDuran</p>
-        <p class="widget-bio">To know yourself.</p>
-      </div>
-
-      <div class="widget-profile-stats">
-        <a href="/archives" class="widget-stat-item">
-          <span class="widget-stat-num">42</span>
-          <span class="widget-stat-label">文章</span>
-        </a>
-        <span class="widget-stat-divider"></span>
-        <a href="/tags" class="widget-stat-item">
-          <span class="widget-stat-num">11</span>
-          <span class="widget-stat-label">标签</span>
-        </a>
-        <span class="widget-stat-divider"></span>
-        <a href="/categories" class="widget-stat-item">
-          <span class="widget-stat-num">18</span>
-          <span class="widget-stat-label">分类</span>
-        </a>
-      </div>
-
-      <a href="https://github.com/RickyDuran-zh" target="_blank" rel="noopener" class="widget-follow-btn">
-        <i class="fa-brands fa-github"></i> Follow Me
-      </a>
-
-      
-      <div class="widget-social">
-        
-          
-            <a href="https://github.com/RickyDuran-zh" title="GitHub" target="_blank" rel="noopener" class="widget-social-link">
-              <i class="fa-brands fa-github"></i>
-            </a>
-          
-        
-      </div>
-      
-    </div>
-
-    <div class="widget-card widget-announcement">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-bullhorn widget-announce-icon" aria-hidden="true"></i> 公告
-      </h4>
-      <div class="widget-announcement-text">
-        转码 or 读博 or 出道？不定期碎碎念 (`・ω・´)
-      </div>
-    </div>
-
-    <div id="toc">
-  <p class="toc-header">
-    <i class="iconfont icon-list"></i>
-    <span>目录</span>
-  </p>
-  <div class="toc-body" id="toc-body"></div>
-</div>
-
-
-
-
-    <div class="widget-card widget-recent-posts">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-newspaper"></i> 最新文章
-      </h4>
-      <ul class="widget-list widget-recent-list">
-        
-        
-          <li>
-            <a href="/2026/11/25/%E9%95%9C%E5%83%8F%E6%9E%84%E5%BB%BA%E4%B8%8E%E9%83%A8%E5%B1%9E/" title="镜像构建与部属" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover1.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">镜像构建与部属</span>
-                <span class="widget-post-date">11-25</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/11/20/System-Call-mmap/" title="System Call: mmap" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/0.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">System Call: mmap</span>
-                <span class="widget-post-date">11-20</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/11/20/MCU-RTOS%20%E5%AD%A6%E4%B9%A0/" title="MCU + RTOS 学习" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">MCU + RTOS 学习</span>
-                <span class="widget-post-date">11-20</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/11/07/%E5%86%85%E6%A0%B8%E6%9C%BA%E5%88%B6%E8%A7%A3%E6%9E%90-%E9%94%81/" title="内核机制解析-锁" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover3.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">内核机制解析-锁</span>
-                <span class="widget-post-date">11-07</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/10/28/%E7%BD%91%E7%BB%9C%E5%85%B1%E4%BA%ABssh%E5%BC%80%E5%8F%91%E6%9D%BF/" title="网络共享ssh开发板 + vnc 远程桌面" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-10-28/0.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">网络共享ssh开发板 + vnc 远程桌面</span>
-                <span class="widget-post-date">10-28</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/10/14/Linux-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/" title="Linux 常用命令" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover2.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">Linux 常用命令</span>
-                <span class="widget-post-date">10-14</span>
-              </span>
-            </a>
-          </li>
-        
-      </ul>
-    </div>
+      <aside class="reader-rail" aria-label="阅读导航">
+  <div class="rail-heading">文章目录 <output id="percentage">0%</output></div>
+  <nav id="chapters" aria-label="章节列表"></nav>
+  <div class="reader-tools">
+    <button type="button" data-reader="focus" aria-pressed="false">专注阅读</button>
+    <button type="button" data-reader="font" aria-pressed="false">文楷</button>
+    <button type="button" data-reader="smaller" aria-label="减小字号">A−</button>
+    <button type="button" data-reader="larger" aria-label="增大字号">A+</button>
   </div>
-</div>
+</aside>
 
     </div>
   </div>
@@ -772,9 +420,6 @@
 
 
 
-  
-
-
 
   
 
@@ -793,15 +438,10 @@
 
 
     
-
     
-      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
-        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
-      </a>
+      <a id="scroll-top-button" aria-label="返回顶部" href="#" role="button">↑</a>
     
-
-    
-      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+    <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
      aria-hidden="true">
   <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
     <div class="modal-content">
@@ -822,13 +462,8 @@
   </div>
 </div>
 
-    
-
-    
   </main>
-
-  <footer>
-    <div class="footer-inner">
+  <footer><div class="footer-inner">
   
     <div class="footer-content">
        <span>&copy; RickyDuran&rsquo;s Blog</span> 
@@ -837,22 +472,8 @@
   
   
 </div>
-
-  </footer>
-
-  <!-- Scripts -->
+</footer>
   
-  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
-  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
-
-  <script>
-    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
-    NProgress.start()
-    window.addEventListener('load', function() {
-      NProgress.done();
-    })
-  </script>
-
 
 <script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
 <script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
@@ -860,140 +481,10 @@
 <script  src="/js/plugins.js" ></script>
 
 
-  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
-  <script>
-    (function (window, document) {
-      var typing = Fluid.plugins.typing;
-      var subtitle = document.getElementById('subtitle');
-      if (!subtitle || !typing) {
-        return;
-      }
-      var text = subtitle.getAttribute('data-typed-text');
-      
-        typing(text);
-      
-    })(window, document);
-  </script>
 
 
 
 
-  
-    
-      <script  src="/js/img-lazyload.js" ></script>
-    
-  
-
-
-
-
-  
-<script>
-  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.20.1/tocbot.min.js', function() {
-    var toc = jQuery('#toc');
-    if (toc.length === 0 || !window.tocbot) { return; }
-    var boardCtn = jQuery('#board-ctn');
-    var boardTop = boardCtn.offset().top;
-
-    function isExpandAllEnabled() {
-      return CONFIG.toc && CONFIG.toc.expand_all === true;
-    }
-    function expandAllToc() {
-      if (!isExpandAllEnabled()) { return; }
-      jQuery('#toc-body .tocbot-is-collapsed').removeClass('tocbot-is-collapsed');
-    }
-    function updateTocToggle($li, $childList) {
-      var $toggle = $li.children('.toc-toggle');
-      if ($toggle.length === 0) { return; }
-      var collapsed = $childList.hasClass('tocbot-is-collapsed');
-      $toggle
-        .toggleClass('toc-toggle-collapsed', collapsed)
-        .toggleClass('toc-toggle-expanded', !collapsed);
-    }
-    function bindTocToggle() {
-      if (!isExpandAllEnabled()) { return; }
-      jQuery('#toc-body .toc-list-item').each(function() {
-        var $li = jQuery(this);
-        var $childList = $li.children('ol');
-        if ($childList.length === 0) {
-          if ($li.children('.toc-toggle').length === 0) {
-            $li.prepend('<span class="toc-toggle toc-toggle-placeholder" aria-hidden="true">›</span>');
-          }
-          return;
-        }
-
-        if ($li.children('.toc-toggle').length === 0) {
-          $li.prepend('<span class="toc-toggle toc-toggle-expanded" aria-hidden="true">›</span>');
-        }
-        updateTocToggle($li, $childList);
-      });
-      jQuery('#toc-body').off('click.tocToggle').on('click.tocToggle', '.toc-toggle', function(e) {
-        e.preventDefault();
-        e.stopPropagation();
-        var $li = jQuery(this).parent('.toc-list-item');
-        var $childList = $li.children('ol');
-        if ($childList.length === 0) { return; }
-        $childList.toggleClass('tocbot-is-collapsed');
-        updateTocToggle($li, $childList);
-      });
-      if (!window.__tocToggleObserver) {
-        window.__tocToggleObserver = new MutationObserver(function(mutations) {
-          mutations.forEach(function(mutation) {
-            if (mutation.type !== 'attributes' || mutation.attributeName !== 'class') { return; }
-            var $list = jQuery(mutation.target);
-            var $li = $list.parent('.toc-list-item');
-            if ($li.length === 0) { return; }
-            updateTocToggle($li, $list);
-          });
-        });
-        jQuery('#toc-body ol').each(function() {
-          window.__tocToggleObserver.observe(this, { attributes: true });
-        });
-      }
-    }
-    var tocConfig = Object.assign({
-      tocSelector     : '#toc-body',
-      contentSelector : '.markdown-body',
-      linkClass       : 'tocbot-link',
-      activeLinkClass : 'tocbot-active-link',
-      listClass       : 'tocbot-list',
-      isCollapsedClass: 'tocbot-is-collapsed',
-      collapsibleClass: 'tocbot-is-collapsible',
-      scrollSmooth    : true,
-      includeTitleTags: true,
-      headingsOffset  : -boardTop,
-    }, CONFIG.toc);
-    if (isExpandAllEnabled()) {
-      tocConfig.collapseDepth = 6;
-    }
-    window.tocbot.init(tocConfig);
-    if (toc.find('.toc-list-item').length > 0) {
-      toc.css('visibility', 'visible');
-    }
-    expandAllToc();
-    bindTocToggle();
-
-    Fluid.events.registerRefreshCallback(function() {
-      if ('tocbot' in window) {
-        tocbot.refresh();
-        var toc = jQuery('#toc');
-        if (toc.length === 0 || !tocbot) {
-          return;
-        }
-        if (toc.find('.toc-list-item').length > 0) {
-          toc.css('visibility', 'visible');
-        }
-        expandAllToc();
-        bindTocToggle();
-      }
-    });
-  });
-</script>
-
-
-  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
-
-  <script>Fluid.plugins.codeWidget();</script>
 
 
   
@@ -1050,11 +541,8 @@
 
 
   
-<script src="/js/like-button.js"></script>
-<script src="/js/reading-progress.js"></script>
 <script src="/js/navbar-scroll.js"></script>
 <script src="/js/search-modal-fix.js"></script>
-<script src="/js/post-share.js"></script>
 
 
 
@@ -1062,470 +550,13 @@
 <!-- the boot of the theme, keep it at the bottom -->
 <script  src="/js/boot.js" ></script>
 
-
-  <!--
-  首页右侧 Widget 信息面板
-  嵌入页面内部，随页面一起滚动
-  仅在大屏非文章页显示
-
-  卡片顺序:
-    1. 博主信息
-    2. 公告 (编辑公告文字请修改下方 ANNOUNCEMENT 变量)
-    3. 最新文章
-    4. 分类
-    5. 标签云
-    6. 归档
-    7. 网站资讯
-
-  头像/名称/简介/社交链接: 修改 _config.fluid.yml 中 about 段落
--->
-
-<div class="widget-panel" id="widget-panel">
-  <div class="widget-panel-inner">
-
-    <!-- 1. 博主信息卡片 -->
-    <div class="widget-card widget-profile">
-      <span class="widget-avatar-shell">
-        <img
-          class="widget-avatar"
-          src="/img/site/avatar.png"
-          alt="avatar"
-          onerror="this.style.display='none'"
-        />
-      </span>
-      <div class="widget-profile-info">
-        <p class="widget-name">RickyDuran</p>
-        <p class="widget-bio">To know yourself.</p>
-      </div>
-
-      <!-- 文章 / 标签 / 分类 统计 -->
-      <div class="widget-profile-stats">
-        <a href="/archives" class="widget-stat-item">
-          <span class="widget-stat-num">42</span>
-          <span class="widget-stat-label">文章</span>
-        </a>
-        <span class="widget-stat-divider"></span>
-        <a href="/tags" class="widget-stat-item">
-          <span class="widget-stat-num">11</span>
-          <span class="widget-stat-label">标签</span>
-        </a>
-        <span class="widget-stat-divider"></span>
-        <a href="/categories" class="widget-stat-item">
-          <span class="widget-stat-num">18</span>
-          <span class="widget-stat-label">分类</span>
-        </a>
-      </div>
-
-      <!-- Follow Me 按钮 -->
-      <a href="https://github.com/RickyDuran-zh" target="_blank" rel="noopener" class="widget-follow-btn">
-        <i class="fa-brands fa-github"></i> Follow Me
-      </a>
-
-      
-      <div class="widget-social">
-        
-          
-            <a href="https://github.com/RickyDuran-zh" title="GitHub" target="_blank" rel="noopener" class="widget-social-link">
-              <i class="fa-brands fa-github"></i>
-            </a>
-          
-        
-      </div>
-      
-    </div>
-
-    <!-- 2. 公告 -->
-    <div class="widget-card widget-announcement">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-bullhorn widget-announce-icon" aria-hidden="true"></i> 公告
-      </h4>
-      <div class="widget-announcement-text">
-        转码 or 读博 or 出道？不定期碎碎念 (`・ω・´)
-      </div>
-    </div>
-
-    <!-- 3. 最新文章 -->
-    <div class="widget-card widget-recent-posts">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-newspaper"></i> 最新文章
-      </h4>
-      <ul class="widget-list widget-recent-list">
-        
-        
-          <li>
-            <a href="/2026/11/25/%E9%95%9C%E5%83%8F%E6%9E%84%E5%BB%BA%E4%B8%8E%E9%83%A8%E5%B1%9E/" title="镜像构建与部属" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover1.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">镜像构建与部属</span>
-                <span class="widget-post-date">11-25</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/11/20/System-Call-mmap/" title="System Call: mmap" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/0.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">System Call: mmap</span>
-                <span class="widget-post-date">11-20</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/11/20/MCU-RTOS%20%E5%AD%A6%E4%B9%A0/" title="MCU + RTOS 学习" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">MCU + RTOS 学习</span>
-                <span class="widget-post-date">11-20</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/11/07/%E5%86%85%E6%A0%B8%E6%9C%BA%E5%88%B6%E8%A7%A3%E6%9E%90-%E9%94%81/" title="内核机制解析-锁" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover3.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">内核机制解析-锁</span>
-                <span class="widget-post-date">11-07</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/10/28/%E7%BD%91%E7%BB%9C%E5%85%B1%E4%BA%ABssh%E5%BC%80%E5%8F%91%E6%9D%BF/" title="网络共享ssh开发板 + vnc 远程桌面" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-10-28/0.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">网络共享ssh开发板 + vnc 远程桌面</span>
-                <span class="widget-post-date">10-28</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/10/14/Linux-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/" title="Linux 常用命令" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover2.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">Linux 常用命令</span>
-                <span class="widget-post-date">10-14</span>
-              </span>
-            </a>
-          </li>
-        
-      </ul>
-    </div>
-
-    <!-- 4. 分类 -->
+  
     
-    <div class="widget-card widget-categories">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-folder-open"></i> 分类
-      </h4>
-      <ul class="widget-list">
-        
-          <li>
-            <a href="/categories/IMX6ULL/">
-              <span class="widget-cat-name">IMX6ULL</span>
-              <span class="widget-cat-count">11</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/%E5%88%B7%E9%A2%98/">
-              <span class="widget-cat-name">刷题</span>
-              <span class="widget-cat-count">7</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/%E9%9A%8F%E7%AC%94/">
-              <span class="widget-cat-name">随笔</span>
-              <span class="widget-cat-count">5</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/Linux/">
-              <span class="widget-cat-name">Linux</span>
-              <span class="widget-cat-count">4</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/RK3588S2/">
-              <span class="widget-cat-name">RK3588S2</span>
-              <span class="widget-cat-count">4</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/CPP/">
-              <span class="widget-cat-name">CPP</span>
-              <span class="widget-cat-count">3</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/Tools/">
-              <span class="widget-cat-name">Tools</span>
-              <span class="widget-cat-count">2</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/Kernel/">
-              <span class="widget-cat-name">Kernel</span>
-              <span class="widget-cat-count">2</span>
-            </a>
-          </li>
-        
-      </ul>
-    </div>
-    
+<script src="/js/like-button.js"></script>
+<script src="/js/post-share.js"></script>
+<script src="/js/reading-progress.js"></script>
 
-    <!-- 5. 标签云（迷你版） -->
-    
-    <div class="widget-card widget-tags">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-hashtag"></i> 标签
-      </h4>
-      <div class="widget-tag-cloud">
-        
-          <a href="/tags/%E6%8A%80%E6%9C%AF/" class="widget-tag-item" style="font-size: 1.262857142857143rem">
-            #技术
-          </a>
-        
-          <a href="/tags/%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91/" class="widget-tag-item" style="font-size: 1.0057142857142858rem">
-            #项目开发
-          </a>
-        
-          <a href="/tags/%E7%AE%97%E6%B3%95/" class="widget-tag-item" style="font-size: 0.9199999999999999rem">
-            #算法
-          </a>
-        
-          <a href="/tags/%E7%94%9F%E6%B4%BB/" class="widget-tag-item" style="font-size: 0.8628571428571429rem">
-            #生活
-          </a>
-        
-          <a href="/tags/Language-Philosophy/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
-            #Language Philosophy
-          </a>
-        
-          <a href="/tags/Tutorial/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
-            #Tutorial
-          </a>
-        
-          <a href="/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%88%86%E4%BA%AB/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
-            #工作流分享
-          </a>
-        
-          <a href="/tags/%E6%8A%80%E6%9C%AF%E5%AD%A6%E4%B9%A0/" class="widget-tag-item" style="font-size: 0.7771428571428571rem">
-            #技术学习
-          </a>
-        
-          <a href="/tags/%E8%AF%BE%E7%A8%8B%E8%87%AA%E5%AD%A6/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
-            #课程自学
-          </a>
-        
-          <a href="/tags/%E6%8A%80%E6%9C%AF%E8%A7%A3%E6%9E%90/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
-            #技术解析
-          </a>
-        
-          <a href="/tags/%E5%85%AB%E8%82%A1/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
-            #八股
-          </a>
-        
-      </div>
-    </div>
-    
-
-    <!-- 6. 归档 -->
-    <div class="widget-card widget-archives">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-calendar-days"></i> 归档
-      </h4>
-      <ul class="widget-list">
-        
-        
-        
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 11 月</span>
-              <span class="widget-archive-count">4 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 10 月</span>
-              <span class="widget-archive-count">2 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 09 月</span>
-              <span class="widget-archive-count">1 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 08 月</span>
-              <span class="widget-archive-count">5 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 07 月</span>
-              <span class="widget-archive-count">5 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 06 月</span>
-              <span class="widget-archive-count">10 篇</span>
-            </a>
-          </li>
-        
-      </ul>
-      <a href="/archives" class="widget-more-link">
-        查看全部归档 <i class="fa-solid fa-chevron-right"></i>
-      </a>
-    </div>
-
-    <!-- 7. 网站资讯 -->
-    <div class="widget-card widget-site-info">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-chart-pie"></i> 网站资讯
-      </h4>
-      <div class="widget-info-grid">
-        <div class="widget-info-item">
-          <span class="widget-info-value">42</span>
-          <span class="widget-info-label">文章</span>
-        </div>
-        <div class="widget-info-item">
-          <span class="widget-info-value">11</span>
-          <span class="widget-info-label">标签</span>
-        </div>
-        <div class="widget-info-item">
-          <span class="widget-info-value">18</span>
-          <span class="widget-info-label">分类</span>
-        </div>
-        <div class="widget-info-item">
-          <span class="widget-info-value widget-info-running" id="site-running-days">--</span>
-          <span class="widget-info-label">运行天数</span>
-        </div>
-      </div>
-      
-      <div class="widget-info-footer">
-        <span>最后更新：2026-11-25</span>
-      </div>
-      
-    </div>
-
-  </div>
-</div>
-
-<script>
-(function() {
-  'use strict';
-  var panel = document.getElementById('widget-panel');
-  if (!panel) return;
-  var isPostPage = Boolean(document.querySelector('.markdown-body'));
-  if (isPostPage) {
-    panel.remove();
-    return;
-  }
-
-  // 将 Widget 移入内容容器，作为 Flex 双栏的侧边栏
-  function placeWidget() {
-    var container = document.querySelector('.container.nopadding-x-md');
-    if (!container) return;
-
-    if (window.innerWidth >= 1200) {
-      // 大屏：移入容器末尾 → CSS Flex 并排
-      if (panel.parentNode !== container) {
-        container.appendChild(panel);
-      }
-      container.classList.add('has-widget');
-      panel.style.display = '';
-    } else {
-      // 小屏：放在主内容容器之后、页脚之前
-      container.classList.remove('has-widget');
-      if (panel.previousElementSibling !== container) {
-        container.insertAdjacentElement('afterend', panel);
-      }
-      panel.style.display = '';
-    }
-  }
-
-  // DOM 就绪后执行
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', placeWidget);
-  } else {
-    placeWidget();
-  }
-  window.addEventListener('resize', placeWidget, { passive: true });
-
-  // 计算网站运行天数
-  (function() {
-    var el = document.getElementById('site-running-days');
-    if (!el) return;
-    var firstPostDate = '2026-04-28';
-    if (!firstPostDate) { el.textContent = '--'; return; }
-    var start = new Date(firstPostDate);
-    var now = new Date();
-    var days = Math.floor((now - start) / (1000 * 60 * 60 * 24));
-    if (days >= 365) {
-      var years = Math.floor(days / 365);
-      var remain = days % 365;
-      el.textContent = years + '年' + (remain > 30 ? Math.floor(remain / 30) + '月' : '');
-    } else if (days >= 30) {
-      el.textContent = Math.floor(days / 30) + '月';
-    } else {
-      el.textContent = days + '天';
-    }
-  })();
-})();
-</script>
-
-
-  <noscript>
-    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
-  </noscript>
+  
+  
 </body>
 </html>
