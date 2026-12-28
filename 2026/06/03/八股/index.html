@@ -1,6 +1,8 @@
 
+
 <!DOCTYPE html>
-<html lang="zh-CN" data-default-color-scheme="auto">
+<html lang="zh-CN" data-default-color-scheme=auto>
+
 
 
 <head><!-- hexo injector head_begin start --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><!-- hexo injector head_begin end -->
@@ -20,17 +22,17 @@
     <meta name="description" content="概述 这是一辑 OS，Coding Language(主要是 C&#x2F;C++)，数据结构实现，Linux 驱动和应用相关的八股。可以作为拾遗和复盘(持续连载中)。  语言(C&#x2F;C++)1 封装、继承、多态的概念？(经纬恒润、博世)封装：把数据和操作数据的函数包在类里，对外只暴露必要接口，隐藏实现细节。好处是降低耦合、提高安全性，比如成员变量私有，只通过 getter&#x2F;se">
 <meta property="og:type" content="article">
 <meta property="og:title" content="八股">
-<meta property="og:url" content="https://rickyduran-zh.github.io/2026/06/03/%E5%85%AB%E8%82%A1/index.html">
+<meta property="og:url" content="http://example.com/2026/06/03/%E5%85%AB%E8%82%A1/index.html">
 <meta property="og:site_name" content="RickyDuran&#39;s Blog">
 <meta property="og:description" content="概述 这是一辑 OS，Coding Language(主要是 C&#x2F;C++)，数据结构实现，Linux 驱动和应用相关的八股。可以作为拾遗和复盘(持续连载中)。  语言(C&#x2F;C++)1 封装、继承、多态的概念？(经纬恒润、博世)封装：把数据和操作数据的函数包在类里，对外只暴露必要接口，隐藏实现细节。好处是降低耦合、提高安全性，比如成员变量私有，只通过 getter&#x2F;se">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="https://rickyduran-zh.github.io/img/posts/2026-06-03/cover.png">
+<meta property="og:image" content="http://example.com/img/posts/2026-06-03/cover.png">
 <meta property="article:published_time" content="2026-06-03T12:30:49.000Z">
 <meta property="article:modified_time" content="2026-12-24T13:15:27.129Z">
 <meta property="article:author" content="RickyDuran">
 <meta property="article:tag" content="八股">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://rickyduran-zh.github.io/img/posts/2026-06-03/cover.png">
+<meta name="twitter:image" content="http://example.com/img/posts/2026-06-03/cover.png">
   
   
   
@@ -73,16 +75,14 @@
 <link rel="stylesheet" href="/fonts/jetbrains-mono/400.css">
 <link rel="stylesheet" href="/fonts/jetbrains-mono/400-italic.css">
 <link rel="stylesheet" href="/fonts/jetbrains-mono/700.css">
-<link rel="stylesheet" href="/css/custom.css">
-<link rel="stylesheet" href="/css/journal.css">
-<link rel="stylesheet" href="/css/reading.css">
+<link rel="stylesheet" href="/css/custom.css?v=20260918-03.css">
 
 
 
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"rickyduran-zh.github.io","root":"/","version":"1.9.9","typing":{"enable":false,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":false,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":false,"default":"TEXT"},"copy_btn":false,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":false,"loading_img":"/img/loading.gif","onlypost":true,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"example.com","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":true,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -97,46 +97,228 @@
   
 <meta name="generator" content="Hexo 8.1.1"></head>
 
-<body class="reading-page">
+
+<body>
   
+
   <header>
-<nav id="site-nav" aria-label="主导航">
-  <div class="nav-inner">
-    <a class="wordmark" href="/">
-      <img width="30" height="30" src="/img/site/favicon-32x32.png" alt="">RickyDuran<span>.</span>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>RickyDuran&#39;s Blog</strong>
     </a>
-    <div id="nav-links">
-      
-        <a href="/" >首页</a>
-      
-        <a href="/projects/" >项目</a>
-      
-        <a href="/archives/" >归档</a>
-      
-        <a href="/categories/" >分类</a>
-      
-        <a href="/tags/" >标签</a>
-      
-        <a href="/about/" >关于</a>
-      
-    </div>
-    
-      <button id="search-btn" type="button" aria-label="搜索文章" title="搜索文章 (Ctrl / ⌘ + K)" data-toggle="modal" data-target="#modalSearch">
-        <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5 5"/></svg>
-      </button>
-    
-    <button id="color-toggle-btn" type="button" aria-label="切换明暗主题"><i class="iconfont icon-dark" id="color-toggle-icon"></i></button>
-    <button id="open-nav" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="菜单">
-      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
     </button>
+
+    <!-- Collapsible content (desktop) -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/" target="_self">
+                <i class="fa-solid fa-house"></i>
+                <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/" target="_self">
+                <i class="fa-solid fa-box-archive"></i>
+                <span>归档</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/" target="_self">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>分类</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/tags/" target="_self">
+                <i class="fa-solid fa-tags"></i>
+                <span>标签</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/" target="_self">
+                <i class="fa-solid fa-circle-user"></i>
+                <span>关于</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
   </div>
 </nav>
 
-  <div class="story-heading">
-    <div>
-      <div class="kicker"><a href="/categories/%E6%89%AB%E7%9B%B2/">扫盲</a> </div>
-      <h1>八股</h1>
-      <div class="story-meta">
+<!-- Mobile grid menu overlay -->
+<div id="mobile-grid-menu" class="d-lg-none">
+  <div class="mobile-grid-menu-inner">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="fa-solid fa-house"></i>
+                  <span>首页</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/archives/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="fa-solid fa-box-archive"></i>
+                  <span>归档</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/categories/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="fa-solid fa-layer-group"></i>
+                  <span>分类</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/tags/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="fa-solid fa-tags"></i>
+                  <span>标签</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/about/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="fa-solid fa-circle-user"></i>
+                  <span>关于</span>
+                </div>
+              </a>
+            </div>
+          
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
+            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-search"></i>
+                <span>搜索</span>
+              </div>
+            </a>
+          </div>
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
+               data-label-light="开灯"
+               data-label-dark="关灯">
+            <a href="javascript:;" aria-label="Color Toggle">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
+                <span id="mobile-color-toggle-label">关灯</span>
+              </div>
+            </a>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('/img/posts/2026-06-03/cover.png') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="八股"></span>
+          
+        </div>
+
+        
+          
   <div class="mt-3">
     
     
@@ -165,7 +347,7 @@
         
         
         
-          64 分钟
+          253 分钟
         
       </span>
     
@@ -174,12 +356,25 @@
     
   </div>
 
-</div>
-    </div>
-    <img class="story-cover" src="/img/responsive/c4cca8ece017cefe-760.webp" fetchpriority="high" alt="">
-  </div>
 
-</header>
+        
+      </div>
+
+      
+        <div class="scroll-down-bar">
+          <i class="iconfont icon-arrowdown"></i>
+        </div>
+      
+    </div>
+  </div>
+</div>
+
+
+
+</div>
+
+  </header>
+
   <main>
     
       
@@ -258,8 +453,8 @@
 <h2 id="驱动-IMX6ULL-RKxxx"><a href="#驱动-IMX6ULL-RKxxx" class="headerlink" title="驱动(IMX6ULL RKxxx)"></a>驱动(IMX6ULL RKxxx)</h2><h3 id="1-内核模块（完结）"><a href="#1-内核模块（完结）" class="headerlink" title="1. 内核模块（完结）"></a>1. 内核模块（完结）</h3><blockquote>
 <p>什么是内核？为什么要引入内核模块？内核模块的数据组织格式？ELF 文件的构成？符号导出？</p>
 </blockquote>
-<p><em>内核是操作系统的核心，是基于硬件的第一层软件扩充，提供操作系统最基本的功能。Linux 采用宏内核架构，其缺点在于修改或增加内核某个功能的时候都需要重新编译一遍内核。因此引入内核模块。</em><br><img loading="lazy" decoding="async" width="744" height="594" srcset="/img/responsive/d5db35fd9c803768-744.webp" src="/img/posts/2026-06-03/04-kernel.png" alt="内核架构"><br><em>内核模块就是实现了某个功能的一段内核代码，内核运行的过程中可以加载到内核中，从而动态地增加内核的功能。更专业的来说，内核模块(Loadable Kernel Module)，是一种在内核运行时加载一组目标代码来实现某个特定功能的机制。模块本身不被编译入内核镜像，这控制了内核的大小，一旦被加载它就和内核中的其他部分完全一样。</em></p>
-<p><em>.ko 是内核模块的后缀格式，该文件在数据组织上是 ELF(Executable and Linkable Format) 格式，一种普通的可重定位目标文件。起始地址处是 ELF 头部(ELF Header)，可以通过 readelf 工具查看详细的头部信息，它记录了程序头表和节区头部头表的偏移地址。节区头部表(Section Header Table)保存了不同节的基本属性结构。可以通过 readelf -S 读取节区头部的详细信息。编译器、链接器、装载器都是依靠它来定位和访问各个节的属性的。</em><br><img loading="lazy" decoding="async" width="1412" height="932" srcset="/img/responsive/307adadeecf44659-760.webp 760w, /img/responsive/307adadeecf44659-1412.webp 1412w" sizes="(max-width: 900px) 95vw, 860px" src="/img/posts/2026-06-03/05-elf.png" alt="ELF文件格式示例"><br><em>通过 insmod 命令，文件系统会将 .ko 模块读到用户空间的一块内存上并执行系统调用 sys_init_module() 去进行解析。</em></p>
+<p><em>内核是操作系统的核心，是基于硬件的第一层软件扩充，提供操作系统最基本的功能。Linux 采用宏内核架构，其缺点在于修改或增加内核某个功能的时候都需要重新编译一遍内核。因此引入内核模块。</em><br><img src="/../img/posts/2026-06-03/04-kernel.png" alt="内核架构"><br><em>内核模块就是实现了某个功能的一段内核代码，内核运行的过程中可以加载到内核中，从而动态地增加内核的功能。更专业的来说，内核模块(Loadable Kernel Module)，是一种在内核运行时加载一组目标代码来实现某个特定功能的机制。模块本身不被编译入内核镜像，这控制了内核的大小，一旦被加载它就和内核中的其他部分完全一样。</em></p>
+<p><em>.ko 是内核模块的后缀格式，该文件在数据组织上是 ELF(Executable and Linkable Format) 格式，一种普通的可重定位目标文件。起始地址处是 ELF 头部(ELF Header)，可以通过 readelf 工具查看详细的头部信息，它记录了程序头表和节区头部头表的偏移地址。节区头部表(Section Header Table)保存了不同节的基本属性结构。可以通过 readelf -S 读取节区头部的详细信息。编译器、链接器、装载器都是依靠它来定位和访问各个节的属性的。</em><br><img src="/../img/posts/2026-06-03/05-elf.png" alt="ELF文件格式示例"><br><em>通过 insmod 命令，文件系统会将 .ko 模块读到用户空间的一块内存上并执行系统调用 sys_init_module() 去进行解析。</em></p>
 <p><em>符号指的是在内核模块中使用 EXPORT_SYMBOL 声明的函数和变量，当模块被装入内核后，所导出的符号都会记录在公关内核符号表上。如果其他模块想要利用我们模块中的符号，就可以导出。modprobe 相当于多次的 insmod，装入指定的模块及其依赖。</em></p>
 <h3 id="2-环境搭建（完结）"><a href="#2-环境搭建（完结）" class="headerlink" title="2. 环境搭建（完结）"></a>2. 环境搭建（完结）</h3><blockquote>
 <p>驱动开发的前期准备？</p>
@@ -268,21 +463,21 @@
 <h3 id="3-字符设备驱动（完结）"><a href="#3-字符设备驱动（完结）" class="headerlink" title="3. 字符设备驱动（完结）"></a>3. 字符设备驱动（完结）</h3><blockquote>
 <p>什么是字符设备？如何写一个字符设备驱动框架？读写一个设备文件背后执行的操作是什么？</p>
 </blockquote>
-<p><em>字符设备是指以字节&#x2F;字符来读写数据的设备，通常不支持随机存取数据，所以在实现时大多不使用缓存器(流式)。</em><br><img loading="lazy" decoding="async" width="661" height="696" srcset="/img/responsive/b5ce00f549680471-661.webp" src="/img/posts/2026-06-03/06-cdev.png" alt="VFS-虚拟文件系统"><br><em>内核将字符设备抽象成 cdev-字符设备对象，记录了设备号、操作函数集。在添加字符设备时，就是将该对象注册到内核中，通过创建一个文件 inode 绑定对象的 cdev。进程打开文件时会通过返回的 fd 创建一个 file 对象，并通过 inode 找到 cdev，将 file 的 f_op 直接指向 cdev 的 f_op。注意 inode 和 file 都能表示对文件的抽象，但 inode 是持久化的，file 则是临时的。下面是 cdev 的具体字段构成：</em></p>
+<p><em>字符设备是指以字节&#x2F;字符来读写数据的设备，通常不支持随机存取数据，所以在实现时大多不使用缓存器(流式)。</em><br><img src="/../img/posts/2026-06-03/06-cdev.png" alt="VFS-虚拟文件系统"><br><em>内核将字符设备抽象成 cdev-字符设备对象，记录了设备号、操作函数集。在添加字符设备时，就是将该对象注册到内核中，通过创建一个文件 inode 绑定对象的 cdev。进程打开文件时会通过返回的 fd 创建一个 file 对象，并通过 inode 找到 cdev，将 file 的 f_op 直接指向 cdev 的 f_op。注意 inode 和 file 都能表示对文件的抽象，但 inode 是持久化的，file 则是临时的。下面是 cdev 的具体字段构成：</em></p>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs C"><span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">cdev</span> &#123;</span><br>   <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">kobject</span> <span class="hljs-title">kobj</span>;</span> <span class="hljs-comment">// 内核对象</span><br>   <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">module</span> *<span class="hljs-title">owner</span>;</span><br>   <span class="hljs-type">const</span> <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">file_operations</span> *<span class="hljs-title">ops</span>;</span><br>   <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">list_head</span> <span class="hljs-title">list</span>;</span><br>   <span class="hljs-type">dev_t</span> dev;<br>   <span class="hljs-type">unsigned</span> <span class="hljs-type">int</span> count;<br>&#125;;<br></code></pre></td></tr></table></figure>
 <p><em>dev_t 数据类型表示设备号。u32数据类型，高12位是主设备号，低20位是次设备号。两种方式分配设备号：静态和动态。静态分配使用 register_chrdev_region 函数；动态分配使用 alloc_chrdev_region 函数申请设备号。使用 unregister_chrdev_region 函数释放掉设备号。</em></p>
 <p><em>f_op 包含了一系列的函数指针，是一组标准化的调用接口，对下层进行了屏蔽，由下层具体的驱动程序来规定相应的对硬件的操作。使用 cdev_init 将 f_op 关联 cdev，cdev_add 将 cdev 加入到内核的哈希表中。</em></p>
 <p><em>编写驱动时需要注册加载和卸载这两种函数。通过 module_init 和 module_exit 这两个入口和出口函数传参进行注册，传入具体要注册的加载和卸载函数。当使用 insmod&#x2F;modprobe 命令时 init 函数会被调用。当使用 rmmod 命令时 exit 函数会被调用。</em></p>
-<p><img loading="lazy" decoding="async" width="650" height="444" srcset="/img/responsive/c55f0892e73a2c7b-650.webp" src="/img/posts/2026-06-03/03-chardev.png" alt="字符设备驱动框架"></p>
+<p><img src="/../img/posts/2026-06-03/03-chardev.png" alt="字符设备驱动框架"></p>
 <h3 id="4-设备模型（完结）"><a href="#4-设备模型（完结）" class="headerlink" title="4. 设备模型（完结）"></a>4. 设备模型（完结）</h3><blockquote>
 <p>为什么要引入设备驱动模型？ &#x2F;sys 记录了些什么，你可以获取什么信息，&#x2F;sys 目录的作用是什么？设备驱动模型？</p>
 </blockquote>
-<p><em>硬件资源如果写在驱动里，如果接口变换就需要重新修改驱动。为了避免这种耦合，Linux 引入设备驱动模型分层，将代码分成设备和驱动。设备负责提供硬件资源，驱动则负责使用这些硬件资源，并通过总线关联起来。</em><br><img loading="lazy" decoding="async" width="755" height="587" srcset="/img/responsive/f7594442a7f552b9-755.webp" src="/img/posts/2026-06-03/07-sys.png" alt="&#x2F;sys目录"><br><em>&#x2F;sys 目录记录了各个设备之间的关系(内核导出到用户空间的)。&#x2F;sys&#x2F;bus 下的每个子目录都是注册好了的总线类型，每个子目录包含 devices 和 drivers 两个文件夹。devices 存放属于该总线类型的所有设备，都是符号链接指向 &#x2F;sys&#x2F;devices 下的真正设备。&#x2F;sys&#x2F;devices 是全局设备结构体系，是内核对系统中所有设备的分层次表达模型。&#x2F;sys&#x2F;class 包含所有注册在 kernel 里面的设备类型，按照设备功能分类的设备模型</em>。<br><img loading="lazy" decoding="async" width="601" height="461" srcset="/img/responsive/1c237dffe7c2220d-601.webp" src="/img/posts/2026-06-03/08-bus.png" alt="“总线-设备-驱动”模型"><br><em>总线连接处理器和设备，它们依赖总线去进行通信。除了 i2c、spi 这些物理总线(它们实实在在的充当了外部输入设备和处理器的 bridge)，还存在虚拟总线(Platform)去管理那些不依赖具体物理总线的设备。总线驱动则负责实现总线的各种行为，内核把它抽象成 bus_type，管理着两个链表记录挂载在该总线上的设备和驱动，并负责他们的匹配。使用 bus_register 和 bus_unregister 来注册和注销总线，新注册的总线可以在 &#x2F;sys&#x2F;bus 目录下观察到。其中 match 这个函数指针必须实现，定义了总线下设备和驱动匹配的规则。</em></p>
+<p><em>硬件资源如果写在驱动里，如果接口变换就需要重新修改驱动。为了避免这种耦合，Linux 引入设备驱动模型分层，将代码分成设备和驱动。设备负责提供硬件资源，驱动则负责使用这些硬件资源，并通过总线关联起来。</em><br><img src="/../img/posts/2026-06-03/07-sys.png" alt="&#x2F;sys目录"><br><em>&#x2F;sys 目录记录了各个设备之间的关系(内核导出到用户空间的)。&#x2F;sys&#x2F;bus 下的每个子目录都是注册好了的总线类型，每个子目录包含 devices 和 drivers 两个文件夹。devices 存放属于该总线类型的所有设备，都是符号链接指向 &#x2F;sys&#x2F;devices 下的真正设备。&#x2F;sys&#x2F;devices 是全局设备结构体系，是内核对系统中所有设备的分层次表达模型。&#x2F;sys&#x2F;class 包含所有注册在 kernel 里面的设备类型，按照设备功能分类的设备模型</em>。<br><img src="/../img/posts/2026-06-03/08-bus.png" alt="“总线-设备-驱动”模型"><br><em>总线连接处理器和设备，它们依赖总线去进行通信。除了 i2c、spi 这些物理总线(它们实实在在的充当了外部输入设备和处理器的 bridge)，还存在虚拟总线(Platform)去管理那些不依赖具体物理总线的设备。总线驱动则负责实现总线的各种行为，内核把它抽象成 bus_type，管理着两个链表记录挂载在该总线上的设备和驱动，并负责他们的匹配。使用 bus_register 和 bus_unregister 来注册和注销总线，新注册的总线可以在 &#x2F;sys&#x2F;bus 目录下观察到。其中 match 这个函数指针必须实现，定义了总线下设备和驱动匹配的规则。</em></p>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><code class="hljs C"><span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">bus_type</span> &#123;</span><br>    <span class="hljs-type">const</span> <span class="hljs-type">char</span>              *name;<br>    <span class="hljs-type">const</span> <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">attribute_group</span> **<span class="hljs-title">bus_groups</span>;</span><br>    <span class="hljs-type">const</span> <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">attribute_group</span> **<span class="hljs-title">dev_groups</span>;</span><br>    <span class="hljs-type">const</span> <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">attribute_group</span> **<span class="hljs-title">drv_groups</span>;</span><br><br>    <span class="hljs-type">int</span> (*match)(<span class="hljs-keyword">struct</span> device *dev, <span class="hljs-keyword">struct</span> device_driver *drv);<br>    <span class="hljs-type">int</span> (*uevent)(<span class="hljs-keyword">struct</span> device *dev, <span class="hljs-keyword">struct</span> kobj_uevent_env *env);<br>    <span class="hljs-type">int</span> (*probe)(<span class="hljs-keyword">struct</span> device *dev);<br>    <span class="hljs-type">int</span> (*remove)(<span class="hljs-keyword">struct</span> device *dev);<br><br>    <span class="hljs-type">int</span> (*suspend)(<span class="hljs-keyword">struct</span> device *dev, <span class="hljs-type">pm_message_t</span> state);<br>    <span class="hljs-type">int</span> (*resume)(<span class="hljs-keyword">struct</span> device *dev);<br><br>    <span class="hljs-type">const</span> <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">dev_pm_ops</span> *<span class="hljs-title">pm</span>;</span><br><br>    <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">subsys_private</span> *<span class="hljs-title">p</span>;</span><br>&#125;;<br></code></pre></td></tr></table></figure>
 <p><em>内核将设备抽象为 device，驱动抽象为 device_driver。设备含有 of_node 字段(指向 device_node)，设备树使能后，总线会将驱动的 of_match_table 以及设备树的 compatible 属性进行比较，将匹配的节点保存到该变量中。驱动成功配对设备后会执行回调函数 probe 完成设备的初始化操作，在设备从拔出时则会回调 remove。内核将 &#x2F;sys 目录下的文件抽相成 attribute，我们可以读取或者修改这些属性文件进而控制我们的设备。总线、设备、驱动都包含有attribute_group这个结构体，可以利用它进行初始化避免一个一个注册 attribute。</em></p>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><code class="hljs C"><span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">attribute</span> &#123;</span><br>    <span class="hljs-type">const</span> <span class="hljs-type">char</span>              *name;<br>    <span class="hljs-type">umode_t</span>                 mode;<br>&#125;;<br><br><span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">attribute_group</span> &#123;</span><br>    <span class="hljs-type">const</span> <span class="hljs-type">char</span>              *name;<br>    <span class="hljs-type">umode_t</span>                 (*is_visible)(<span class="hljs-keyword">struct</span> kobject *,<br>                        <span class="hljs-keyword">struct</span> attribute *, <span class="hljs-type">int</span>);<br>    <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">attribute</span>        **<span class="hljs-title">attrs</span>;</span><br>    <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">bin_attribute</span>    **<span class="hljs-title">bin_attrs</span>;</span><br>&#125;;<br><br><span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">device_attribute</span> &#123;</span><br>    <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">attribute</span>        <span class="hljs-title">attr</span>;</span><br>    <span class="hljs-type">ssize_t</span> (*show)(<span class="hljs-keyword">struct</span> device *dev, <span class="hljs-keyword">struct</span> device_attribute *attr,<br>            <span class="hljs-type">char</span> *buf);<br>    <span class="hljs-type">ssize_t</span> (*store)(<span class="hljs-keyword">struct</span> device *dev, <span class="hljs-keyword">struct</span> device_attribute *attr,<br>            <span class="hljs-type">const</span> <span class="hljs-type">char</span> *buf, <span class="hljs-type">size_t</span> count);<br>&#125;;<br></code></pre></td></tr></table></figure>
-<p><img loading="lazy" decoding="async" width="1345" height="970" srcset="/img/responsive/55825e9ec1595e54-760.webp" src="/img/posts/2026-06-03/09-bus-type.png" alt="总线、设备、驱动的数据结构关系"><br><em>在单片机中如果要读取某个寄存器的值可能需要加入一些新的代码并重新编译，这在 linux 下显然并不现实。linux 提供了诸如 DEVICE_ATTR 宏、device_create_file、device_remove_file(这里以 device 为例)这些 api 去快速注册和注销一个（设备）属性文件。其中 show、store 这两个函数分别对应着用户层的 cat 和 echo 命令。</em><br><em>你可以在 Linux 中很轻易的创建自己的虚拟总线，并在上面挂载设备和驱动。观察 &#x2F;sys 目录的变化以及内核打印的日志信息，你可以清晰的理解总线是怎么管理设备和驱动的，设备和驱动如何进行匹配的，你也可以调用相关的属性文件 api 轻易地创建属于设备和驱动的属性文件，并通过 shell 对这些属性文件进行修改。</em></p>
-<h3 id="5-平台设备驱动（完结）"><a href="#5-平台设备驱动（完结）" class="headerlink" title="5. 平台设备驱动（完结）"></a>5. 平台设备驱动（完结）</h3><p><em>第四节讨论的总线和 soc 中的物理总线概念上来说并不严格相等，对于 led、rtc 时钟、按键等不需要特殊时序的设备来说，并没有对应的物理总线，由此引入虚拟总线-平台总线(platform bus)。对应的还有 platform_device、platform_driver，它们分别继承了 device、driver。内核用 platform_bus_type 来描述平台总线，改总线在内核启动时自动进行注册。platform_match api 负责实现了平台总线和平台设备的匹配过程，平台总线提供了四种匹配方式(设备树机制、ACPI 匹配模式、id_table 方式、字符串比较)，虽然五花八门但基本上都是比较一下设备和驱动的某个成员字符串是否相同。</em><br><img loading="lazy" decoding="async" width="873" height="468" srcset="/img/responsive/75e2161e06584389-760.webp 760w, /img/responsive/75e2161e06584389-873.webp 873w" sizes="(max-width: 900px) 95vw, 860px" src="/img/posts/2026-06-03/10-platform.png" alt="id_table 匹配方式"><br><em>上图展示了平台总线匹配方式中的 id_table 的匹配机制。简单来说定义平台驱动时需要提供一个 id_table(指向platform_device_id) 的数组,该数组说明了当前驱动可以支持的设备。加载驱动时 match api 如果发现 id_table 非空的话就会去进行字符串的比较(该表和平台设备)。一旦匹配，就会把匹配的项赋值给 id_entry。</em><br><em>platform_device 使用结构体 resource 来抽象表示硬件信息，而软件信息可以利用设备结构体 device 中的成员 platform_data(void)进行保存。在驱动和设备匹配后，probe 的回调函数内部通常会调用 platform_get_resource，dev_get_platdata 等 api 获取平台设备提供的 resource 或软件信息。</em><br><em>编写并注册平台设备和驱动的基本思路：将描述硬件资源相关的信息以及寄存器偏移等软相关的信息抽象并全部塞入平台设备中，注册平台设备；驱动主要负责实现 probe 函数，完成提取资源并注册创建字符设备(以字符设备为例)。</em></p>
+<p><img src="/../img/posts/2026-06-03/09-bus-type.png" alt="总线、设备、驱动的数据结构关系"><br><em>在单片机中如果要读取某个寄存器的值可能需要加入一些新的代码并重新编译，这在 linux 下显然并不现实。linux 提供了诸如 DEVICE_ATTR 宏、device_create_file、device_remove_file(这里以 device 为例)这些 api 去快速注册和注销一个（设备）属性文件。其中 show、store 这两个函数分别对应着用户层的 cat 和 echo 命令。</em><br><em>你可以在 Linux 中很轻易的创建自己的虚拟总线，并在上面挂载设备和驱动。观察 &#x2F;sys 目录的变化以及内核打印的日志信息，你可以清晰的理解总线是怎么管理设备和驱动的，设备和驱动如何进行匹配的，你也可以调用相关的属性文件 api 轻易地创建属于设备和驱动的属性文件，并通过 shell 对这些属性文件进行修改。</em></p>
+<h3 id="5-平台设备驱动（完结）"><a href="#5-平台设备驱动（完结）" class="headerlink" title="5. 平台设备驱动（完结）"></a>5. 平台设备驱动（完结）</h3><p><em>第四节讨论的总线和 soc 中的物理总线概念上来说并不严格相等，对于 led、rtc 时钟、按键等不需要特殊时序的设备来说，并没有对应的物理总线，由此引入虚拟总线-平台总线(platform bus)。对应的还有 platform_device、platform_driver，它们分别继承了 device、driver。内核用 platform_bus_type 来描述平台总线，改总线在内核启动时自动进行注册。platform_match api 负责实现了平台总线和平台设备的匹配过程，平台总线提供了四种匹配方式(设备树机制、ACPI 匹配模式、id_table 方式、字符串比较)，虽然五花八门但基本上都是比较一下设备和驱动的某个成员字符串是否相同。</em><br><img src="/../img/posts/2026-06-03/10-platform.png" alt="id_table 匹配方式"><br><em>上图展示了平台总线匹配方式中的 id_table 的匹配机制。简单来说定义平台驱动时需要提供一个 id_table(指向platform_device_id) 的数组,该数组说明了当前驱动可以支持的设备。加载驱动时 match api 如果发现 id_table 非空的话就会去进行字符串的比较(该表和平台设备)。一旦匹配，就会把匹配的项赋值给 id_entry。</em><br><em>platform_device 使用结构体 resource 来抽象表示硬件信息，而软件信息可以利用设备结构体 device 中的成员 platform_data(void)进行保存。在驱动和设备匹配后，probe 的回调函数内部通常会调用 platform_get_resource，dev_get_platdata 等 api 获取平台设备提供的 resource 或软件信息。</em><br><em>编写并注册平台设备和驱动的基本思路：将描述硬件资源相关的信息以及寄存器偏移等软相关的信息抽象并全部塞入平台设备中，注册平台设备；驱动主要负责实现 probe 函数，完成提取资源并注册创建字符设备(以字符设备为例)。</em></p>
 <h3 id="6-设备树（完结）"><a href="#6-设备树（完结）" class="headerlink" title="6. 设备树（完结）"></a>6. 设备树（完结）</h3><p><em>linux3.x 以后的版本引入了设备树，用来描述硬件平台的板级细节。DTS 即是所谓的设备树源文件，是一种 ASCII 文本格式的设备树描述，正如它的名字一样，硬件信息以节点的形式被树状组织起来，最顶部的根节点以”&#x2F;{}”表示，一个大括号就表示了一个节点。节点可以进行相互嵌套也可以通过”&amp;”对已有的节点进行追加内容。下面展示了节点的基本格式，其中 unit-address 需要和 reg 属性值保持一致(如果有该属性的话)，同级节点可以取相同的名字。</em></p>
 <figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs Text">node-name@unit-address&#123;<br>    属性1 = …<br>    属性2 = …<br>    属性3 = …<br>    子节点…<br>&#125;<br></code></pre></td></tr></table></figure>
 <p><em>节点包含属性信息，这些属性信息就是要传递到内核的板级硬件描述信息。驱动中存在一些 api 用于获取这些信息。重要的属性包括 compatible(设备树中每一个代表了设备的节点都需要有该属性，它是驱动匹配时的重要参考), status, #address-cells, #size-cells(这两个属性决定了子节点 reg 属性的构成)。另外有一个特殊的子节点 chosen，它主要用于给内核传递参数，还可用作 uboot 向 linux 内核传递配置参数的”通道”。</em></p>
@@ -293,19 +488,19 @@
 <p><em>阶段3：Platform 总线驱动进行匹配与联动 driver.of_match_table(指向 of_device_id 数组) 和 device.of_node→compatible 匹配(match函数)成功后执行 probe 函数完成相关的硬件初始化操作(这种匹配方式是设备树匹配要和上一小节中的区分开来)。</em></p>
 <p><em>Linux 4.4 后引入了动态设备树(Dyanmic DeviceTree)-设备树插件。可以理解为主设备树的补丁可以动态加载到内核中被识别，这样就不需要重新编译整个设备树了。以下是设备树插件的一个基本模板。</em></p>
 <figure class="highlight dts"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><code class="hljs DTS"><span class="hljs-keyword">/dts-v1/</span><span class="hljs-punctuation">;</span> <span class="hljs-meta"># 指定 dts 版本</span><br><span class="hljs-keyword">/plugin/</span><span class="hljs-punctuation">;</span> <span class="hljs-meta"># 表示允许使用未定义的引用</span><br><br> / <span class="hljs-punctuation">&#123;</span><br>        <span class="hljs-title class_">fragment@0</span> <span class="hljs-punctuation">&#123;</span><br>            <span class="hljs-attr">target-path</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;/&quot;</span><span class="hljs-punctuation">;</span><br>            <span class="hljs-title class_">__overlay__</span> <span class="hljs-punctuation">&#123;</span><br>                <span class="hljs-comment">/*在此添加要插入的节点*/</span><br>                .......<br>            <span class="hljs-punctuation">&#125;;</span><br>        <span class="hljs-punctuation">&#125;;</span><br><br>        <span class="hljs-title class_">fragment@1</span> <span class="hljs-punctuation">&#123;</span><br>            <span class="hljs-attr">target</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-variable">&amp;</span>XXXXX&gt;</span><span class="hljs-punctuation">;</span><br>            <span class="hljs-title class_">__overlay__</span> <span class="hljs-punctuation">&#123;</span><br>                <span class="hljs-comment">/*在此添加要插入的节点*/</span><br>                .......<br>            <span class="hljs-punctuation">&#125;;</span><br>        <span class="hljs-punctuation">&#125;;</span><br>    .......<br> <span class="hljs-punctuation">&#125;;</span><br></code></pre></td></tr></table></figure>
-<p><em>下图是一个设备树插件的加载过程。设备树插件放在源码目录 &#x2F;arch&#x2F;arm64&#x2F;boot&#x2F;dts&#x2F;rockchip&#x2F;overlays 下，修改 Makefile 来添加我们新增的设备树插件，然后就可以进行设备树插件的编译了。设备树插件拷贝到 &#x2F;boot&#x2F;dtb&#x2F;overlay&#x2F; 目录下。然后在 &#x2F;boot&#x2F;uEnv&#x2F;uEnv.txt 中按照格式添加我们的设备树插件，reboot 后系统会重新加载我们的编译的设备树插件。</em><br><img loading="lazy" decoding="async" width="678" height="175" srcset="/img/responsive/df0a0fcb861f5d3c-678.webp" src="/img/posts/2026-11-4/1.png" alt="设备树插件加载"></p>
+<p><em>下图是一个设备树插件的加载过程。设备树插件放在源码目录 &#x2F;arch&#x2F;arm64&#x2F;boot&#x2F;dts&#x2F;rockchip&#x2F;overlays 下，修改 Makefile 来添加我们新增的设备树插件，然后就可以进行设备树插件的编译了。设备树插件拷贝到 &#x2F;boot&#x2F;dtb&#x2F;overlay&#x2F; 目录下。然后在 &#x2F;boot&#x2F;uEnv&#x2F;uEnv.txt 中按照格式添加我们的设备树插件，reboot 后系统会重新加载我们的编译的设备树插件。</em><br><img src="/../img/posts/2026-11-4/1.png" alt="设备树插件加载"></p>
 <h3 id="7-Pinctrl-子系统-和-GPIO-子系统（完结）"><a href="#7-Pinctrl-子系统-和-GPIO-子系统（完结）" class="headerlink" title="7. Pinctrl 子系统 和 GPIO 子系统（完结）"></a>7. Pinctrl 子系统 和 GPIO 子系统（完结）</h3><p><em>一个芯片引脚通常可以作为多个片上外设的引脚，我们使用某一个外设时通常要先去配置引脚复用和设置引脚的属性。Pinctrl 子系统就是用来帮助我们管理芯片引脚并自动完成引脚初始化的。具体来说在 imx6ull 上 Pinctrl 子系统在设备树的 iomuxc 节点下，我们可以在 imouxc 节点中追加不同内容，创建 Pinctrl 子节点作为不同的初始引脚组。简而言之，Pinctrl 子系统专注于引脚功能复用、电气属性配置和底层资源分配。</em></p>
 <figure class="highlight dts"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br></pre></td><td class="code"><pre><code class="hljs DTS"><span class="hljs-variable">&amp;iomuxc</span> <span class="hljs-punctuation">&#123;</span><br>    <span class="hljs-attr">pinctrl-names</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;default&quot;</span><span class="hljs-punctuation">;</span> <span class="hljs-comment">// 定义引脚状态</span><br>    pinctrl<span class="hljs-number">-0</span> = <span class="hljs-params">&lt;<span class="hljs-variable">&amp;pinctrl_hog_1</span>&gt;</span><span class="hljs-punctuation">;</span> <span class="hljs-comment">// 第 i 中状态的具体引脚配置</span><br><span class="hljs-symbol"></span><br><span class="hljs-symbol">    pinctrl_hog_1:</span> <span class="hljs-title class_">hoggrp-1</span> <span class="hljs-punctuation">&#123;</span><br>        <span class="hljs-attr">fsl,pins</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;</span><br><span class="hljs-params">            MX6UL_PAD_UART1_RTS_B__GPIO1_IO19   <span class="hljs-number">0x17059</span> /* SD1 CD */</span><br><span class="hljs-params">            MX6UL_PAD_GPIO1_IO05__USDHC1_VSELECT    <span class="hljs-number">0x17059</span> /* SD1 VSELECT */</span><br><span class="hljs-params">            MX6UL_PAD_GPIO1_IO09__GPIO1_IO09        <span class="hljs-number">0x17059</span> /* SD1 RESET */</span><br><span class="hljs-params">        &gt;</span><span class="hljs-punctuation">;</span> <span class="hljs-comment">// 引脚复用宏定义(引脚复用选择寄存器偏移地址和设置值 引脚属性控制寄存器偏移地址 输入选择寄存器的偏移地址和设置值) + pad 属性</span><br>    <span class="hljs-punctuation">&#125;;</span><br><span class="hljs-symbol"></span><br><span class="hljs-symbol">    pinctrl_enet1:</span> <span class="hljs-title class_">enet1grp</span> <span class="hljs-punctuation">&#123;</span><br>        <span class="hljs-attr">fsl,pins</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;</span><br><span class="hljs-params">            MX6UL_PAD_ENET1_RX_EN__ENET1_RX_EN  <span class="hljs-number">0x1b0b0</span></span><br><span class="hljs-params">            MX6UL_PAD_ENET1_RX_ER__ENET1_RX_ER  <span class="hljs-number">0x1b0b0</span></span><br><span class="hljs-params">            /*------------以下省略-----------------*/</span><br><span class="hljs-params">        &gt;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-punctuation">&#125;;</span><br><span class="hljs-symbol"></span><br><span class="hljs-symbol">    pinctrl_enet2:</span> <span class="hljs-title class_">enet2grp</span> <span class="hljs-punctuation">&#123;</span><br>        <span class="hljs-attr">fsl,pins</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;</span><br><span class="hljs-params">            MX6UL_PAD_GPIO1_IO07__ENET2_MDC     <span class="hljs-number">0x1b0b0</span></span><br><span class="hljs-params">            MX6UL_PAD_GPIO1_IO06__ENET2_MDIO    <span class="hljs-number">0x1b0b0</span></span><br><span class="hljs-params">            /*------------以下省略-----------------*/</span><br><span class="hljs-params">        &gt;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-punctuation">&#125;;</span><br><span class="hljs-symbol"></span><br><span class="hljs-symbol">    pinctrl_uart1:</span> <span class="hljs-title class_">uart1grp</span> <span class="hljs-punctuation">&#123;</span><br>        <span class="hljs-attr">fsl,pins</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;</span><br><span class="hljs-params">            MX6UL_PAD_UART1_TX_DATA__UART1_DCE_TX <span class="hljs-number">0x1b0b1</span></span><br><span class="hljs-params">            MX6UL_PAD_UART1_RX_DATA__UART1_DCE_RX <span class="hljs-number">0x1b0b1</span></span><br><span class="hljs-params">        &gt;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-punctuation">&#125;;</span><br><span class="hljs-punctuation">&#125;</span><br></code></pre></td></tr></table></figure>
-<p><img loading="lazy" decoding="async" width="676" height="497" srcset="/img/responsive/d91a801f6d5e113d-676.webp" src="/img/posts/2026-11-4/2.png" alt="Pinctrl 子系统描述"><br><em>内核将 pinctrl 控制器驱动抽象为 pinctrl_desc(由芯片厂商的工程师写代码初始化该结构体，并调用 pinctrl_register() 把它交给核心层)。在核心层注册后生成 pinctrl_dev，它是具体的运行示例(动态分配)，而前者则主要是静态的配置信息。核心层(Pin Controller core)需要去执行具体操作时，会通过 pinctrl_dev 的指针找到 desc，然后调用挂载的 ops 函数去操作硬件。</em></p>
+<p><img src="/../img/posts/2026-11-4/2.png" alt="Pinctrl 子系统描述"><br><em>内核将 pinctrl 控制器驱动抽象为 pinctrl_desc(由芯片厂商的工程师写代码初始化该结构体，并调用 pinctrl_register() 把它交给核心层)。在核心层注册后生成 pinctrl_dev，它是具体的运行示例(动态分配)，而前者则主要是静态的配置信息。核心层(Pin Controller core)需要去执行具体操作时，会通过 pinctrl_dev 的指针找到 desc，然后调用挂载的 ops 函数去操作硬件。</em></p>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><code class="hljs C"><span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">pinctrl_desc</span> &#123;</span><br><span class="hljs-type">const</span> <span class="hljs-type">char</span> *name;                      <span class="hljs-comment">//引脚控制器名称</span><br><span class="hljs-type">const</span> <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">pinctrl_pin_desc</span> *<span class="hljs-title">pins</span>;</span>   <span class="hljs-comment">//描述一个pin控制器的引脚,</span><br><span class="hljs-type">unsigned</span> <span class="hljs-type">int</span> npins;                    <span class="hljs-comment">//描述该控制器有多少个引脚</span><br><span class="hljs-type">const</span> <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">pinctrl_ops</span> *<span class="hljs-title">pctlops</span>;</span>     <span class="hljs-comment">//引脚操作函数，有描述引脚，获取引脚等，全局控制函数</span><br><span class="hljs-type">const</span> <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">pinmux_ops</span> *<span class="hljs-title">pmxops</span>;</span>       <span class="hljs-comment">//引脚复用相关的操作函数</span><br><span class="hljs-type">const</span> <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">pinconf_ops</span> *<span class="hljs-title">confops</span>;</span>     <span class="hljs-comment">//引脚配置相关</span><br><span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">module</span> *<span class="hljs-title">owner</span>;</span>                  <span class="hljs-comment">//所属内核模块，防止驱动被意外卸载</span><br><span class="hljs-meta">#<span class="hljs-keyword">ifdef</span> CONFIG_GENERIC_PINCONF</span><br><span class="hljs-type">unsigned</span> <span class="hljs-type">int</span> num_custom_params;        <span class="hljs-comment">//自定义引脚配置参数数量</span><br><span class="hljs-type">const</span> <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">pinconf_generic_params</span> *<span class="hljs-title">custom_params</span>;</span> <span class="hljs-comment">//自定义参数集合</span><br><span class="hljs-type">const</span> <span class="hljs-class"><span class="hljs-keyword">struct</span> <span class="hljs-title">pin_config_item</span> *<span class="hljs-title">custom_conf_items</span>;</span>    <span class="hljs-comment">//配置项映射</span><br><span class="hljs-meta">#<span class="hljs-keyword">endif</span></span><br>&#125;;<br></code></pre></td></tr></table></figure>
-<p><em>在没有使用 GPIO 子系统之前，我们需要获取外设相关寄存器，然后进行手动的读、改、写。引入 GPIO 后，我们可以调用其提供的相关 api 完成对 GPIO 的控制操作。以 GPIO4 为例，下面是其中具体的配置信息。我们只需要在我们自己创建的节点中声明要引用的 pinctrl 子节点，并通过 GPIO 子系统配置高或者低电平有效就可以调用 api 实现控制了。简而言之，GPIO 子系统基于 Pinctrl 的配置结果，实现通用输入与输出引脚的电平控制与方向管理，它基于 Pinctrl 子系统的上层应用子系统，专注于完成引脚方向配置、电平读写、中断申请。</em><br><img loading="lazy" decoding="async" width="679" height="492" srcset="/img/responsive/cb35f85e014b5a43-679.webp" src="/img/posts/2026-11-4/3.png" alt="GPIO 子系统描述"><br><em>gpio_device 是对 GPIO 控制器的软件抽象，它包含了指向底层硬件的操作结构 gpio_chip(通常由 SoC 厂商编写，包含了控制器的硬件信息和相关的操作函数指针) 的指针，它的关键作用在于管理生命周期。它的内部还维护着一个 gpio_desc 的数组，可以理解为是单个引脚的”状态描述符”或者”句柄”，上层驱动通过获取这个”句柄”来操作具体的引脚。</em></p>
+<p><em>在没有使用 GPIO 子系统之前，我们需要获取外设相关寄存器，然后进行手动的读、改、写。引入 GPIO 后，我们可以调用其提供的相关 api 完成对 GPIO 的控制操作。以 GPIO4 为例，下面是其中具体的配置信息。我们只需要在我们自己创建的节点中声明要引用的 pinctrl 子节点，并通过 GPIO 子系统配置高或者低电平有效就可以调用 api 实现控制了。简而言之，GPIO 子系统基于 Pinctrl 的配置结果，实现通用输入与输出引脚的电平控制与方向管理，它基于 Pinctrl 子系统的上层应用子系统，专注于完成引脚方向配置、电平读写、中断申请。</em><br><img src="/../img/posts/2026-11-4/3.png" alt="GPIO 子系统描述"><br><em>gpio_device 是对 GPIO 控制器的软件抽象，它包含了指向底层硬件的操作结构 gpio_chip(通常由 SoC 厂商编写，包含了控制器的硬件信息和相关的操作函数指针) 的指针，它的关键作用在于管理生命周期。它的内部还维护着一个 gpio_desc 的数组，可以理解为是单个引脚的”状态描述符”或者”句柄”，上层驱动通过获取这个”句柄”来操作具体的引脚。</em></p>
 <figure class="highlight dts"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br></pre></td><td class="code"><pre><code class="hljs DTS"><span class="hljs-symbol">gpio4:</span> <span class="hljs-title class_">gpio@20a8000</span> <span class="hljs-punctuation">&#123;</span><br><span class="hljs-attr">compatible</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;fsl,imx6ul-gpio&quot;</span>, <span class="hljs-string">&quot;fsl,imx35-gpio&quot;</span><span class="hljs-punctuation">;</span><br><span class="hljs-attr">reg</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">0x20a8000</span> <span class="hljs-number">0x4000</span>&gt;</span><span class="hljs-punctuation">;</span><br><span class="hljs-attr">interrupts</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;GIC_SPI <span class="hljs-number">72</span> IRQ_TYPE_LEVEL_HIGH&gt;</span>,<br>            <span class="hljs-params">&lt;GIC_SPI <span class="hljs-number">73</span> IRQ_TYPE_LEVEL_HIGH&gt;</span><span class="hljs-punctuation">;</span><br><span class="hljs-attr">clocks</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-variable">&amp;clks</span> IMX6UL_CLK_GPIO4&gt;</span><span class="hljs-punctuation">;</span><br><span class="hljs-attr">gpio-controller</span><span class="hljs-punctuation">;</span><br><span class="hljs-meta">#gpio-cells = &lt;2&gt;;</span><br><span class="hljs-attr">interrupt-controller</span><span class="hljs-punctuation">;</span><br><span class="hljs-meta">#interrupt-cells = &lt;2&gt;;</span><br><span class="hljs-attr">gpio-ranges</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-variable">&amp;iomuxc</span> <span class="hljs-number">0</span> <span class="hljs-number">94</span> <span class="hljs-number">17</span>&gt;</span>, <span class="hljs-params">&lt;<span class="hljs-variable">&amp;iomuxc</span> <span class="hljs-number">17</span> <span class="hljs-number">117</span> <span class="hljs-number">12</span>&gt;</span><span class="hljs-punctuation">;</span><br><span class="hljs-punctuation">&#125;;</span><br><br>rgb_led<span class="hljs-punctuation">&#123;</span><br>    <span class="hljs-meta">#address-cells = &lt;1&gt;;rtmp:<span class="hljs-comment">//192.168.3.21/edgestream</span></span><br>    <span class="hljs-meta">#size-cells = &lt;1&gt;;</span><br>    <span class="hljs-attr">pinctrl-names</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;default&quot;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-attr">compatible</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;fire,rgb-led&quot;</span><span class="hljs-punctuation">;</span><br>    pinctrl<span class="hljs-number">-0</span> = <span class="hljs-params">&lt;<span class="hljs-variable">&amp;pinctrl_rgb_led</span>&gt;</span><span class="hljs-punctuation">;</span><br>    rgb_led_<span class="hljs-attr">red</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-variable">&amp;gpio1</span> <span class="hljs-number">4</span> GPIO_ACTIVE_LOW&gt;</span><span class="hljs-punctuation">;</span><br>    rgb_led_<span class="hljs-attr">green</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-variable">&amp;gpio4</span> <span class="hljs-number">20</span> GPIO_ACTIVE_LOW&gt;</span><span class="hljs-punctuation">;</span><br>    rgb_led_<span class="hljs-attr">blue</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-variable">&amp;gpio4</span> <span class="hljs-number">19</span> GPIO_ACTIVE_LOW&gt;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-attr">status</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;okay&quot;</span><span class="hljs-punctuation">;</span><br><span class="hljs-punctuation">&#125;;</span><br></code></pre></td></tr></table></figure>
 <h3 id="8-I2C-子系统（完结）"><a href="#8-I2C-子系统（完结）" class="headerlink" title="8. I2C 子系统（完结）"></a>8. I2C 子系统（完结）</h3><p><em>i2c 使用两根物理总线，SCL 和 SDA，支持一主多从模式。这里需要简单了解一下 i2c 的时序结构：start，stop 的条件，特殊的边沿触发。SCL 高电平期间接收方采样 SDA 数据，低电平期间 SDA 可以发生变化。从设备可以强制拉低 SCL，给自己争取更多时间后，再变化 SDA。每次传输都需要应答位(ACK NACK)，区分不同从设备的方式是根据不同的从设备地址。</em></p>
-<p><em>i2c 的驱动框架包括 i2c 总线驱动和具体到某个设备的驱动，如图所示。i2c 核心层提供了总线驱动和设备驱动的注册、注销接口以及数据传输、设备枚举等核心功能。</em><br><img loading="lazy" decoding="async" width="1106" height="641" srcset="/img/responsive/e0c598606cb218b7-760.webp 760w, /img/responsive/e0c598606cb218b7-1106.webp 1106w" sizes="(max-width: 900px) 95vw, 860px" src="/img/posts/2026-06-03/11-i2c.png" alt="i2c驱动框架"></p>
+<p><em>i2c 的驱动框架包括 i2c 总线驱动和具体到某个设备的驱动，如图所示。i2c 核心层提供了总线驱动和设备驱动的注册、注销接口以及数据传输、设备枚举等核心功能。</em><br><img src="/../img/posts/2026-06-03/11-i2c.png" alt="i2c驱动框架"></p>
 <p><em>i2c_adapter 是内核中对 i2c 控制器的抽象(soc 内部硬件，负责产生 i2c 总线时序的硬件模块)，用于确认物理 i2c 总线，内部含有访问该总线的算法结构。i2c_clinet 代表挂在 i2c 总线上的一个具体从设备，i2c_driver 代表管理某类 i2c 设备的驱动程序。</em></p>
 <p><em>系统上电后，Linux 开始解析设备树，创建了 i2c_adapter 对应的 platform_device，适配器驱动于是 probe，这个过程中进行了对 i2c_adapter 的初始化，配置通信速率、引脚等并通过 api i2c_add_adapter() 向核心层注册。i2c_adapter 把硬件寄存器的操作封装成 i2c_algorithm-&gt;master_xfer 等进行回调，为系统提供一条可用的 i2c 总线。</em></p>
 <p><em>核心层随即遍历该适配器对应的设备树节点(adapter-&gt;dev.of_node) 寻找其下挂载的子节点。i2c_client 从设备树节点中解析并生成创建，当 i2c_client 与 i2c_driver 的匹配表匹配成功时，内核调用驱动的 probe 完成设备初始化。驱动通过核心层提供的相关 api 发起通信，核心层再调用适配器驱动实现的底层传输函数。</em></p>
-<h3 id="9-中断子系统（完结）"><a href="#9-中断子系统（完结）" class="headerlink" title="9. 中断子系统（完结）"></a>9. 中断子系统（完结）</h3><p><em>中断子系统的作用简单来说就是外设主动通知，内核异步响应，下图展示了中断子系统的硬件描述。</em><br><img loading="lazy" decoding="async" width="631" height="261" srcset="/img/responsive/fe25538e9cb07bc4-631.webp" src="/img/posts/2026-11-4/4.png" alt="中断硬件拓扑结构"><br><em>ARM 多核处理器最常用的中断控制器是 GIC，主要作用是接受硬件中断信号，通过设置策略分发给对应的 CPU 处理。RK3588 的中断控制器是 GIC-600，它主要基于 GIV-v3 的架构，包含 Distributor、CPU interface、Redistributor、ITS。Distributor 负责 SPI 的管理，具有仲裁和分发的功能，会将中断发送给 Redistributor。CPU interface 为链接到 GIC 的处理器提供结构，它可以开启或关闭发往 CPU 的中断请求，只有优先级高于中断优先级掩码的中断请求才能被发送到 CPU。Redistributor管理 SGI，PPI，LPI 中断，然后将中断发送给 CPU interface。</em><br><img loading="lazy" decoding="async" width="762" height="805" srcset="/img/responsive/72393cc32f436bb7-760.webp 760w, /img/responsive/72393cc32f436bb7-762.webp 762w" sizes="(max-width: 900px) 95vw, 860px" src="/img/posts/2026-11-4/5.png" alt="GIC V3.0"><br><em>设备树中 #interrupts-cells 规定了位于该节点下的”子中断控制器”将使用几个参数来描述子控制器的信息；interrupts&#x3D;<xxx xxx xxx> 就是具体的中断描述信息。包括中断类型(SPI 共享中断、PPI 私有外设中断、SGI 软件中断)；中断编号(INDID，SGI、PPI、SPI 有着不同的中断 ID 范围)；指定的中断触发方式。interrupt-controller 声明该节点是一个中断控制器。</em></p>
+<h3 id="9-中断子系统（完结）"><a href="#9-中断子系统（完结）" class="headerlink" title="9. 中断子系统（完结）"></a>9. 中断子系统（完结）</h3><p><em>中断子系统的作用简单来说就是外设主动通知，内核异步响应，下图展示了中断子系统的硬件描述。</em><br><img src="/../img/posts/2026-11-4/4.png" alt="中断硬件拓扑结构"><br><em>ARM 多核处理器最常用的中断控制器是 GIC，主要作用是接受硬件中断信号，通过设置策略分发给对应的 CPU 处理。RK3588 的中断控制器是 GIC-600，它主要基于 GIV-v3 的架构，包含 Distributor、CPU interface、Redistributor、ITS。Distributor 负责 SPI 的管理，具有仲裁和分发的功能，会将中断发送给 Redistributor。CPU interface 为链接到 GIC 的处理器提供结构，它可以开启或关闭发往 CPU 的中断请求，只有优先级高于中断优先级掩码的中断请求才能被发送到 CPU。Redistributor管理 SGI，PPI，LPI 中断，然后将中断发送给 CPU interface。</em><br><img src="/../img/posts/2026-11-4/5.png" alt="GIC V3.0"><br><em>设备树中 #interrupts-cells 规定了位于该节点下的”子中断控制器”将使用几个参数来描述子控制器的信息；interrupts&#x3D;<xxx xxx xxx> 就是具体的中断描述信息。包括中断类型(SPI 共享中断、PPI 私有外设中断、SGI 软件中断)；中断编号(INDID，SGI、PPI、SPI 有着不同的中断 ID 范围)；指定的中断触发方式。interrupt-controller 声明该节点是一个中断控制器。</em></p>
 <figure class="highlight dts"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><code class="hljs DTS"><span class="hljs-symbol">gic:</span> <span class="hljs-title class_">interrupt-controller@fd400000</span> <span class="hljs-punctuation">&#123;</span><br>    <span class="hljs-attr">compatible</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;arm,gic-v3&quot;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-meta">#interrupt-cells = &lt;3&gt;;</span><br>    <span class="hljs-meta">#address-cells = &lt;2&gt;;</span><br>    <span class="hljs-meta">#size-cells = &lt;2&gt;;</span><br>    <span class="hljs-attr">ranges</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-attr">interrupt-controller</span><span class="hljs-punctuation">;</span><br><br>    <span class="hljs-attr">reg</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">0x0</span> <span class="hljs-number">0xfd400000</span> <span class="hljs-number">0</span> <span class="hljs-number">0x10000</span>&gt;</span>, <span class="hljs-comment">/* GICD */</span><br>        <span class="hljs-params">&lt;<span class="hljs-number">0x0</span> <span class="hljs-number">0xfd460000</span> <span class="hljs-number">0</span> <span class="hljs-number">0xc0000</span>&gt;</span><span class="hljs-punctuation">;</span> <span class="hljs-comment">/* GICR */</span><br>    <span class="hljs-attr">interrupts</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;GIC_PPI <span class="hljs-number">9</span> IRQ_TYPE_LEVEL_HIGH&gt;</span><span class="hljs-punctuation">;</span><br><span class="hljs-symbol">    its:</span> <span class="hljs-title class_">interrupt-controller@fd440000</span> <span class="hljs-punctuation">&#123;</span><br>        <span class="hljs-attr">compatible</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;arm,gic-v3-its&quot;</span><span class="hljs-punctuation">;</span><br>        <span class="hljs-attr">msi-controller</span><span class="hljs-punctuation">;</span><br>        <span class="hljs-meta">#msi-cells = &lt;1&gt;;</span><br>        <span class="hljs-attr">reg</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">0x0</span> <span class="hljs-number">0xfd440000</span> <span class="hljs-number">0x0</span> <span class="hljs-number">0x20000</span>&gt;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-punctuation">&#125;;</span><br><span class="hljs-punctuation">&#125;;</span><br></code></pre></td></tr></table></figure>
 <p><em>中断子系统提供了如下相关的 api: irq_of_parse_and_map()用于解析设备树的中断部分并获取中断号；request_irq 申请中断绑定处理函数；free_irq 中断注销函数；xxx_irq_handler(Interrupt Service Routine)具体的中断服务函数实现；gpiod_to_irq() 将 GPIO 描述符转换为内核对应的中断号，然后通过 devm_request_irq() 申请中断。</em></p>
 <figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs C">devm_request_irq(dev, key-&gt;irq, edge_key_irq, IRQF_TRIGGER_RISING | IRQF_TRIGGER_FALLING, <span class="hljs-string">&quot;edge_key_irq&quot;</span>, key);<br></code></pre></td></tr></table></figure>
@@ -319,7 +514,7 @@
 <p><em>IO 操作的核心本质是数据交互和传输，可以分为阻塞和非阻塞两种模式。阻塞模式下，进程等待 IO 就绪期间处于休眠状态(进程放弃 CPU，内核监听 IO 状态，直到就绪后唤醒等待队列中的进程)，这个过程不消耗 CPU，无需额外的轮询。非阻塞模式下，进程发起 IO 请求，无论条件是否满足都会立刻返回结果，如果返回错误标识可以轮询继续发起请求或者处理其他任务，但为了避免轮询 CPU 占用过高一般会配合 poll&#x2F;select&#x2F;epoll 等事件监听机制使用。无论是哪种模式，IO 就绪是核心触发条件，它通常指硬件设备已经准备好数据、内核缓冲区有可用空间。</em></p>
 <p><em>阻塞模式下，init_waitqueue_head() 用于初始化等待队列头，用于管理休眠的进程；可以通过 wait_event() 和 wake_up() 系列 api 休眠或唤醒进程(可以分为是否可中断)。非阻塞模式下，驱动层实现的 poll 回调函数用于响应用户空间的 poll 请求，检测 IO 状态，返回就绪的 IO 事件。</em></p>
 <p><em>除了上述两种机制，内核还提供了异步通知机制。内核在 IO 事件就绪时主动向应用层发送信号，通知应用程序处理 IO 操作，核心是进程注册 IO 事件通知然后正常执行其他任务，无需主动检测 IO 状态，当内核检测到 IO 事件就绪时，主动向进程发送指定信号，进程捕获信号再去处理对应操作。</em></p>
-<h3 id="11-输入子系统（完结）"><a href="#11-输入子系统（完结）" class="headerlink" title="11. 输入子系统（完结）"></a>11. 输入子系统（完结）</h3><p><em>输入子系统：Input Core + Handlers.</em><br><img loading="lazy" decoding="async" width="747" height="348" srcset="/img/responsive/defdc3e2d82f220b-747.webp" src="/img/posts/2026-11-4/6.png" alt="输入子系统"><br><em>计算机的输入设备很多，linux 为了能够将所有的输入设备进行统一的管理，设计了输入子系统。在驱动和应用之前增加了两层抽象，Input Core 和 Handlers，各个输入设备的驱动只需要上报产生的输入事件即可。输入设备驱动负责实现对硬件设备的读写访问，设置中断，将硬件产生的事件转为 Input Core 定义的规范提交给 Handlers。Input Core 为驱动提供接口并通知 Handlers 对事件进行处理。</em></p>
+<h3 id="11-输入子系统（完结）"><a href="#11-输入子系统（完结）" class="headerlink" title="11. 输入子系统（完结）"></a>11. 输入子系统（完结）</h3><p><em>输入子系统：Input Core + Handlers.</em><br><img src="/../img/posts/2026-11-4/6.png" alt="输入子系统"><br><em>计算机的输入设备很多，linux 为了能够将所有的输入设备进行统一的管理，设计了输入子系统。在驱动和应用之前增加了两层抽象，Input Core 和 Handlers，各个输入设备的驱动只需要上报产生的输入事件即可。输入设备驱动负责实现对硬件设备的读写访问，设置中断，将硬件产生的事件转为 Input Core 定义的规范提交给 Handlers。Input Core 为驱动提供接口并通知 Handlers 对事件进行处理。</em></p>
 <p><em>输入设备的输入信息被抽象为 input_event，包括了事件产生的时间、输入设备的类型、具体值等。具体的输入设备被抽象为 input_dev，包括用户层输入设备的名称、id号、设备支持的事件类型、支持记录的键值&#x2F;坐标值。使用 input_allocate_device() 申请输入设备、input_free_device() 释放设备。使用 input_register_device() &#x2F; input_unregister_device() 将输入设备注册和注销到输入子系统的核心层。使用 input_event() 进行事件上报，input_sync() 是对它的封装表示上报结束。</em></p>
 <h3 id="12-PWM-子系统（完结）"><a href="#12-PWM-子系统（完结）" class="headerlink" title="12. PWM 子系统（完结）"></a>12. PWM 子系统（完结）</h3><p><em>驱动中使用 pwm_device 代表一个 pwm 设备包含 period(单位是ns)、duty_cycle、polarity。pwm_config() 配置频率和占空比，pwm_set_polarity() 设置 PWM 极性。在设备树添加设置 pwms 和 pwm-names 的属性信息即可。</em></p>
 <h3 id="13-内核-DRM-显示框架（完结）"><a href="#13-内核-DRM-显示框架（完结）" class="headerlink" title="13. 内核 DRM 显示框架（完结）"></a>13. 内核 DRM 显示框架（完结）</h3><p><em>DRM(Direct Rendering Manager, 直接渲染管理器) 是 linux 内核标准的现代化显示子系统框架，替代了传统的 FrameBuffer，是目前主流的显示驱动解决方案。</em></p>
@@ -331,8 +526,8 @@
 <p><em>僵尸进程和孤儿进程：僵尸进程是说子进程退出了但是资源并没有被父进程正确地释放 僵尸进程的积累会导致内存不足 孤儿进程是说一个进程的父进程先行退出了 相关概念涉及到进程的状态转换和资源调度。</em></p>
 <p><em>如何创建对象：通过 pipe 这个系统调用可以去创建一个特殊的流式字符对象——匿名管道 这个系统调用会返回两个fd 一个指向管道的读口 一个指向管道的写口 进程同时拥有读口和写口 通过配合 fork 命令和 fd 的闪转腾挪可以实现进程之间的通信   mount 命令可以创建文件系统的对象</em></p>
 <h3 id="fd-文件描述符-？"><a href="#fd-文件描述符-？" class="headerlink" title="fd(文件描述符)？"></a>fd(文件描述符)？</h3><p><em>Linux 的哲学在于一切皆文件。<a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/364617329">https://zhuanlan.zhihu.com/p/364617329</a></em></p>
-<p><em>什么是文件描述符 fd？直觉上来说 fd 就是 files 这个字段指向的指针数组的索引。这篇博客写的超级赞 关于 fd 和 VFS 以及涉及到的一些重要的结构体和 Linux 中的一些机制，比如 container of 宏。</em><br><img loading="lazy" decoding="async" width="1324" height="1002" srcset="/img/responsive/93877a445920613e-760.webp 760w, /img/responsive/93877a445920613e-1324.webp 1324w" sizes="(max-width: 900px) 95vw, 860px" src="/img/posts/2026-06-03/01-file-descriptor.png" alt="什么是 fd？"></p>
-<h3 id="进程在内存中的结构？"><a href="#进程在内存中的结构？" class="headerlink" title="进程在内存中的结构？"></a>进程在内存中的结构？</h3><p><img loading="lazy" decoding="async" width="1086" height="1448" srcset="/img/responsive/bf98e7fa87d098f8-760.webp 760w, /img/responsive/bf98e7fa87d098f8-1086.webp 1086w" sizes="(max-width: 900px) 95vw, 860px" src="/img/posts/2026-06-03/02-process-memory.png" alt="进程在内存中的结构"></p>
+<p><em>什么是文件描述符 fd？直觉上来说 fd 就是 files 这个字段指向的指针数组的索引。这篇博客写的超级赞 关于 fd 和 VFS 以及涉及到的一些重要的结构体和 Linux 中的一些机制，比如 container of 宏。</em><br><img src="/../img/posts/2026-06-03/01-file-descriptor.png" alt="什么是 fd？"></p>
+<h3 id="进程在内存中的结构？"><a href="#进程在内存中的结构？" class="headerlink" title="进程在内存中的结构？"></a>进程在内存中的结构？</h3><p><img src="/../img/posts/2026-06-03/02-process-memory.png" alt="进程在内存中的结构"></p>
 <h2 id="项目针对八股"><a href="#项目针对八股" class="headerlink" title="项目针对八股"></a>项目针对八股</h2><h3 id="A-EdgeGuard-Auto：基于-IMX6ULL-的智能座舱与驻车监测终端"><a href="#A-EdgeGuard-Auto：基于-IMX6ULL-的智能座舱与驻车监测终端" class="headerlink" title="A EdgeGuard Auto：基于 IMX6ULL 的智能座舱与驻车监测终端"></a>A EdgeGuard Auto：基于 IMX6ULL 的智能座舱与驻车监测终端</h3><h4 id="1-为什么要使用硬件-FIFO-内核-kfifo-双级缓冲？"><a href="#1-为什么要使用硬件-FIFO-内核-kfifo-双级缓冲？" class="headerlink" title="1. 为什么要使用硬件 FIFO + 内核 kfifo 双级缓冲？"></a>1. 为什么要使用硬件 FIFO + 内核 kfifo 双级缓冲？</h4><p><em>由于 Linux 存在任务调度，驱动和用户态程序都无法保证严格按照采样周期执行。因此我设计了双级 FIFO 缓冲。第一级利用 MPU6050 内部的 1024 字节硬件 FIFO，以 200 Hz 定频采样，驱动通过 delayed_work 每隔约 50 ms 批量读取一次。第二级使用内核 kfifo 缓存 512 个样本，解决用户态程序读取不及时的问题。队列满时优先丢弃最旧样本，保证监测数据的实时性，同时记录丢样计数用于诊断。这种设计将硬件采样、驱动搬运和应用读取三个过程解耦，代价是增加了一定的数据交付延迟。</em></p>
 <h4 id="2-等待队列是什么？为什么要使用等待队列？如何实现阻塞读取和-poll？"><a href="#2-等待队列是什么？为什么要使用等待队列？如何实现阻塞读取和-poll？" class="headerlink" title="2 等待队列是什么？为什么要使用等待队列？如何实现阻塞读取和 poll？"></a>2 等待队列是什么？为什么要使用等待队列？如何实现阻塞读取和 poll？</h4><p><em>等待队列是 Linux 内核用于实现任务睡眠和唤醒的同步机制。在我的 MPU6050 驱动中，当用户调用阻塞 read，而 kfifo 中没有数据时，我通过 wait_event_interruptible 将当前线程挂入等待队列并让出 CPU。当驱动完成硬件 FIFO 搬运并向 kfifo 写入数据后，设置可读状态并调用 wake_up_interruptible 唤醒等待者。同时我实现了 poll 接口，通过 poll_wait 注册同一个等待队列，并根据 FIFO 是否为空返回可读事件，使应用能够通过 IO 多路复用处理设备数据。这样既避免了忙等待造成的 CPU 浪费，也改善了固定周期轮询带来的额外响应延迟。</em></p>
 <h4 id="3-为什么-AP3216C-使用-IIO？你具体是怎么实现的？"><a href="#3-为什么-AP3216C-使用-IIO？你具体是怎么实现的？" class="headerlink" title="3 为什么 AP3216C 使用 IIO？你具体是怎么实现的？"></a>3 为什么 AP3216C 使用 IIO？你具体是怎么实现的？</h4><p><em>IIO 是 Linux 为传感器、ADC、DAC 等设备提供的标准子系统，支持统一的通道描述、原始数据读取和缓冲采集等功能。AP3216C 具有环境光、红外和接近三个测量通道，因此我将其接入 IIO 子系统，使用 Direct Mode 提供标准化原始数据读取接口。</em></p>
@@ -357,8 +552,6 @@
             <hr/>
             <div>
               
-
-
 <div
   id="blog-like-config"
   data-post-id="post-20260603-95e71548f1"
@@ -409,7 +602,7 @@
   <div class="license-box my-3">
     <div class="license-title">
       <div>八股</div>
-      <div>https://rickyduran-zh.github.io/2026/06/03/八股/</div>
+      <div>http://example.com/2026/06/03/八股/</div>
     </div>
     <div class="license-meta">
       
@@ -525,16 +718,179 @@
     </div>
 
     <div class="side-col d-none d-lg-block col-lg-2">
-      <aside class="reader-rail" aria-label="阅读导航">
-  <div class="rail-heading">文章目录 <output id="percentage">0%</output></div>
-  <nav id="chapters" aria-label="章节列表"></nav>
-  <div class="reader-tools">
-    <button type="button" data-reader="focus" aria-pressed="false">专注阅读</button>
-    <button type="button" data-reader="font" aria-pressed="false">文楷</button>
-    <button type="button" data-reader="smaller" aria-label="减小字号">A−</button>
-    <button type="button" data-reader="larger" aria-label="增大字号">A+</button>
+      
+
+<div class="widget-panel widget-panel--post" id="post-widget-panel">
+  <div class="widget-panel-inner">
+    <div class="widget-card widget-profile">
+      <span class="widget-avatar-shell">
+        <img
+          class="widget-avatar"
+          src="/img/site/avatar.png"
+          alt="avatar"
+          onerror="this.style.display='none'"
+        />
+      </span>
+      <div class="widget-profile-info">
+        <p class="widget-name">RickyDuran</p>
+        <p class="widget-bio">To know yourself.</p>
+      </div>
+
+      <div class="widget-profile-stats">
+        <a href="/archives" class="widget-stat-item">
+          <span class="widget-stat-num">42</span>
+          <span class="widget-stat-label">文章</span>
+        </a>
+        <span class="widget-stat-divider"></span>
+        <a href="/tags" class="widget-stat-item">
+          <span class="widget-stat-num">11</span>
+          <span class="widget-stat-label">标签</span>
+        </a>
+        <span class="widget-stat-divider"></span>
+        <a href="/categories" class="widget-stat-item">
+          <span class="widget-stat-num">18</span>
+          <span class="widget-stat-label">分类</span>
+        </a>
+      </div>
+
+      <a href="https://github.com/RickyDuran-zh" target="_blank" rel="noopener" class="widget-follow-btn">
+        <i class="fa-brands fa-github"></i> Follow Me
+      </a>
+
+      
+      <div class="widget-social">
+        
+          
+            <a href="https://github.com/RickyDuran-zh" title="GitHub" target="_blank" rel="noopener" class="widget-social-link">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          
+        
+      </div>
+      
+    </div>
+
+    <div class="widget-card widget-announcement">
+      <h4 class="widget-title">
+        <i class="fa-solid fa-bullhorn widget-announce-icon" aria-hidden="true"></i> 公告
+      </h4>
+      <div class="widget-announcement-text">
+        转码 or 读博 or 出道？不定期碎碎念 (`・ω・´)
+      </div>
+    </div>
+
+    <div id="toc">
+  <p class="toc-header">
+    <i class="iconfont icon-list"></i>
+    <span>目录</span>
+  </p>
+  <div class="toc-body" id="toc-body"></div>
+</div>
+
+
+
+
+    <div class="widget-card widget-recent-posts">
+      <h4 class="widget-title">
+        <i class="fa-solid fa-newspaper"></i> 最新文章
+      </h4>
+      <ul class="widget-list widget-recent-list">
+        
+        
+          <li>
+            <a href="/2026/11/25/%E9%95%9C%E5%83%8F%E6%9E%84%E5%BB%BA%E4%B8%8E%E9%83%A8%E5%B1%9E/" title="镜像构建与部属" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <img src="/img/posts/2026-11-20/cover1.png" alt="" loading="lazy" />
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">镜像构建与部属</span>
+                <span class="widget-post-date">11-25</span>
+              </span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/2026/11/20/System-Call-mmap/" title="System Call: mmap" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <img src="/img/posts/2026-11-20/0.png" alt="" loading="lazy" />
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">System Call: mmap</span>
+                <span class="widget-post-date">11-20</span>
+              </span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/2026/11/20/MCU-RTOS%20%E5%AD%A6%E4%B9%A0/" title="MCU + RTOS 学习" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <img src="/img/posts/2026-11-20/cover.png" alt="" loading="lazy" />
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">MCU + RTOS 学习</span>
+                <span class="widget-post-date">11-20</span>
+              </span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/2026/11/07/%E5%86%85%E6%A0%B8%E6%9C%BA%E5%88%B6%E8%A7%A3%E6%9E%90-%E9%94%81/" title="内核机制解析-锁" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <img src="/img/posts/2026-11-20/cover3.png" alt="" loading="lazy" />
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">内核机制解析-锁</span>
+                <span class="widget-post-date">11-07</span>
+              </span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/2026/10/28/%E7%BD%91%E7%BB%9C%E5%85%B1%E4%BA%ABssh%E5%BC%80%E5%8F%91%E6%9D%BF/" title="网络共享ssh开发板 + vnc 远程桌面" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <img src="/img/posts/2026-10-28/0.png" alt="" loading="lazy" />
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">网络共享ssh开发板 + vnc 远程桌面</span>
+                <span class="widget-post-date">10-28</span>
+              </span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/2026/10/14/Linux-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/" title="Linux 常用命令" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <img src="/img/posts/2026-11-20/cover2.png" alt="" loading="lazy" />
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">Linux 常用命令</span>
+                <span class="widget-post-date">10-14</span>
+              </span>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
   </div>
-</aside>
+</div>
 
     </div>
   </div>
@@ -548,6 +904,9 @@
 
 
 
+  
+
+
 
   
 
@@ -566,10 +925,15 @@
 
 
     
+
     
-      <a id="scroll-top-button" aria-label="返回顶部" href="#" role="button">↑</a>
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
     
-    <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
      aria-hidden="true">
   <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
     <div class="modal-content">
@@ -590,8 +954,13 @@
   </div>
 </div>
 
+    
+
+    
   </main>
-  <footer><div class="footer-inner">
+
+  <footer>
+    <div class="footer-inner">
   
     <div class="footer-content">
        <span>&copy; RickyDuran&rsquo;s Blog</span> 
@@ -600,8 +969,22 @@
   
   
 </div>
-</footer>
+
+  </footer>
+
+  <!-- Scripts -->
   
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
 
 <script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
 <script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
@@ -609,10 +992,140 @@
 <script  src="/js/plugins.js" ></script>
 
 
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
 
 
 
 
+  
+    
+      <script  src="/js/img-lazyload.js" ></script>
+    
+  
+
+
+
+
+  
+<script>
+  Fluid.utils.createScript('https://lib.baomitu.com/tocbot/4.20.1/tocbot.min.js', function() {
+    var toc = jQuery('#toc');
+    if (toc.length === 0 || !window.tocbot) { return; }
+    var boardCtn = jQuery('#board-ctn');
+    var boardTop = boardCtn.offset().top;
+
+    function isExpandAllEnabled() {
+      return CONFIG.toc && CONFIG.toc.expand_all === true;
+    }
+    function expandAllToc() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .tocbot-is-collapsed').removeClass('tocbot-is-collapsed');
+    }
+    function updateTocToggle($li, $childList) {
+      var $toggle = $li.children('.toc-toggle');
+      if ($toggle.length === 0) { return; }
+      var collapsed = $childList.hasClass('tocbot-is-collapsed');
+      $toggle
+        .toggleClass('toc-toggle-collapsed', collapsed)
+        .toggleClass('toc-toggle-expanded', !collapsed);
+    }
+    function bindTocToggle() {
+      if (!isExpandAllEnabled()) { return; }
+      jQuery('#toc-body .toc-list-item').each(function() {
+        var $li = jQuery(this);
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) {
+          if ($li.children('.toc-toggle').length === 0) {
+            $li.prepend('<span class="toc-toggle toc-toggle-placeholder" aria-hidden="true">›</span>');
+          }
+          return;
+        }
+
+        if ($li.children('.toc-toggle').length === 0) {
+          $li.prepend('<span class="toc-toggle toc-toggle-expanded" aria-hidden="true">›</span>');
+        }
+        updateTocToggle($li, $childList);
+      });
+      jQuery('#toc-body').off('click.tocToggle').on('click.tocToggle', '.toc-toggle', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var $li = jQuery(this).parent('.toc-list-item');
+        var $childList = $li.children('ol');
+        if ($childList.length === 0) { return; }
+        $childList.toggleClass('tocbot-is-collapsed');
+        updateTocToggle($li, $childList);
+      });
+      if (!window.__tocToggleObserver) {
+        window.__tocToggleObserver = new MutationObserver(function(mutations) {
+          mutations.forEach(function(mutation) {
+            if (mutation.type !== 'attributes' || mutation.attributeName !== 'class') { return; }
+            var $list = jQuery(mutation.target);
+            var $li = $list.parent('.toc-list-item');
+            if ($li.length === 0) { return; }
+            updateTocToggle($li, $list);
+          });
+        });
+        jQuery('#toc-body ol').each(function() {
+          window.__tocToggleObserver.observe(this, { attributes: true });
+        });
+      }
+    }
+    var tocConfig = Object.assign({
+      tocSelector     : '#toc-body',
+      contentSelector : '.markdown-body',
+      linkClass       : 'tocbot-link',
+      activeLinkClass : 'tocbot-active-link',
+      listClass       : 'tocbot-list',
+      isCollapsedClass: 'tocbot-is-collapsed',
+      collapsibleClass: 'tocbot-is-collapsible',
+      scrollSmooth    : true,
+      includeTitleTags: true,
+      headingsOffset  : -boardTop,
+    }, CONFIG.toc);
+    if (isExpandAllEnabled()) {
+      tocConfig.collapseDepth = 6;
+    }
+    window.tocbot.init(tocConfig);
+    if (toc.find('.toc-list-item').length > 0) {
+      toc.css('visibility', 'visible');
+    }
+    expandAllToc();
+    bindTocToggle();
+
+    Fluid.events.registerRefreshCallback(function() {
+      if ('tocbot' in window) {
+        tocbot.refresh();
+        var toc = jQuery('#toc');
+        if (toc.length === 0 || !tocbot) {
+          return;
+        }
+        if (toc.find('.toc-list-item').length > 0) {
+          toc.css('visibility', 'visible');
+        }
+        expandAllToc();
+        bindTocToggle();
+      }
+    });
+  });
+</script>
+
+
+  <script src=https://lib.baomitu.com/clipboard.js/2.0.11/clipboard.min.js></script>
+
+  <script>Fluid.plugins.codeWidget();</script>
 
 
   
@@ -669,8 +1182,11 @@
 
 
   
+<script src="/js/like-button.js"></script>
+<script src="/js/reading-progress.js"></script>
 <script src="/js/navbar-scroll.js"></script>
 <script src="/js/search-modal-fix.js"></script>
+<script src="/js/post-share.js"></script>
 
 
 
@@ -678,13 +1194,470 @@
 <!-- the boot of the theme, keep it at the bottom -->
 <script  src="/js/boot.js" ></script>
 
-  
-    
-<script src="/js/like-button.js"></script>
-<script src="/js/post-share.js"></script>
-<script src="/js/reading-progress.js"></script>
 
-  
-  
+  <!--
+  首页右侧 Widget 信息面板
+  嵌入页面内部，随页面一起滚动
+  仅在大屏非文章页显示
+
+  卡片顺序:
+    1. 博主信息
+    2. 公告 (编辑公告文字请修改下方 ANNOUNCEMENT 变量)
+    3. 最新文章
+    4. 分类
+    5. 标签云
+    6. 归档
+    7. 网站资讯
+
+  头像/名称/简介/社交链接: 修改 _config.fluid.yml 中 about 段落
+-->
+
+<div class="widget-panel" id="widget-panel">
+  <div class="widget-panel-inner">
+
+    <!-- 1. 博主信息卡片 -->
+    <div class="widget-card widget-profile">
+      <span class="widget-avatar-shell">
+        <img
+          class="widget-avatar"
+          src="/img/site/avatar.png"
+          alt="avatar"
+          onerror="this.style.display='none'"
+        />
+      </span>
+      <div class="widget-profile-info">
+        <p class="widget-name">RickyDuran</p>
+        <p class="widget-bio">To know yourself.</p>
+      </div>
+
+      <!-- 文章 / 标签 / 分类 统计 -->
+      <div class="widget-profile-stats">
+        <a href="/archives" class="widget-stat-item">
+          <span class="widget-stat-num">42</span>
+          <span class="widget-stat-label">文章</span>
+        </a>
+        <span class="widget-stat-divider"></span>
+        <a href="/tags" class="widget-stat-item">
+          <span class="widget-stat-num">11</span>
+          <span class="widget-stat-label">标签</span>
+        </a>
+        <span class="widget-stat-divider"></span>
+        <a href="/categories" class="widget-stat-item">
+          <span class="widget-stat-num">18</span>
+          <span class="widget-stat-label">分类</span>
+        </a>
+      </div>
+
+      <!-- Follow Me 按钮 -->
+      <a href="https://github.com/RickyDuran-zh" target="_blank" rel="noopener" class="widget-follow-btn">
+        <i class="fa-brands fa-github"></i> Follow Me
+      </a>
+
+      
+      <div class="widget-social">
+        
+          
+            <a href="https://github.com/RickyDuran-zh" title="GitHub" target="_blank" rel="noopener" class="widget-social-link">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          
+        
+      </div>
+      
+    </div>
+
+    <!-- 2. 公告 -->
+    <div class="widget-card widget-announcement">
+      <h4 class="widget-title">
+        <i class="fa-solid fa-bullhorn widget-announce-icon" aria-hidden="true"></i> 公告
+      </h4>
+      <div class="widget-announcement-text">
+        转码 or 读博 or 出道？不定期碎碎念 (`・ω・´)
+      </div>
+    </div>
+
+    <!-- 3. 最新文章 -->
+    <div class="widget-card widget-recent-posts">
+      <h4 class="widget-title">
+        <i class="fa-solid fa-newspaper"></i> 最新文章
+      </h4>
+      <ul class="widget-list widget-recent-list">
+        
+        
+          <li>
+            <a href="/2026/11/25/%E9%95%9C%E5%83%8F%E6%9E%84%E5%BB%BA%E4%B8%8E%E9%83%A8%E5%B1%9E/" title="镜像构建与部属" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <img src="/img/posts/2026-11-20/cover1.png" alt="" loading="lazy" />
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">镜像构建与部属</span>
+                <span class="widget-post-date">11-25</span>
+              </span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/2026/11/20/System-Call-mmap/" title="System Call: mmap" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <img src="/img/posts/2026-11-20/0.png" alt="" loading="lazy" />
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">System Call: mmap</span>
+                <span class="widget-post-date">11-20</span>
+              </span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/2026/11/20/MCU-RTOS%20%E5%AD%A6%E4%B9%A0/" title="MCU + RTOS 学习" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <img src="/img/posts/2026-11-20/cover.png" alt="" loading="lazy" />
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">MCU + RTOS 学习</span>
+                <span class="widget-post-date">11-20</span>
+              </span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/2026/11/07/%E5%86%85%E6%A0%B8%E6%9C%BA%E5%88%B6%E8%A7%A3%E6%9E%90-%E9%94%81/" title="内核机制解析-锁" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <img src="/img/posts/2026-11-20/cover3.png" alt="" loading="lazy" />
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">内核机制解析-锁</span>
+                <span class="widget-post-date">11-07</span>
+              </span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/2026/10/28/%E7%BD%91%E7%BB%9C%E5%85%B1%E4%BA%ABssh%E5%BC%80%E5%8F%91%E6%9D%BF/" title="网络共享ssh开发板 + vnc 远程桌面" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <img src="/img/posts/2026-10-28/0.png" alt="" loading="lazy" />
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">网络共享ssh开发板 + vnc 远程桌面</span>
+                <span class="widget-post-date">10-28</span>
+              </span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/2026/10/14/Linux-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/" title="Linux 常用命令" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <img src="/img/posts/2026-11-20/cover2.png" alt="" loading="lazy" />
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">Linux 常用命令</span>
+                <span class="widget-post-date">10-14</span>
+              </span>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+
+    <!-- 4. 分类 -->
+    
+    <div class="widget-card widget-categories">
+      <h4 class="widget-title">
+        <i class="fa-solid fa-folder-open"></i> 分类
+      </h4>
+      <ul class="widget-list">
+        
+          <li>
+            <a href="/categories/IMX6ULL/">
+              <span class="widget-cat-name">IMX6ULL</span>
+              <span class="widget-cat-count">11</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/categories/%E5%88%B7%E9%A2%98/">
+              <span class="widget-cat-name">刷题</span>
+              <span class="widget-cat-count">7</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/categories/%E9%9A%8F%E7%AC%94/">
+              <span class="widget-cat-name">随笔</span>
+              <span class="widget-cat-count">5</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/categories/Linux/">
+              <span class="widget-cat-name">Linux</span>
+              <span class="widget-cat-count">4</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/categories/RK3588S2/">
+              <span class="widget-cat-name">RK3588S2</span>
+              <span class="widget-cat-count">4</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/categories/CPP/">
+              <span class="widget-cat-name">CPP</span>
+              <span class="widget-cat-count">3</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/categories/Tools/">
+              <span class="widget-cat-name">Tools</span>
+              <span class="widget-cat-count">2</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/categories/Kernel/">
+              <span class="widget-cat-name">Kernel</span>
+              <span class="widget-cat-count">2</span>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+    
+
+    <!-- 5. 标签云（迷你版） -->
+    
+    <div class="widget-card widget-tags">
+      <h4 class="widget-title">
+        <i class="fa-solid fa-hashtag"></i> 标签
+      </h4>
+      <div class="widget-tag-cloud">
+        
+          <a href="/tags/%E6%8A%80%E6%9C%AF/" class="widget-tag-item" style="font-size: 1.262857142857143rem">
+            #技术
+          </a>
+        
+          <a href="/tags/%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91/" class="widget-tag-item" style="font-size: 1.0057142857142858rem">
+            #项目开发
+          </a>
+        
+          <a href="/tags/%E7%AE%97%E6%B3%95/" class="widget-tag-item" style="font-size: 0.9199999999999999rem">
+            #算法
+          </a>
+        
+          <a href="/tags/%E7%94%9F%E6%B4%BB/" class="widget-tag-item" style="font-size: 0.8628571428571429rem">
+            #生活
+          </a>
+        
+          <a href="/tags/Language-Philosophy/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
+            #Language Philosophy
+          </a>
+        
+          <a href="/tags/Tutorial/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
+            #Tutorial
+          </a>
+        
+          <a href="/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%88%86%E4%BA%AB/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
+            #工作流分享
+          </a>
+        
+          <a href="/tags/%E6%8A%80%E6%9C%AF%E5%AD%A6%E4%B9%A0/" class="widget-tag-item" style="font-size: 0.7771428571428571rem">
+            #技术学习
+          </a>
+        
+          <a href="/tags/%E8%AF%BE%E7%A8%8B%E8%87%AA%E5%AD%A6/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
+            #课程自学
+          </a>
+        
+          <a href="/tags/%E6%8A%80%E6%9C%AF%E8%A7%A3%E6%9E%90/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
+            #技术解析
+          </a>
+        
+          <a href="/tags/%E5%85%AB%E8%82%A1/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
+            #八股
+          </a>
+        
+      </div>
+    </div>
+    
+
+    <!-- 6. 归档 -->
+    <div class="widget-card widget-archives">
+      <h4 class="widget-title">
+        <i class="fa-solid fa-calendar-days"></i> 归档
+      </h4>
+      <ul class="widget-list">
+        
+        
+        
+        
+          <li>
+            <a href="/archives">
+              <span class="widget-archive-month">2026 年 11 月</span>
+              <span class="widget-archive-count">4 篇</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/archives">
+              <span class="widget-archive-month">2026 年 10 月</span>
+              <span class="widget-archive-count">2 篇</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/archives">
+              <span class="widget-archive-month">2026 年 09 月</span>
+              <span class="widget-archive-count">1 篇</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/archives">
+              <span class="widget-archive-month">2026 年 08 月</span>
+              <span class="widget-archive-count">5 篇</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/archives">
+              <span class="widget-archive-month">2026 年 07 月</span>
+              <span class="widget-archive-count">5 篇</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/archives">
+              <span class="widget-archive-month">2026 年 06 月</span>
+              <span class="widget-archive-count">10 篇</span>
+            </a>
+          </li>
+        
+      </ul>
+      <a href="/archives" class="widget-more-link">
+        查看全部归档 <i class="fa-solid fa-chevron-right"></i>
+      </a>
+    </div>
+
+    <!-- 7. 网站资讯 -->
+    <div class="widget-card widget-site-info">
+      <h4 class="widget-title">
+        <i class="fa-solid fa-chart-pie"></i> 网站资讯
+      </h4>
+      <div class="widget-info-grid">
+        <div class="widget-info-item">
+          <span class="widget-info-value">42</span>
+          <span class="widget-info-label">文章</span>
+        </div>
+        <div class="widget-info-item">
+          <span class="widget-info-value">11</span>
+          <span class="widget-info-label">标签</span>
+        </div>
+        <div class="widget-info-item">
+          <span class="widget-info-value">18</span>
+          <span class="widget-info-label">分类</span>
+        </div>
+        <div class="widget-info-item">
+          <span class="widget-info-value widget-info-running" id="site-running-days">--</span>
+          <span class="widget-info-label">运行天数</span>
+        </div>
+      </div>
+      
+      <div class="widget-info-footer">
+        <span>最后更新：2026-11-25</span>
+      </div>
+      
+    </div>
+
+  </div>
+</div>
+
+<script>
+(function() {
+  'use strict';
+  var panel = document.getElementById('widget-panel');
+  if (!panel) return;
+  var isPostPage = Boolean(document.querySelector('.markdown-body'));
+  if (isPostPage) {
+    panel.remove();
+    return;
+  }
+
+  // 将 Widget 移入内容容器，作为 Flex 双栏的侧边栏
+  function placeWidget() {
+    var container = document.querySelector('.container.nopadding-x-md');
+    if (!container) return;
+
+    if (window.innerWidth >= 1200) {
+      // 大屏：移入容器末尾 → CSS Flex 并排
+      if (panel.parentNode !== container) {
+        container.appendChild(panel);
+      }
+      container.classList.add('has-widget');
+      panel.style.display = '';
+    } else {
+      // 小屏：放在主内容容器之后、页脚之前
+      container.classList.remove('has-widget');
+      if (panel.previousElementSibling !== container) {
+        container.insertAdjacentElement('afterend', panel);
+      }
+      panel.style.display = '';
+    }
+  }
+
+  // DOM 就绪后执行
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', placeWidget);
+  } else {
+    placeWidget();
+  }
+  window.addEventListener('resize', placeWidget, { passive: true });
+
+  // 计算网站运行天数
+  (function() {
+    var el = document.getElementById('site-running-days');
+    if (!el) return;
+    var firstPostDate = '2026-04-28';
+    if (!firstPostDate) { el.textContent = '--'; return; }
+    var start = new Date(firstPostDate);
+    var now = new Date();
+    var days = Math.floor((now - start) / (1000 * 60 * 60 * 24));
+    if (days >= 365) {
+      var years = Math.floor(days / 365);
+      var remain = days % 365;
+      el.textContent = years + '年' + (remain > 30 ? Math.floor(remain / 30) + '月' : '');
+    } else if (days >= 30) {
+      el.textContent = Math.floor(days / 30) + '月';
+    } else {
+      el.textContent = days + '天';
+    }
+  })();
+})();
+</script>
+
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
 </body>
 </html>

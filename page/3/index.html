@@ -1,6 +1,8 @@
 
+
 <!DOCTYPE html>
-<html lang="zh-CN" data-default-color-scheme="auto">
+<html lang="zh-CN" data-default-color-scheme=auto>
+
 
 
 <head><!-- hexo injector head_begin start --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><!-- hexo injector head_begin end -->
@@ -20,7 +22,7 @@
     <meta name="description" content="Daily life, coding, and everything in between">
 <meta property="og:type" content="website">
 <meta property="og:title" content="RickyDuran&#39;s Blog">
-<meta property="og:url" content="https://rickyduran-zh.github.io/page/3/index.html">
+<meta property="og:url" content="http://example.com/page/3/index.html">
 <meta property="og:site_name" content="RickyDuran&#39;s Blog">
 <meta property="og:description" content="Daily life, coding, and everything in between">
 <meta property="og:locale" content="zh_CN">
@@ -63,16 +65,14 @@
 <link rel="stylesheet" href="/fonts/jetbrains-mono/400.css">
 <link rel="stylesheet" href="/fonts/jetbrains-mono/400-italic.css">
 <link rel="stylesheet" href="/fonts/jetbrains-mono/700.css">
-<link rel="stylesheet" href="/css/custom.css">
-<link rel="stylesheet" href="/css/journal.css">
-<link rel="stylesheet" href="/css/reading.css">
+<link rel="stylesheet" href="/css/custom.css?v=20260918-03.css">
 
 
 
   <script id="fluid-configs">
     var Fluid = window.Fluid || {};
     Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"rickyduran-zh.github.io","root":"/","version":"1.9.9","typing":{"enable":false,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":false,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":false,"default":"TEXT"},"copy_btn":false,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":false,"loading_img":"/img/loading.gif","onlypost":true,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
+    var CONFIG = {"hostname":"example.com","root":"/","version":"1.9.9","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":true,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
 
     if (CONFIG.web_analytics.follow_dnt) {
       var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
@@ -87,215 +87,931 @@
   
 <meta name="generator" content="Hexo 8.1.1"></head>
 
-<body class="home-page">
+
+<body>
   
+
   <header>
-<nav id="site-nav" aria-label="主导航">
-  <div class="nav-inner">
-    <a class="wordmark" href="/">
-      <img width="30" height="30" src="/img/site/favicon-32x32.png" alt="">RickyDuran<span>.</span>
+    
+
+<div class="header-inner" style="height: 70vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="/">
+      <strong>RickyDuran&#39;s Blog</strong>
     </a>
-    <div id="nav-links">
-      
-        <a href="/" aria-current="page">首页</a>
-      
-        <a href="/projects/" >项目</a>
-      
-        <a href="/archives/" >归档</a>
-      
-        <a href="/categories/" >分类</a>
-      
-        <a href="/tags/" >标签</a>
-      
-        <a href="/about/" >关于</a>
-      
-    </div>
-    
-      <button id="search-btn" type="button" aria-label="搜索文章" title="搜索文章 (Ctrl / ⌘ + K)" data-toggle="modal" data-target="#modalSearch">
-        <svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5 5"/></svg>
-      </button>
-    
-    <button id="color-toggle-btn" type="button" aria-label="切换明暗主题"><i class="iconfont icon-dark" id="color-toggle-icon"></i></button>
-    <button id="open-nav" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="菜单">
-      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
     </button>
+
+    <!-- Collapsible content (desktop) -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/" target="_self">
+                <i class="fa-solid fa-house"></i>
+                <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/archives/" target="_self">
+                <i class="fa-solid fa-box-archive"></i>
+                <span>归档</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/categories/" target="_self">
+                <i class="fa-solid fa-layer-group"></i>
+                <span>分类</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/tags/" target="_self">
+                <i class="fa-solid fa-tags"></i>
+                <span>标签</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/about/" target="_self">
+                <i class="fa-solid fa-circle-user"></i>
+                <span>关于</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
   </div>
 </nav>
 
-  <div class="masthead" style="--hero-height:56svh">
-    <img class="mast-art" fetchpriority="high" alt="" src="/img/site/home-background.jpg"
-         srcset="/img/responsive/133c40309b01d8cc-760.webp 760w, /img/site/home-background.jpg 1440w, /img/site/home-background.jpg 1920w" sizes="100vw">
-    <div class="mast-copy">
-      
-        <h1>RickyDuran<span>.</span></h1>
-        <p class="motto">To know yourself.</p>
-        <div class="subjects">Embedded Linux <b>·</b> Audio &amp; Video <b>·</b> Edge AI</div>
-      
+<!-- Mobile grid menu overlay -->
+<div id="mobile-grid-menu" class="d-lg-none">
+  <div class="mobile-grid-menu-inner">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="fa-solid fa-house"></i>
+                  <span>首页</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/archives/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="fa-solid fa-box-archive"></i>
+                  <span>归档</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/categories/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="fa-solid fa-layer-group"></i>
+                  <span>分类</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/tags/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="fa-solid fa-tags"></i>
+                  <span>标签</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="/about/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="fa-solid fa-circle-user"></i>
+                  <span>关于</span>
+                </div>
+              </a>
+            </div>
+          
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
+            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-search"></i>
+                <span>搜索</span>
+              </div>
+            </a>
+          </div>
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
+               data-label-light="开灯"
+               data-label-dark="关灯">
+            <a href="javascript:;" aria-label="Color Toggle">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
+                <span id="mobile-color-toggle-label">关灯</span>
+              </div>
+            </a>
+          </div>
+        
+      </div>
     </div>
-    <a href="#board" class="go-down" aria-label="查看文章"><svg viewBox="0 0 24 24"><path d="M12 4v15m-7-7 7 7 7-7"/></svg></a>
   </div>
-
-</header>
-  <main>
-    
-      <div class="journal-shell with-rail">
-        <div id="board">
-          
-          
-
-<div class="feed-header"><h2 class="section-name">文章列表</h2>
-  <a href="/archives/">全部 42 篇 ↗</a>
 </div>
 
-<article class="entry">
-  <a href="/2026/06/16/Algorithm-Leetcode-%E5%89%8D%E7%BC%80%E5%92%8C-%E5%B7%AE%E5%88%86-%E6%BB%91%E5%8A%A8%E7%AA%97%E5%8F%A3-%E5%8F%8C%E6%8C%87%E9%92%88-%E5%8D%95%E8%B0%83%E6%A0%88/" tabindex="-1" aria-hidden="true" class="entry-photo">
-    <img src="/img/responsive/3109c298297a6273-760.webp" srcset="/img/responsive/3109c298297a6273-400.webp 400w, /img/responsive/3109c298297a6273-760.webp 760w" sizes="(max-width: 650px) 92vw, 320px" alt="" loading="eager" decoding="async">
-  </a>
-  <div class="entry-body">
-    <div class="entry-meta">
-      <a href="/categories/%E5%88%B7%E9%A2%98/">刷题</a>
-      <time datetime="2026-06-16">2026.06.16</time>
-    </div>
-    <h2><a href="/2026/06/16/Algorithm-Leetcode-%E5%89%8D%E7%BC%80%E5%92%8C-%E5%B7%AE%E5%88%86-%E6%BB%91%E5%8A%A8%E7%AA%97%E5%8F%A3-%E5%8F%8C%E6%8C%87%E9%92%88-%E5%8D%95%E8%B0%83%E6%A0%88/">Algorithm-Leetcode-前缀和/差分/滑动窗口/双指针/单调栈</a></h2>
-    <p>这一辑是小技巧，前缀/滑动窗口/双指针/单调栈/大小根堆结构/哈希表等。</p>
-    <div class="entry-tags"><a href="/tags/%E7%AE%97%E6%B3%95/"># 算法</a></div>
-  </div>
-</article>
+  
 
-<article class="entry">
-  <a href="/2026/06/13/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day7/" tabindex="-1" aria-hidden="true" class="entry-photo">
-    <img src="/img/responsive/cf3170b0312dfbb9-755.webp" srcset="/img/responsive/cf3170b0312dfbb9-400.webp 400w, /img/responsive/cf3170b0312dfbb9-755.webp 760w" sizes="(max-width: 650px) 92vw, 320px" alt="" loading="lazy" decoding="async">
-  </a>
-  <div class="entry-body">
-    <div class="entry-meta">
-      <a href="/categories/IMX6ULL/">IMX6ULL</a>
-      <time datetime="2026-06-13">2026.06.13</time>
-    </div>
-    <h2><a href="/2026/06/13/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day7/">IMX6ULL-项目开发-Day7</a></h2>
-    <p>EdgeGuard-6ULL: 基于 Logitech B525 的摄像头 AI 视觉 P1-P3 开发日志</p>
-    <div class="entry-tags"><a href="/tags/%E6%8A%80%E6%9C%AF/"># 技术</a><a href="/tags/%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91/"># 项目开发</a></div>
-  </div>
-</article>
+<div id="banner" class="banner" parallax=true
+     style="background: url('/img/site/home-background.jpg') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.45)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle" data-typed-text="To know yourself."></span>
+          
+        </div>
 
-<article class="entry">
-  <a href="/2026/06/11/Algorithm-Leetcode-%E6%90%9C%E7%B4%A2/" tabindex="-1" aria-hidden="true" class="entry-photo">
-    <img src="/img/responsive/3109c298297a6273-760.webp" srcset="/img/responsive/3109c298297a6273-400.webp 400w, /img/responsive/3109c298297a6273-760.webp 760w" sizes="(max-width: 650px) 92vw, 320px" alt="" loading="lazy" decoding="async">
-  </a>
-  <div class="entry-body">
-    <div class="entry-meta">
-      <a href="/categories/%E5%88%B7%E9%A2%98/">刷题</a>
-      <time datetime="2026-06-11">2026.06.11</time>
-    </div>
-    <h2><a href="/2026/06/11/Algorithm-Leetcode-%E6%90%9C%E7%B4%A2/">Algorithm-Leetcode-搜索</a></h2>
-    <p>这一辑是搜索，宽度优先、深度优先搜索(回溯 + 剪枝)、二分搜索。</p>
-    <div class="entry-tags"><a href="/tags/%E7%AE%97%E6%B3%95/"># 算法</a></div>
-  </div>
-</article>
+        
+      </div>
 
-<article class="entry">
-  <a href="/2026/06/07/Algorithm-Leetcode-%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92DP/" tabindex="-1" aria-hidden="true" class="entry-photo">
-    <img src="/img/responsive/3109c298297a6273-760.webp" srcset="/img/responsive/3109c298297a6273-400.webp 400w, /img/responsive/3109c298297a6273-760.webp 760w" sizes="(max-width: 650px) 92vw, 320px" alt="" loading="lazy" decoding="async">
-  </a>
-  <div class="entry-body">
-    <div class="entry-meta">
-      <a href="/categories/%E5%88%B7%E9%A2%98/">刷题</a>
-      <time datetime="2026-06-07">2026.06.07</time>
+      
+        <div class="scroll-down-bar">
+          <i class="iconfont icon-arrowdown"></i>
+        </div>
+      
     </div>
-    <h2><a href="/2026/06/07/Algorithm-Leetcode-%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92DP/">Algorithm-Leetcode-动态规划DP</a></h2>
-    <p>这一辑是动态规划 DP 专题。 1 解决该问题的过程能否利用到子问题的解？ 2 如果可以怎么用 dp 数组记录下子问题的解(记忆化搜索)，dp 数组的含义？ 3 递推公式，状态转移方程？ …</p>
-    <div class="entry-tags"><a href="/tags/%E7%AE%97%E6%B3%95/"># 算法</a></div>
   </div>
-</article>
+</div>
 
-<article class="entry">
-  <a href="/2026/06/03/%E5%85%AB%E8%82%A1/" tabindex="-1" aria-hidden="true" class="entry-photo">
-    <img src="/img/responsive/c4cca8ece017cefe-760.webp" srcset="/img/responsive/c4cca8ece017cefe-400.webp 400w, /img/responsive/c4cca8ece017cefe-760.webp 760w" sizes="(max-width: 650px) 92vw, 320px" alt="" loading="lazy" decoding="async">
-  </a>
-  <div class="entry-body">
-    <div class="entry-meta">
-      <a href="/categories/%E6%89%AB%E7%9B%B2/">扫盲</a>
-      <time datetime="2026-06-03">2026.06.03</time>
-    </div>
-    <h2><a href="/2026/06/03/%E5%85%AB%E8%82%A1/">八股</a></h2>
-    <p>这是一辑 OS，Coding Language(主要是 C/C++)，数据结构实现，Linux 驱动和应用相关的八股。可以作为拾遗和复盘(持续连载中)。</p>
-    <div class="entry-tags"><a href="/tags/%E5%85%AB%E8%82%A1/"># 八股</a></div>
-  </div>
-</article>
 
-<article class="entry">
-  <a href="/2026/06/01/%E4%B9%85%E8%BF%9D%E7%9A%84%E4%BA%94%E6%9C%88%E6%80%BB%E7%BB%93-%E8%B5%B6ppt%E7%89%88/" tabindex="-1" aria-hidden="true" class="entry-photo">
-    <img src="/img/responsive/d7985be974abf5ba-760.webp" srcset="/img/responsive/d7985be974abf5ba-400.webp 400w, /img/responsive/d7985be974abf5ba-760.webp 760w" sizes="(max-width: 650px) 92vw, 320px" alt="" loading="lazy" decoding="async">
-  </a>
-  <div class="entry-body">
-    <div class="entry-meta">
-      <a href="/categories/%E9%9A%8F%E7%AC%94/">随笔</a>
-      <time datetime="2026-06-01">2026.06.01</time>
-    </div>
-    <h2><a href="/2026/06/01/%E4%B9%85%E8%BF%9D%E7%9A%84%E4%BA%94%E6%9C%88%E6%80%BB%E7%BB%93-%E8%B5%B6ppt%E7%89%88/">久违的五月总结(赶ppt版)</a></h2>
-    <p>五月稀里糊涂就过去了，打算每个月都写一个总结，这次甚至不知道 cover 选什么，也真是蛮草率的。随便贴了一张五一去上海的路边 live 吧(传媒港和西岸梦中心)，还是蛮喜欢的哎，超级赞的…</p>
-    <div class="entry-tags"><a href="/tags/%E7%94%9F%E6%B4%BB/"># 生活</a></div>
-  </div>
-</article>
 
-<article class="entry">
-  <a href="/2026/06/01/Algorithm-Leetcode-%E4%BA%8C%E5%8F%89%E6%A0%91/" tabindex="-1" aria-hidden="true" class="entry-photo">
-    <img src="/img/responsive/3109c298297a6273-760.webp" srcset="/img/responsive/3109c298297a6273-400.webp 400w, /img/responsive/3109c298297a6273-760.webp 760w" sizes="(max-width: 650px) 92vw, 320px" alt="" loading="lazy" decoding="async">
-  </a>
-  <div class="entry-body">
-    <div class="entry-meta">
-      <a href="/categories/%E5%88%B7%E9%A2%98/">刷题</a>
-      <time datetime="2026-06-01">2026.06.01</time>
-    </div>
-    <h2><a href="/2026/06/01/Algorithm-Leetcode-%E4%BA%8C%E5%8F%89%E6%A0%91/">Algorithm-Leetcode-二叉树</a></h2>
-    <p>这一辑是二叉树专题，练习递归ing。 Oh, fuck you, recursion!</p>
-    <div class="entry-tags"><a href="/tags/%E7%AE%97%E6%B3%95/"># 算法</a></div>
-  </div>
-</article>
+</div>
 
-<article class="entry">
-  <a href="/2026/05/30/Algorithm-Leetcode-%E5%AD%97%E7%AC%A6%E4%B8%B2/" tabindex="-1" aria-hidden="true" class="entry-photo">
-    <img src="/img/responsive/3109c298297a6273-760.webp" srcset="/img/responsive/3109c298297a6273-400.webp 400w, /img/responsive/3109c298297a6273-760.webp 760w" sizes="(max-width: 650px) 92vw, 320px" alt="" loading="lazy" decoding="async">
-  </a>
-  <div class="entry-body">
-    <div class="entry-meta">
-      <a href="/categories/%E5%88%B7%E9%A2%98/">刷题</a>
-      <time datetime="2026-05-30">2026.05.30</time>
-    </div>
-    <h2><a href="/2026/05/30/Algorithm-Leetcode-%E5%AD%97%E7%AC%A6%E4%B8%B2/">Algorithm-Leetcode-字符串</a></h2>
-    <p>这一辑是字符串专题。 3 无重复字符的最长子串22 括号生成49 字母异位词分组394 字符串解码 3 无重复字符的最长子串 22 括号生成dfs + 回溯 49 字母异位词分组哈希表 字…</p>
-    <div class="entry-tags"><a href="/tags/%E7%AE%97%E6%B3%95/"># 算法</a></div>
-  </div>
-</article>
+  </header>
 
-<article class="entry">
-  <a href="/2026/05/29/Algorithm-Leetcode-%E9%93%BE%E8%A1%A8/" tabindex="-1" aria-hidden="true" class="entry-photo">
-    <img src="/img/responsive/3109c298297a6273-760.webp" srcset="/img/responsive/3109c298297a6273-400.webp 400w, /img/responsive/3109c298297a6273-760.webp 760w" sizes="(max-width: 650px) 92vw, 320px" alt="" loading="lazy" decoding="async">
-  </a>
-  <div class="entry-body">
-    <div class="entry-meta">
-      <a href="/categories/%E5%88%B7%E9%A2%98/">刷题</a>
-      <time datetime="2026-05-29">2026.05.29</time>
-    </div>
-    <h2><a href="/2026/05/29/Algorithm-Leetcode-%E9%93%BE%E8%A1%A8/">Algorithm-Leetcode-链表</a></h2>
-    <p>好久没刷算法题了，新开一个。这是唯一能让我找到确定感的事情了，要么 AC 要么 不被 AC。</p>
-    <div class="entry-tags"><a href="/tags/%E7%AE%97%E6%B3%95/"># 算法</a></div>
-  </div>
-</article>
+  <main>
+    
+      <div class="container nopadding-x-md">
+        <div id="board"
+          >
+          
+          <div class="container">
+            <div class="row">
+              <div class="col-12 col-md-10 m-auto">
+                
 
-<article class="entry">
-  <a href="/2026/05/27/%E6%97%A5%E5%B8%B8%E5%BC%80%E5%8F%91%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%92%8C%E5%B8%B8%E7%94%A8%E6%8C%87%E4%BB%A4/" tabindex="-1" aria-hidden="true" class="entry-photo">
-    <img src="/img/responsive/c2f8ee677c844c46-760.webp" srcset="/img/responsive/c2f8ee677c844c46-400.webp 400w, /img/responsive/c2f8ee677c844c46-760.webp 760w" sizes="(max-width: 650px) 92vw, 320px" alt="" loading="lazy" decoding="async">
-  </a>
-  <div class="entry-body">
-    <div class="entry-meta">
-      <a href="/categories/IMX6ULL/">IMX6ULL</a>
-      <time datetime="2026-05-27">2026.05.27</time>
-    </div>
-    <h2><a href="/2026/05/27/%E6%97%A5%E5%B8%B8%E5%BC%80%E5%8F%91%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%92%8C%E5%B8%B8%E7%94%A8%E6%8C%87%E4%BB%A4/">日常开发工作流和常用指令</a></h2>
-    <p>Notion真的好垃圾啊，一点都不想用，超级笨重，页面加载超久，内存占用还多，真的好垃圾，但是我的一些常用指令都放在了 Notion 中，现在立刻做一个相关工作流和常用指令的移植。</p>
-    <div class="entry-tags"><a href="/tags/%E6%8A%80%E6%9C%AF/"># 技术</a><a href="/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%88%86%E4%BA%AB/"># 工作流分享</a></div>
+<h1 style="display: none">RickyDuran&#39;s Blog</h1>
+
+  <div class="row mx-auto index-card">
+    
+    
+      <div class="col-12 col-md-4 m-auto index-img">
+        <a href="/2026/06/26/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day8/" target="_self">
+          <img src="/img/posts/shared/imx6ull.png" alt="IMX6ULL-项目开发-Day8">
+        </a>
+      </div>
+    
+    <article class="col-12 col-md-8 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/2026/06/26/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day8/" target="_self">
+          IMX6ULL-项目开发-Day8
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt " href="/2026/06/26/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day8/" target="_self">
+        <div>
+          概述 EdgeGuard-6ULL: 项目自动化编译、部署以及优化。   1 MPU6050 FIFO 流式接口给原有的 MPU6050 增加一条连续的数据流通道：sensor 200Hz 采样并写入
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+          <div class="post-meta mr-3">
+            <i class="iconfont icon-date"></i>
+            <time datetime="2026-06-26 11:59" pubdate>
+              2026-06-26
+            </time>
+          </div>
+        
+        
+          <div class="post-meta mr-3 d-flex align-items-center">
+            <i class="iconfont icon-category"></i>
+            
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/IMX6ULL/" class="category-chain-item">IMX6ULL</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+          </div>
+        
+        
+          <div class="post-meta">
+            <i class="iconfont icon-tags"></i>
+            
+              <a href="/tags/%E6%8A%80%E6%9C%AF/">#技术</a>
+            
+              <a href="/tags/%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91/">#项目开发</a>
+            
+          </div>
+        
+      </div>
+    </article>
   </div>
-</article>
+
+  <div class="row mx-auto index-card">
+    
+    
+      <div class="col-12 col-md-4 m-auto index-img">
+        <a href="/2026/06/17/Algorithm-DataStructure/" target="_self">
+          <img src="/img/posts/shared/algorithm.png" alt="Algorithm-DataStructure">
+        </a>
+      </div>
+    
+    <article class="col-12 col-md-8 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/2026/06/17/Algorithm-DataStructure/" target="_self">
+          Algorithm-DataStructure
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt " href="/2026/06/17/Algorithm-DataStructure/" target="_self">
+        <div>
+          概述 这一辑主要是一些基本数据结构的实现。  包括用数组模拟栈或队列；前缀树的构建；Map 图结构的构建；手搓二叉树等。自己手搓数据结构，或者用静态数组模拟的方式节省内存空间。 数据结构Stack &
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+          <div class="post-meta mr-3">
+            <i class="iconfont icon-date"></i>
+            <time datetime="2026-06-17 11:34" pubdate>
+              2026-06-17
+            </time>
+          </div>
+        
+        
+          <div class="post-meta mr-3 d-flex align-items-center">
+            <i class="iconfont icon-category"></i>
+            
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/%E5%88%B7%E9%A2%98/" class="category-chain-item">刷题</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+          </div>
+        
+        
+          <div class="post-meta">
+            <i class="iconfont icon-tags"></i>
+            
+              <a href="/tags/%E7%AE%97%E6%B3%95/">#算法</a>
+            
+          </div>
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
+      <div class="col-12 col-md-4 m-auto index-img">
+        <a href="/2026/06/16/Algorithm-Leetcode-%E5%89%8D%E7%BC%80%E5%92%8C-%E5%B7%AE%E5%88%86-%E6%BB%91%E5%8A%A8%E7%AA%97%E5%8F%A3-%E5%8F%8C%E6%8C%87%E9%92%88-%E5%8D%95%E8%B0%83%E6%A0%88/" target="_self">
+          <img src="/img/posts/shared/algorithm.png" alt="Algorithm-Leetcode-前缀和/差分/滑动窗口/双指针/单调栈">
+        </a>
+      </div>
+    
+    <article class="col-12 col-md-8 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/2026/06/16/Algorithm-Leetcode-%E5%89%8D%E7%BC%80%E5%92%8C-%E5%B7%AE%E5%88%86-%E6%BB%91%E5%8A%A8%E7%AA%97%E5%8F%A3-%E5%8F%8C%E6%8C%87%E9%92%88-%E5%8D%95%E8%B0%83%E6%A0%88/" target="_self">
+          Algorithm-Leetcode-前缀和/差分/滑动窗口/双指针/单调栈
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt " href="/2026/06/16/Algorithm-Leetcode-%E5%89%8D%E7%BC%80%E5%92%8C-%E5%B7%AE%E5%88%86-%E6%BB%91%E5%8A%A8%E7%AA%97%E5%8F%A3-%E5%8F%8C%E6%8C%87%E9%92%88-%E5%8D%95%E8%B0%83%E6%A0%88/" target="_self">
+        <div>
+          概述 这一辑是小技巧，前缀&#x2F;滑动窗口&#x2F;双指针&#x2F;单调栈&#x2F;大小根堆结构&#x2F;哈希表等。  单调栈: 在线性的时间复杂度内，找到数组中每个元素左边&#x2F;右
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+          <div class="post-meta mr-3">
+            <i class="iconfont icon-date"></i>
+            <time datetime="2026-06-16 10:51" pubdate>
+              2026-06-16
+            </time>
+          </div>
+        
+        
+          <div class="post-meta mr-3 d-flex align-items-center">
+            <i class="iconfont icon-category"></i>
+            
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/%E5%88%B7%E9%A2%98/" class="category-chain-item">刷题</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+          </div>
+        
+        
+          <div class="post-meta">
+            <i class="iconfont icon-tags"></i>
+            
+              <a href="/tags/%E7%AE%97%E6%B3%95/">#算法</a>
+            
+          </div>
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
+      <div class="col-12 col-md-4 m-auto index-img">
+        <a href="/2026/06/13/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day7/" target="_self">
+          <img src="/img/posts/shared/imx6ull.png" alt="IMX6ULL-项目开发-Day7">
+        </a>
+      </div>
+    
+    <article class="col-12 col-md-8 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/2026/06/13/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day7/" target="_self">
+          IMX6ULL-项目开发-Day7
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt " href="/2026/06/13/IMX6ULL-%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91-Day7/" target="_self">
+        <div>
+          概述 EdgeGuard-6ULL: 基于 Logitech B525 的摄像头 AI 视觉  P1-P3 开发日志   P1 USB摄像头 + 运动检测(拍照 检测画面变化 Motion) 目标：拍
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+          <div class="post-meta mr-3">
+            <i class="iconfont icon-date"></i>
+            <time datetime="2026-06-13 21:24" pubdate>
+              2026-06-13
+            </time>
+          </div>
+        
+        
+          <div class="post-meta mr-3 d-flex align-items-center">
+            <i class="iconfont icon-category"></i>
+            
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/IMX6ULL/" class="category-chain-item">IMX6ULL</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+          </div>
+        
+        
+          <div class="post-meta">
+            <i class="iconfont icon-tags"></i>
+            
+              <a href="/tags/%E6%8A%80%E6%9C%AF/">#技术</a>
+            
+              <a href="/tags/%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91/">#项目开发</a>
+            
+          </div>
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
+      <div class="col-12 col-md-4 m-auto index-img">
+        <a href="/2026/06/11/Algorithm-Leetcode-%E6%90%9C%E7%B4%A2/" target="_self">
+          <img src="/img/posts/shared/algorithm.png" alt="Algorithm-Leetcode-搜索">
+        </a>
+      </div>
+    
+    <article class="col-12 col-md-8 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/2026/06/11/Algorithm-Leetcode-%E6%90%9C%E7%B4%A2/" target="_self">
+          Algorithm-Leetcode-搜索
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt " href="/2026/06/11/Algorithm-Leetcode-%E6%90%9C%E7%B4%A2/" target="_self">
+        <div>
+          概述(完结) 这一辑是搜索，宽度优先、深度优先搜索(回溯 + 剪枝)、二分搜索。  包含典型的排列或者组合问题。 题号17 电话号码的字母组合(哈希表 + dfs + 回溯)39 组合总和(dfs +
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+          <div class="post-meta mr-3">
+            <i class="iconfont icon-date"></i>
+            <time datetime="2026-06-11 20:52" pubdate>
+              2026-06-11
+            </time>
+          </div>
+        
+        
+          <div class="post-meta mr-3 d-flex align-items-center">
+            <i class="iconfont icon-category"></i>
+            
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/%E5%88%B7%E9%A2%98/" class="category-chain-item">刷题</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+          </div>
+        
+        
+          <div class="post-meta">
+            <i class="iconfont icon-tags"></i>
+            
+              <a href="/tags/%E7%AE%97%E6%B3%95/">#算法</a>
+            
+          </div>
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
+      <div class="col-12 col-md-4 m-auto index-img">
+        <a href="/2026/06/07/Algorithm-Leetcode-%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92DP/" target="_self">
+          <img src="/img/posts/shared/algorithm.png" alt="Algorithm-Leetcode-动态规划DP">
+        </a>
+      </div>
+    
+    <article class="col-12 col-md-8 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/2026/06/07/Algorithm-Leetcode-%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92DP/" target="_self">
+          Algorithm-Leetcode-动态规划DP
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt " href="/2026/06/07/Algorithm-Leetcode-%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92DP/" target="_self">
+        <div>
+          概述 这一辑是动态规划 DP 专题。  1 解决该问题的过程能否利用到子问题的解？ 2 如果可以怎么用 dp 数组记录下子问题的解(记忆化搜索)，dp 数组的含义？  3 递推公式，状态转移方程？ 4
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+          <div class="post-meta mr-3">
+            <i class="iconfont icon-date"></i>
+            <time datetime="2026-06-07 14:16" pubdate>
+              2026-06-07
+            </time>
+          </div>
+        
+        
+          <div class="post-meta mr-3 d-flex align-items-center">
+            <i class="iconfont icon-category"></i>
+            
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/%E5%88%B7%E9%A2%98/" class="category-chain-item">刷题</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+          </div>
+        
+        
+          <div class="post-meta">
+            <i class="iconfont icon-tags"></i>
+            
+              <a href="/tags/%E7%AE%97%E6%B3%95/">#算法</a>
+            
+          </div>
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
+      <div class="col-12 col-md-4 m-auto index-img">
+        <a href="/2026/06/01/%E4%B9%85%E8%BF%9D%E7%9A%84%E4%BA%94%E6%9C%88%E6%80%BB%E7%BB%93-%E8%B5%B6ppt%E7%89%88/" target="_self">
+          <img src="/img/posts/2026-06-01/01-cover.jpg" alt="久违的五月总结(赶ppt版)">
+        </a>
+      </div>
+    
+    <article class="col-12 col-md-8 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/2026/06/01/%E4%B9%85%E8%BF%9D%E7%9A%84%E4%BA%94%E6%9C%88%E6%80%BB%E7%BB%93-%E8%B5%B6ppt%E7%89%88/" target="_self">
+          久违的五月总结(赶ppt版)
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt " href="/2026/06/01/%E4%B9%85%E8%BF%9D%E7%9A%84%E4%BA%94%E6%9C%88%E6%80%BB%E7%BB%93-%E8%B5%B6ppt%E7%89%88/" target="_self">
+        <div>
+          前言五月稀里糊涂就过去了，打算每个月都写一个总结，这次甚至不知道 cover 选什么，也真是蛮草率的。随便贴了一张五一去上海的路边 live 吧(传媒港和西岸梦中心)，还是蛮喜欢的哎，超级赞的女声合唱
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+          <div class="post-meta mr-3">
+            <i class="iconfont icon-date"></i>
+            <time datetime="2026-06-01 11:47" pubdate>
+              2026-06-01
+            </time>
+          </div>
+        
+        
+          <div class="post-meta mr-3 d-flex align-items-center">
+            <i class="iconfont icon-category"></i>
+            
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/%E9%9A%8F%E7%AC%94/" class="category-chain-item">随笔</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+          </div>
+        
+        
+          <div class="post-meta">
+            <i class="iconfont icon-tags"></i>
+            
+              <a href="/tags/%E7%94%9F%E6%B4%BB/">#生活</a>
+            
+          </div>
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
+      <div class="col-12 col-md-4 m-auto index-img">
+        <a href="/2026/06/01/Algorithm-Leetcode-%E4%BA%8C%E5%8F%89%E6%A0%91/" target="_self">
+          <img src="/img/posts/shared/algorithm.png" alt="Algorithm-Leetcode-二叉树">
+        </a>
+      </div>
+    
+    <article class="col-12 col-md-8 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/2026/06/01/Algorithm-Leetcode-%E4%BA%8C%E5%8F%89%E6%A0%91/" target="_self">
+          Algorithm-Leetcode-二叉树
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt " href="/2026/06/01/Algorithm-Leetcode-%E4%BA%8C%E5%8F%89%E6%A0%91/" target="_self">
+        <div>
+          概述(完结) 这一辑是二叉树专题，练习递归ing。 Oh, fuck you, recursion!   二叉树会涉及到大量的递归。递归序，前序，中序，后序遍历自不用多说；层序遍历(宽度优先遍历，诸如
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+          <div class="post-meta mr-3">
+            <i class="iconfont icon-date"></i>
+            <time datetime="2026-06-01 11:42" pubdate>
+              2026-06-01
+            </time>
+          </div>
+        
+        
+          <div class="post-meta mr-3 d-flex align-items-center">
+            <i class="iconfont icon-category"></i>
+            
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/%E5%88%B7%E9%A2%98/" class="category-chain-item">刷题</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+          </div>
+        
+        
+          <div class="post-meta">
+            <i class="iconfont icon-tags"></i>
+            
+              <a href="/tags/%E7%AE%97%E6%B3%95/">#算法</a>
+            
+          </div>
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
+      <div class="col-12 col-md-4 m-auto index-img">
+        <a href="/2026/05/30/Algorithm-Leetcode-%E5%AD%97%E7%AC%A6%E4%B8%B2/" target="_self">
+          <img src="/img/posts/shared/algorithm.png" alt="Algorithm-Leetcode-字符串">
+        </a>
+      </div>
+    
+    <article class="col-12 col-md-8 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/2026/05/30/Algorithm-Leetcode-%E5%AD%97%E7%AC%A6%E4%B8%B2/" target="_self">
+          Algorithm-Leetcode-字符串
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt " href="/2026/05/30/Algorithm-Leetcode-%E5%AD%97%E7%AC%A6%E4%B8%B2/" target="_self">
+        <div>
+          概述 这一辑是字符串专题。  题号3 无重复字符的最长子串22 括号生成49 字母异位词分组394 字符串解码 值得记录3 无重复字符的最长子串 123456789101112131415161718
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+          <div class="post-meta mr-3">
+            <i class="iconfont icon-date"></i>
+            <time datetime="2026-05-30 10:33" pubdate>
+              2026-05-30
+            </time>
+          </div>
+        
+        
+          <div class="post-meta mr-3 d-flex align-items-center">
+            <i class="iconfont icon-category"></i>
+            
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/%E5%88%B7%E9%A2%98/" class="category-chain-item">刷题</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+          </div>
+        
+        
+          <div class="post-meta">
+            <i class="iconfont icon-tags"></i>
+            
+              <a href="/tags/%E7%AE%97%E6%B3%95/">#算法</a>
+            
+          </div>
+        
+      </div>
+    </article>
+  </div>
+
+  <div class="row mx-auto index-card">
+    
+    
+      <div class="col-12 col-md-4 m-auto index-img">
+        <a href="/2026/05/29/Algorithm-Leetcode-%E9%93%BE%E8%A1%A8/" target="_self">
+          <img src="/img/posts/shared/algorithm.png" alt="Algorithm-Leetcode-链表">
+        </a>
+      </div>
+    
+    <article class="col-12 col-md-8 mx-auto index-info">
+      <h2 class="index-header">
+        
+        <a href="/2026/05/29/Algorithm-Leetcode-%E9%93%BE%E8%A1%A8/" target="_self">
+          Algorithm-Leetcode-链表
+        </a>
+      </h2>
+
+      
+      <a class="index-excerpt " href="/2026/05/29/Algorithm-Leetcode-%E9%93%BE%E8%A1%A8/" target="_self">
+        <div>
+          概述(完结) 好久没刷算法题了，新开一个。这是唯一能让我找到确定感的事情了，要么 AC 要么 不被 AC。  这是我第二轮刷 Hot 100 了，好多都有点儿遗忘了，有的专题也不熟练，每天刷几道题目倒
+        </div>
+      </a>
+
+      <div class="index-btm post-metas">
+        
+          <div class="post-meta mr-3">
+            <i class="iconfont icon-date"></i>
+            <time datetime="2026-05-29 21:42" pubdate>
+              2026-05-29
+            </time>
+          </div>
+        
+        
+          <div class="post-meta mr-3 d-flex align-items-center">
+            <i class="iconfont icon-category"></i>
+            
+
+<span class="category-chains">
+  
+  
+    
+      <span class="category-chain">
+        
+  <a href="/categories/%E5%88%B7%E9%A2%98/" class="category-chain-item">刷题</a>
+  
+  
+
+      </span>
+    
+  
+</span>
+
+          </div>
+        
+        
+          <div class="post-meta">
+            <i class="iconfont icon-tags"></i>
+            
+              <a href="/tags/%E7%AE%97%E6%B3%95/">#算法</a>
+            
+          </div>
+        
+      </div>
+    </article>
+  </div>
+
 
 
   <nav aria-label="navigation">
@@ -306,11 +1022,127 @@
 
 
 
+              </div>
+            </div>
+          </div>
         </div>
-        <!--
+      </div>
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       <span>&copy; RickyDuran&rsquo;s Blog</span> 
+    </div>
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
+<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
+<script  src="/js/events.js" ></script>
+<script  src="/js/plugins.js" ></script>
+
+
+  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
+  <script>
+    (function (window, document) {
+      var typing = Fluid.plugins.typing;
+      var subtitle = document.getElementById('subtitle');
+      if (!subtitle || !typing) {
+        return;
+      }
+      var text = subtitle.getAttribute('data-typed-text');
+      
+        typing(text);
+      
+    })(window, document);
+  </script>
+
+
+
+
+  
+    
+  
+
+
+
+
+  <script  src="/js/local-search.js" ></script>
+
+
+
+
+  
+<script src="/js/like-button.js"></script>
+<script src="/js/reading-progress.js"></script>
+<script src="/js/navbar-scroll.js"></script>
+<script src="/js/search-modal-fix.js"></script>
+<script src="/js/post-share.js"></script>
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="/js/boot.js" ></script>
+
+
+  <!--
   首页右侧 Widget 信息面板
   嵌入页面内部，随页面一起滚动
-  首页布局直接引用，不需要在加载后移动侧栏
+  仅在大屏非文章页显示
 
   卡片顺序:
     1. 博主信息
@@ -319,6 +1151,7 @@
     4. 分类
     5. 标签云
     6. 归档
+    7. 网站资讯
 
   头像/名称/简介/社交链接: 修改 _config.fluid.yml 中 about 段落
 -->
@@ -359,12 +1192,22 @@
         </a>
       </div>
 
-      <!-- GitHub 按钮 -->
+      <!-- Follow Me 按钮 -->
       <a href="https://github.com/RickyDuran-zh" target="_blank" rel="noopener" class="widget-follow-btn">
-        <i class="fa-brands fa-github"></i> GitHub
+        <i class="fa-brands fa-github"></i> Follow Me
       </a>
 
-
+      
+      <div class="widget-social">
+        
+          
+            <a href="https://github.com/RickyDuran-zh" title="GitHub" target="_blank" rel="noopener" class="widget-social-link">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          
+        
+      </div>
+      
     </div>
 
     <!-- 2. 公告 -->
@@ -390,7 +1233,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/responsive/25079e7d4fb66daa-160.webp" alt="" loading="lazy" />
+                  <img src="/img/posts/2026-11-20/cover1.png" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -405,7 +1248,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/responsive/673c7e1a2ab67f0c-160.webp" alt="" loading="lazy" />
+                  <img src="/img/posts/2026-11-20/0.png" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -420,7 +1263,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/responsive/cfc00670a409b216-160.webp" alt="" loading="lazy" />
+                  <img src="/img/posts/2026-11-20/cover.png" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -435,7 +1278,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/responsive/e905a50a685bbd31-160.webp" alt="" loading="lazy" />
+                  <img src="/img/posts/2026-11-20/cover3.png" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -450,7 +1293,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/responsive/7992b3b60e305a33-160.webp" alt="" loading="lazy" />
+                  <img src="/img/posts/2026-10-28/0.png" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -465,7 +1308,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/responsive/1ed829dca60ed0cd-160.webp" alt="" loading="lazy" />
+                  <img src="/img/posts/2026-11-20/cover2.png" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -554,47 +1397,47 @@
       </h4>
       <div class="widget-tag-cloud">
         
-          <a href="/tags/%E6%8A%80%E6%9C%AF/" class="widget-tag-item" >
+          <a href="/tags/%E6%8A%80%E6%9C%AF/" class="widget-tag-item" style="font-size: 1.262857142857143rem">
             #技术
           </a>
         
-          <a href="/tags/%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91/" class="widget-tag-item" >
+          <a href="/tags/%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91/" class="widget-tag-item" style="font-size: 1.0057142857142858rem">
             #项目开发
           </a>
         
-          <a href="/tags/%E7%AE%97%E6%B3%95/" class="widget-tag-item" >
+          <a href="/tags/%E7%AE%97%E6%B3%95/" class="widget-tag-item" style="font-size: 0.9199999999999999rem">
             #算法
           </a>
         
-          <a href="/tags/%E7%94%9F%E6%B4%BB/" class="widget-tag-item" >
+          <a href="/tags/%E7%94%9F%E6%B4%BB/" class="widget-tag-item" style="font-size: 0.8628571428571429rem">
             #生活
           </a>
         
-          <a href="/tags/Language-Philosophy/" class="widget-tag-item" >
+          <a href="/tags/Language-Philosophy/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
             #Language Philosophy
           </a>
         
-          <a href="/tags/Tutorial/" class="widget-tag-item" >
+          <a href="/tags/Tutorial/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
             #Tutorial
           </a>
         
-          <a href="/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%88%86%E4%BA%AB/" class="widget-tag-item" >
+          <a href="/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%88%86%E4%BA%AB/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
             #工作流分享
           </a>
         
-          <a href="/tags/%E6%8A%80%E6%9C%AF%E5%AD%A6%E4%B9%A0/" class="widget-tag-item" >
+          <a href="/tags/%E6%8A%80%E6%9C%AF%E5%AD%A6%E4%B9%A0/" class="widget-tag-item" style="font-size: 0.7771428571428571rem">
             #技术学习
           </a>
         
-          <a href="/tags/%E8%AF%BE%E7%A8%8B%E8%87%AA%E5%AD%A6/" class="widget-tag-item" >
+          <a href="/tags/%E8%AF%BE%E7%A8%8B%E8%87%AA%E5%AD%A6/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
             #课程自学
           </a>
         
-          <a href="/tags/%E6%8A%80%E6%9C%AF%E8%A7%A3%E6%9E%90/" class="widget-tag-item" >
+          <a href="/tags/%E6%8A%80%E6%9C%AF%E8%A7%A3%E6%9E%90/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
             #技术解析
           </a>
         
-          <a href="/tags/%E5%85%AB%E8%82%A1/" class="widget-tag-item" >
+          <a href="/tags/%E5%85%AB%E8%82%A1/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
             #八股
           </a>
         
@@ -613,42 +1456,42 @@
         
         
           <li>
-            <a href="/archives/2026/11/">
+            <a href="/archives">
               <span class="widget-archive-month">2026 年 11 月</span>
               <span class="widget-archive-count">4 篇</span>
             </a>
           </li>
         
           <li>
-            <a href="/archives/2026/10/">
+            <a href="/archives">
               <span class="widget-archive-month">2026 年 10 月</span>
               <span class="widget-archive-count">2 篇</span>
             </a>
           </li>
         
           <li>
-            <a href="/archives/2026/09/">
+            <a href="/archives">
               <span class="widget-archive-month">2026 年 09 月</span>
               <span class="widget-archive-count">1 篇</span>
             </a>
           </li>
         
           <li>
-            <a href="/archives/2026/08/">
+            <a href="/archives">
               <span class="widget-archive-month">2026 年 08 月</span>
               <span class="widget-archive-count">5 篇</span>
             </a>
           </li>
         
           <li>
-            <a href="/archives/2026/07/">
+            <a href="/archives">
               <span class="widget-archive-month">2026 年 07 月</span>
               <span class="widget-archive-count">5 篇</span>
             </a>
           </li>
         
           <li>
-            <a href="/archives/2026/06/">
+            <a href="/archives">
               <span class="widget-archive-month">2026 年 06 月</span>
               <span class="widget-archive-count">10 篇</span>
             </a>
@@ -660,76 +1503,105 @@
       </a>
     </div>
 
-  </div>
-</div>
-
-      </div>
-    
-    
-      <a id="scroll-top-button" aria-label="返回顶部" href="#" role="button">↑</a>
-    
-    <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
-     aria-hidden="true">
-  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
-    <div class="modal-content">
-      <div class="modal-header text-center">
-        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
-        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body mx-3">
-        <div class="md-form mb-5">
-          <input type="text" id="local-search-input" class="form-control validate">
-          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+    <!-- 7. 网站资讯 -->
+    <div class="widget-card widget-site-info">
+      <h4 class="widget-title">
+        <i class="fa-solid fa-chart-pie"></i> 网站资讯
+      </h4>
+      <div class="widget-info-grid">
+        <div class="widget-info-item">
+          <span class="widget-info-value">42</span>
+          <span class="widget-info-label">文章</span>
         </div>
-        <div class="list-group" id="local-search-result"></div>
+        <div class="widget-info-item">
+          <span class="widget-info-value">11</span>
+          <span class="widget-info-label">标签</span>
+        </div>
+        <div class="widget-info-item">
+          <span class="widget-info-value">18</span>
+          <span class="widget-info-label">分类</span>
+        </div>
+        <div class="widget-info-item">
+          <span class="widget-info-value widget-info-running" id="site-running-days">--</span>
+          <span class="widget-info-label">运行天数</span>
+        </div>
       </div>
+      
+      <div class="widget-info-footer">
+        <span>最后更新：2026-11-25</span>
+      </div>
+      
     </div>
+
   </div>
 </div>
 
-  </main>
-  <footer><div class="footer-inner">
-  
-    <div class="footer-content">
-       <span>&copy; RickyDuran&rsquo;s Blog</span> 
-    </div>
-  
-  
-  
-</div>
-</footer>
-  
+<script>
+(function() {
+  'use strict';
+  var panel = document.getElementById('widget-panel');
+  if (!panel) return;
+  var isPostPage = Boolean(document.querySelector('.markdown-body'));
+  if (isPostPage) {
+    panel.remove();
+    return;
+  }
 
-<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
-<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
-<script  src="/js/events.js" ></script>
-<script  src="/js/plugins.js" ></script>
+  // 将 Widget 移入内容容器，作为 Flex 双栏的侧边栏
+  function placeWidget() {
+    var container = document.querySelector('.container.nopadding-x-md');
+    if (!container) return;
+
+    if (window.innerWidth >= 1200) {
+      // 大屏：移入容器末尾 → CSS Flex 并排
+      if (panel.parentNode !== container) {
+        container.appendChild(panel);
+      }
+      container.classList.add('has-widget');
+      panel.style.display = '';
+    } else {
+      // 小屏：放在主内容容器之后、页脚之前
+      container.classList.remove('has-widget');
+      if (panel.previousElementSibling !== container) {
+        container.insertAdjacentElement('afterend', panel);
+      }
+      panel.style.display = '';
+    }
+  }
+
+  // DOM 就绪后执行
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', placeWidget);
+  } else {
+    placeWidget();
+  }
+  window.addEventListener('resize', placeWidget, { passive: true });
+
+  // 计算网站运行天数
+  (function() {
+    var el = document.getElementById('site-running-days');
+    if (!el) return;
+    var firstPostDate = '2026-04-28';
+    if (!firstPostDate) { el.textContent = '--'; return; }
+    var start = new Date(firstPostDate);
+    var now = new Date();
+    var days = Math.floor((now - start) / (1000 * 60 * 60 * 24));
+    if (days >= 365) {
+      var years = Math.floor(days / 365);
+      var remain = days % 365;
+      el.textContent = years + '年' + (remain > 30 ? Math.floor(remain / 30) + '月' : '');
+    } else if (days >= 30) {
+      el.textContent = Math.floor(days / 30) + '月';
+    } else {
+      el.textContent = days + '天';
+    }
+  })();
+})();
+</script>
 
 
-
-
-
-
-
-
-  <script  src="/js/local-search.js" ></script>
-
-
-
-
-  
-<script src="/js/navbar-scroll.js"></script>
-<script src="/js/search-modal-fix.js"></script>
-
-
-
-<!-- 主题的启动项，将它保持在最底部 -->
-<!-- the boot of the theme, keep it at the bottom -->
-<script  src="/js/boot.js" ></script>
-
-  
-  
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
 </body>
 </html>
