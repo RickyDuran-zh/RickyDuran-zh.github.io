@@ -5,7 +5,10 @@
 
 
 
-<head><!-- hexo injector head_begin start --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><!-- hexo injector head_begin end -->
+<head>
+<link rel="preload" as="image" fetchpriority="high" href="/img/responsive/0e5ee60f2d63aa676a47-1497-q90.webp">
+<link rel="preconnect" href="https://lib.baomitu.com">
+<!-- hexo injector head_begin start --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><!-- hexo injector head_begin end -->
   <meta charset="UTF-8">
 
   <link rel="apple-touch-icon" sizes="76x76" href="/img/site/apple-touch-icon.png">
@@ -21,8 +24,8 @@
   
     <meta name="description" content="Daily life, coding, and everything in between">
 <meta property="og:type" content="website">
-<meta property="og:title" content="分类 - Kernel">
-<meta property="og:url" content="http://example.com/categories/Kernel/index.html">
+<meta property="og:title" content="分类 - kernel">
+<meta property="og:url" content="http://example.com/categories/kernel/index.html">
 <meta property="og:site_name" content="RickyDuran&#39;s Blog">
 <meta property="og:description" content="Daily life, coding, and everything in between">
 <meta property="og:locale" content="zh_CN">
@@ -32,7 +35,7 @@
   
   
   
-  <title>分类 - Kernel - RickyDuran&#39;s Blog</title>
+  <title>分类 - kernel - RickyDuran&#39;s Blog</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -297,13 +300,13 @@
   
 
 <div id="banner" class="banner" parallax=true
-     style="background: url('/img/site/banners/banner-category.jpg') no-repeat center center; background-size: cover;">
+     style="background: url('/img/responsive/0e5ee60f2d63aa676a47-1497-q90.webp') no-repeat center center; background-size: cover;">
   <div class="full-bg-img">
     <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
       <div class="banner-text text-center fade-in-up">
         <div class="h2">
           
-            <span id="subtitle" data-typed-text="分类 - Kernel"></span>
+            <span id="subtitle" data-typed-text="分类 - kernel"></span>
           
         </div>
 
@@ -337,7 +340,7 @@
                 
 
 <div class="list-group archive-post-list">
-  <p class="h4">共计 2 篇文章</p>
+  <p class="h4">共计 1 篇文章</p>
   <hr>
   
   
@@ -346,26 +349,14 @@
       <p class="h5">2026</p>
     
     
-    <a href="/2026/11/20/System-Call-mmap/" class="list-group-item list-group-item-action archive-post-item">
-      <time>11-20</time>
-      <span class="archive-post-cover">
+    <a href="/2026/12/28/%E5%86%85%E6%A0%B8%E5%AD%A6%E4%B9%A0-DMA-IOMMU/" class="list-group-item list-group-item-action archive-post-item">
+      <time>12-28</time>
+      <span class="archive-post-cover archive-post-cover-placeholder">
         
-          <img src="/img/posts/2026-11-20/0.png" alt="" loading="lazy">
-        
-      </span>
-      <div class="list-group-item-title">System Call: mmap</div>
-    </a>
-  
-    
-    
-    <a href="/2026/05/12/IMX6ULL-%E6%A0%B8%E5%BF%83api%E5%92%8C%E5%AE%8F(%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0)/" class="list-group-item list-group-item-action archive-post-item">
-      <time>05-12</time>
-      <span class="archive-post-cover">
-        
-          <img src="/img/posts/shared/imx6ull.png" alt="" loading="lazy">
+          <i class="fa-solid fa-image" aria-hidden="true"></i>
         
       </span>
-      <div class="list-group-item-title">Linux Kernel-核心api和宏(持续更新)</div>
+      <div class="list-group-item-title">内核学习- DMA &amp;&amp; IOMMU</div>
     </a>
   
 </div>
@@ -478,11 +469,11 @@
 
 
   
-<script src="/js/like-button.js"></script>
-<script src="/js/reading-progress.js"></script>
+
+
 <script src="/js/navbar-scroll.js"></script>
 <script src="/js/search-modal-fix.js"></script>
-<script src="/js/post-share.js"></script>
+
 
 
 
@@ -491,7 +482,8 @@
 <script  src="/js/boot.js" ></script>
 
 
-  <!--
+  
+<!--
   首页右侧 Widget 信息面板
   嵌入页面内部，随页面一起滚动
   仅在大屏非文章页显示
@@ -529,7 +521,7 @@
       <!-- 文章 / 标签 / 分类 统计 -->
       <div class="widget-profile-stats">
         <a href="/archives" class="widget-stat-item">
-          <span class="widget-stat-num">42</span>
+          <span class="widget-stat-num">43</span>
           <span class="widget-stat-label">文章</span>
         </a>
         <span class="widget-stat-divider"></span>
@@ -539,7 +531,7 @@
         </a>
         <span class="widget-stat-divider"></span>
         <a href="/categories" class="widget-stat-item">
-          <span class="widget-stat-num">18</span>
+          <span class="widget-stat-num">19</span>
           <span class="widget-stat-label">分类</span>
         </a>
       </div>
@@ -581,11 +573,28 @@
         
         
           <li>
+            <a href="/2026/12/28/%E5%86%85%E6%A0%B8%E5%AD%A6%E4%B9%A0-DMA-IOMMU/" title="内核学习- DMA &amp;&amp; IOMMU" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <span class="widget-recent-cover-placeholder">
+                    <i class="fa-solid fa-file-lines"></i>
+                  </span>
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">内核学习- DMA &amp;&amp; IOMMU</span>
+                <span class="widget-post-date">12-28</span>
+              </span>
+            </a>
+          </li>
+        
+          <li>
             <a href="/2026/11/25/%E9%95%9C%E5%83%8F%E6%9E%84%E5%BB%BA%E4%B8%8E%E9%83%A8%E5%B1%9E/" title="镜像构建与部属" class="widget-recent-link">
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-11-20/cover1.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/0f1e0b75e5f34a0f5209-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -600,7 +609,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-11-20/0.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/12948571a469ba16a2c6-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -615,7 +624,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-11-20/cover.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/070f741fe2fcedfc5bc6-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -630,7 +639,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-11-20/cover3.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/fd1a18ce0f47f17e64ca-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -645,27 +654,12 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-10-28/0.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/c55623819db9706fd347-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
                 <span class="widget-post-title">网络共享ssh开发板 + vnc 远程桌面</span>
                 <span class="widget-post-date">10-28</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/10/14/Linux-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/" title="Linux 常用命令" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover2.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">Linux 常用命令</span>
-                <span class="widget-post-date">10-14</span>
               </span>
             </a>
           </li>
@@ -749,7 +743,7 @@
       </h4>
       <div class="widget-tag-cloud">
         
-          <a href="/tags/%E6%8A%80%E6%9C%AF/" class="widget-tag-item" style="font-size: 1.262857142857143rem">
+          <a href="/tags/%E6%8A%80%E6%9C%AF/" class="widget-tag-item" style="font-size: 1.2914285714285714rem">
             #技术
           </a>
         
@@ -809,6 +803,13 @@
         
           <li>
             <a href="/archives">
+              <span class="widget-archive-month">2026 年 12 月</span>
+              <span class="widget-archive-count">1 篇</span>
+            </a>
+          </li>
+        
+          <li>
+            <a href="/archives">
               <span class="widget-archive-month">2026 年 11 月</span>
               <span class="widget-archive-count">4 篇</span>
             </a>
@@ -842,13 +843,6 @@
             </a>
           </li>
         
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 06 月</span>
-              <span class="widget-archive-count">10 篇</span>
-            </a>
-          </li>
-        
       </ul>
       <a href="/archives" class="widget-more-link">
         查看全部归档 <i class="fa-solid fa-chevron-right"></i>
@@ -862,7 +856,7 @@
       </h4>
       <div class="widget-info-grid">
         <div class="widget-info-item">
-          <span class="widget-info-value">42</span>
+          <span class="widget-info-value">43</span>
           <span class="widget-info-label">文章</span>
         </div>
         <div class="widget-info-item">
@@ -870,7 +864,7 @@
           <span class="widget-info-label">标签</span>
         </div>
         <div class="widget-info-item">
-          <span class="widget-info-value">18</span>
+          <span class="widget-info-value">19</span>
           <span class="widget-info-label">分类</span>
         </div>
         <div class="widget-info-item">
@@ -880,7 +874,7 @@
       </div>
       
       <div class="widget-info-footer">
-        <span>最后更新：2026-11-25</span>
+        <span>最后更新：2026-12-28</span>
       </div>
       
     </div>
@@ -950,6 +944,7 @@
   })();
 })();
 </script>
+
 
 
   <noscript>

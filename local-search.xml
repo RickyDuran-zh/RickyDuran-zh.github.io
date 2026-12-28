@@ -4,6 +4,31 @@
   
   
   <entry>
+    <title>内核学习- DMA &amp;&amp; IOMMU</title>
+    <link href="/2026/12/28/%E5%86%85%E6%A0%B8%E5%AD%A6%E4%B9%A0-DMA-IOMMU/"/>
+    <url>/2026/12/28/%E5%86%85%E6%A0%B8%E5%AD%A6%E4%B9%A0-DMA-IOMMU/</url>
+    
+    <content type="html"><![CDATA[<h2 id="概述"><a href="#概述" class="headerlink" title="概述"></a>概述</h2><p><em>这一辑是关于内核中有关 DMA 和 IOMMU 相关机制的学习。</em></p>]]></content>
+    
+    
+    <categories>
+      
+      <category>kernel</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>技术</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
     <title>镜像构建与部属</title>
     <link href="/2026/11/25/%E9%95%9C%E5%83%8F%E6%9E%84%E5%BB%BA%E4%B8%8E%E9%83%A8%E5%B1%9E/"/>
     <url>/2026/11/25/%E9%95%9C%E5%83%8F%E6%9E%84%E5%BB%BA%E4%B8%8E%E9%83%A8%E5%B1%9E/</url>

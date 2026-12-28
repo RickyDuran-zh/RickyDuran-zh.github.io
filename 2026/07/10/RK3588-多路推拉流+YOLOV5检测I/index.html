@@ -5,7 +5,10 @@
 
 
 
-<head><!-- hexo injector head_begin start --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><!-- hexo injector head_begin end -->
+<head>
+<link rel="preload" as="image" fetchpriority="high" href="/img/responsive/a7cc4f1eea92c073d0c6-1536-q90.webp">
+<link rel="preconnect" href="https://lib.baomitu.com">
+<!-- hexo injector head_begin start --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><!-- hexo injector head_begin end -->
   <meta charset="UTF-8">
 
   <link rel="apple-touch-icon" sizes="76x76" href="/img/site/apple-touch-icon.png">
@@ -308,7 +311,7 @@
   
 
 <div id="banner" class="banner" parallax=true
-     style="background: url('/img/posts/2026-07-10/cover.png') no-repeat center center; background-size: cover;">
+     style="background: url('/img/responsive/a7cc4f1eea92c073d0c6-1536-q90.webp') no-repeat center center; background-size: cover;">
   <div class="full-bg-img">
     <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
       <div class="banner-text text-center fade-in-up">
@@ -415,7 +418,7 @@
 <p><strong>StreanLoader 的 operator()</strong><br>StreamLoader</p>
 <figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br></pre></td><td class="code"><pre><code class="hljs CPP"><span class="hljs-function"><span class="hljs-type">void</span> <span class="hljs-title">StreamLoader::operator</span><span class="hljs-params">()</span><span class="hljs-params">()</span></span><br><span class="hljs-function"></span>&#123;<br>    <span class="hljs-keyword">while</span> (stopFlag == <span class="hljs-literal">false</span>)<br>    &#123;<br>        <span class="hljs-meta">#<span class="hljs-keyword">if</span> display</span><br>                <span class="hljs-keyword">if</span> (<span class="hljs-built_in">read_frame</span>())<br>                &#123;<br>                    <span class="hljs-keyword">if</span> (!(*mat_ptr).<span class="hljs-built_in">empty</span>())<br>                    &#123;<br>                        cv::<span class="hljs-built_in">imshow</span>(windowsName, (*mat_ptr));<br>                        <span class="hljs-keyword">if</span> (cv::<span class="hljs-built_in">waitKey</span>(<span class="hljs-number">1</span>) == <span class="hljs-number">27</span>)<br>                        &#123;<br>                            <span class="hljs-keyword">break</span>;<br>                        &#125;<br>                    &#125;<br>                &#125;<br>        <span class="hljs-meta">#<span class="hljs-keyword">else</span></span><br>                <span class="hljs-keyword">try</span><br>                &#123;<br>                    <span class="hljs-keyword">if</span> (<span class="hljs-built_in">read_frame</span>())&#123;<br>                    &#125;<br>                    <span class="hljs-keyword">else</span>&#123;<br>                        std::cout &lt;&lt; <span class="hljs-string">&quot;read frame error &quot;</span> &lt;&lt; stream_loader_id &lt;&lt; std::endl;<br>                    &#125;<br>                &#125;<br>                <span class="hljs-built_in">catch</span> (std::exception &amp;e)<br>                &#123;<br>                    std::cout &lt;&lt; <span class="hljs-string">&quot;exception ............&quot;</span> &lt;&lt; std::endl;<br>                    std::cout &lt;&lt; e.<span class="hljs-built_in">what</span>() &lt;&lt; std::endl;<br>                &#125;<br>        <span class="hljs-meta">#<span class="hljs-keyword">endif</span></span><br>                <span class="hljs-keyword">if</span> (status)<br>                &#123;<br>                    std::cout &lt;&lt; <span class="hljs-string">&quot;\nstatus: &quot;</span> &lt;&lt; status &lt;&lt; std::endl;<br>                    std::cout &lt;&lt; <span class="hljs-string">&quot;Reconnecting &quot;</span> &lt;&lt; stream_loader_id &lt;&lt; std::endl;<br>                    <span class="hljs-built_in">close</span>();<br>                    <span class="hljs-comment">// 如果打开流失败，则10s后重新打开</span><br>                    <span class="hljs-keyword">while</span> (<span class="hljs-built_in">open</span>() != <span class="hljs-number">0</span>)<br>                    &#123;<br>                        std::cout &lt;&lt; <span class="hljs-string">&quot;Reconnect failed&quot;</span> &lt;&lt; std::endl;<br>                        std::this_thread::<span class="hljs-built_in">sleep_for</span>(std::chrono::<span class="hljs-built_in">milliseconds</span>(<span class="hljs-number">10000</span>));<br>                    &#125;<br>                    status = <span class="hljs-number">0</span>;<br>                &#125;<br>    &#125;<br>&#125;<br></code></pre></td></tr></table></figure>
 <h3 id="b-StreamLoader-字段和-api"><a href="#b-StreamLoader-字段和-api" class="headerlink" title="b. StreamLoader 字段和 api"></a>b. StreamLoader 字段和 api</h3><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs CPP"><span class="hljs-comment">// 核心字段 ffmpeg</span><br>AVDictionary *options = <span class="hljs-literal">NULL</span>; <span class="hljs-comment">// FFmpeg 字典参数，在 open() 中设置 RTSP 相关选项：缓冲区大小 (rtbufsize)、TCP 传输 (rtsp_transport)、超时 (stimeout) 等 </span><br>AVFormatContext *fmtCtx = <span class="hljs-literal">NULL</span>; <span class="hljs-comment">// FFmpeg 封装格式上下文，代表整个输入的 RTSP 流，通过 avformat_open_input() 创建，是读取数据包的总入口    </span><br>AVCodecParameters *codecPar = <span class="hljs-literal">NULL</span>; <span class="hljs-comment">// 编解码器参数，保存编码格式、分辨率等信息</span><br>AVBSFContext *bsf_ctx = <span class="hljs-literal">NULL</span>; <span class="hljs-comment">// 比特流过滤器上下文，用于将 H.264 从 MP4 封装格式（AVCC）转换为 Annex B 格式（起始码 0x000001），因为 MPP 硬解码器只接受 Annex B 格式  </span><br><span class="hljs-type">const</span> AVBitStreamFilter *bsf; <span class="hljs-comment">// 指向 h264_mp4toannexb 过滤器本身的指针，由 av_bsf_get_by_name() 查找得到 </span><br>AVPacket *temp_pkt; <span class="hljs-comment">// 存储接受流数据的临时结构</span><br></code></pre></td></tr></table></figure>
-<p>**int is_annexb(const uint8_t *buf, size_t buf_size)**. Annex B 格式 以 0x000001 或 0x00000001 开头 判断是 Annex B 格式还是 AVCC 格式。<br>**void mpp_decoder_frame_callback(void *buffer, int width_stride, int height_stride, int width, int height, int format, int fd, void *data, int id)**. 解码后被 MPP 调用。将 YUV 数据转换成 BGR, 写入 Mbuffer, 主线程通过 queue_frame 取走。<br><strong>bool StreamLoader::read_frame()</strong>. 从 RTSP 流中取一帧数据 packet，判断是不是视频包，判断是不是 Annex B 格式，decoder 进行 MPP 硬解码，解码成功后释放 packet。<br><strong>int StreamLoader::open()</strong>. 设置 RTSP 连接参数，获取分辨率等参数，判断编码格式，初始化硬件编码器，注册回调函数。<br><img src="/../img/posts/2026-07-10/01-rtsp-decoding.png" srcset="/img/loading.gif" lazyload alt="RTSP 拉流并进行硬解码"><br><strong>为什么 av_bsf_send_packet + av_bsf_receive_packet 可以将 AVCC 格式转换成 AnnexB 格式？</strong><br><strong>比特流过滤器的作用是什么？</strong><br><img src="/../img/posts/2026-07-10/02-streamloader.png" srcset="/img/loading.gif" lazyload alt="Streamloader 工作原理"></p>
+<p>**int is_annexb(const uint8_t *buf, size_t buf_size)**. Annex B 格式 以 0x000001 或 0x00000001 开头 判断是 Annex B 格式还是 AVCC 格式。<br>**void mpp_decoder_frame_callback(void *buffer, int width_stride, int height_stride, int width, int height, int format, int fd, void *data, int id)**. 解码后被 MPP 调用。将 YUV 数据转换成 BGR, 写入 Mbuffer, 主线程通过 queue_frame 取走。<br><strong>bool StreamLoader::read_frame()</strong>. 从 RTSP 流中取一帧数据 packet，判断是不是视频包，判断是不是 Annex B 格式，decoder 进行 MPP 硬解码，解码成功后释放 packet。<br><strong>int StreamLoader::open()</strong>. 设置 RTSP 连接参数，获取分辨率等参数，判断编码格式，初始化硬件编码器，注册回调函数。<br><img decoding="async" src="/../img/posts/2026-07-10/01-rtsp-decoding.png" srcset="/img/loading.gif" lazyload alt="RTSP 拉流并进行硬解码"><br><strong>为什么 av_bsf_send_packet + av_bsf_receive_packet 可以将 AVCC 格式转换成 AnnexB 格式？</strong><br><strong>比特流过滤器的作用是什么？</strong><br><img decoding="async" src="/../img/posts/2026-07-10/02-streamloader.png" srcset="/img/loading.gif" lazyload alt="Streamloader 工作原理"></p>
 <h2 id="2-rknn-lite"><a href="#2-rknn-lite" class="headerlink" title="2 rknn_lite"></a>2 rknn_lite</h2><p>在 demo_multhread_decode_infer.cpp 中创建了 rknn_lite 实例，然后在推理线程中 clone stream_loader 的图像，并调用内部的 interf 去进行模型推理获得处理过后的图像(inference 得到原始输出 + postprocess 画框后处理)。</p>
 <h3 id="a-字段"><a href="#a-字段" class="headerlink" title="a. 字段"></a>a. 字段</h3><p><strong>load_data</strong> 读取具体的模型传给 data 指针，<strong>load_model</strong> 调用 load_data 加载模型并通过 model_size 返回模型的大小。<br>在构造函数中调用 <strong>rknn_init</strong> 进行 rkModel 上下文的初始化(rknn_context 类型，代表具体的一个模型)。<br>接下来绑定 NPU 核心，<strong>rknn_querry</strong> 查询得到版本，设置输入输出数组(input_attrs &#x2F; output_attrs)，最后配置 inputs[0]。<br>inputs 数组是具体的输入，其中 void* buff 字段就是用来存储具体的输入信息-图像。</p>
 <figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br></pre></td><td class="code"><pre><code class="hljs CPP"><span class="hljs-keyword">class</span> <span class="hljs-title class_">rknn_lite</span><br>&#123;<br><span class="hljs-keyword">private</span>:<br>    rknn_context rkModel; <span class="hljs-comment">// 模型上下文 加载初始化具体的模型</span><br>    <span class="hljs-type">unsigned</span> <span class="hljs-type">char</span> *model_data; <span class="hljs-comment">// 具体加载的二进制模型文件</span><br>    rknn_sdk_version version; <span class="hljs-comment">// 版本信息</span><br>    rknn_input_output_num io_num; <span class="hljs-comment">// 可以得到输入 输出参数的具体数量</span><br>    rknn_tensor_attr *input_attrs; <br>    rknn_tensor_attr *output_attrs;<br>    rknn_input inputs[<span class="hljs-number">1</span>]; <span class="hljs-comment">// 具体的输入 在 yolov5 中输入只有一个 所以是一维的</span><br>    <span class="hljs-type">int</span> ret;<br>    <span class="hljs-type">int</span> channel = <span class="hljs-number">3</span>;<br>    <span class="hljs-type">int</span> width = <span class="hljs-number">0</span>; <span class="hljs-comment">// NCHW or NHWC ? 可以通过 input_attrs 获取</span><br>    <span class="hljs-type">int</span> height = <span class="hljs-number">0</span>;<br><br><span class="hljs-keyword">public</span>:<br>    Mat ori_img; <span class="hljs-comment">// 模型的输入 未处理过的原始图像</span><br>    <span class="hljs-function"><span class="hljs-type">int</span> <span class="hljs-title">interf</span><span class="hljs-params">()</span></span>;<br>    <span class="hljs-built_in">rknn_lite</span>(<span class="hljs-type">char</span> *dst, <span class="hljs-type">int</span> n);<br>    ~<span class="hljs-built_in">rknn_lite</span>();<br>&#125;;<br></code></pre></td></tr></table></figure>
@@ -625,7 +628,7 @@
 
       <div class="widget-profile-stats">
         <a href="/archives" class="widget-stat-item">
-          <span class="widget-stat-num">42</span>
+          <span class="widget-stat-num">43</span>
           <span class="widget-stat-label">文章</span>
         </a>
         <span class="widget-stat-divider"></span>
@@ -635,7 +638,7 @@
         </a>
         <span class="widget-stat-divider"></span>
         <a href="/categories" class="widget-stat-item">
-          <span class="widget-stat-num">18</span>
+          <span class="widget-stat-num">19</span>
           <span class="widget-stat-label">分类</span>
         </a>
       </div>
@@ -685,11 +688,28 @@
         
         
           <li>
+            <a href="/2026/12/28/%E5%86%85%E6%A0%B8%E5%AD%A6%E4%B9%A0-DMA-IOMMU/" title="内核学习- DMA &amp;&amp; IOMMU" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <span class="widget-recent-cover-placeholder">
+                    <i class="fa-solid fa-file-lines"></i>
+                  </span>
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">内核学习- DMA &amp;&amp; IOMMU</span>
+                <span class="widget-post-date">12-28</span>
+              </span>
+            </a>
+          </li>
+        
+          <li>
             <a href="/2026/11/25/%E9%95%9C%E5%83%8F%E6%9E%84%E5%BB%BA%E4%B8%8E%E9%83%A8%E5%B1%9E/" title="镜像构建与部属" class="widget-recent-link">
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-11-20/cover1.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/0f1e0b75e5f34a0f5209-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -704,7 +724,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-11-20/0.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/12948571a469ba16a2c6-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -719,7 +739,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-11-20/cover.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/070f741fe2fcedfc5bc6-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -734,7 +754,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-11-20/cover3.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/fd1a18ce0f47f17e64ca-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -749,27 +769,12 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-10-28/0.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/c55623819db9706fd347-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
                 <span class="widget-post-title">网络共享ssh开发板 + vnc 远程桌面</span>
                 <span class="widget-post-date">10-28</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/10/14/Linux-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/" title="Linux 常用命令" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover2.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">Linux 常用命令</span>
-                <span class="widget-post-date">10-14</span>
               </span>
             </a>
           </li>
@@ -1082,465 +1087,7 @@
 <script  src="/js/boot.js" ></script>
 
 
-  <!--
-  首页右侧 Widget 信息面板
-  嵌入页面内部，随页面一起滚动
-  仅在大屏非文章页显示
-
-  卡片顺序:
-    1. 博主信息
-    2. 公告 (编辑公告文字请修改下方 ANNOUNCEMENT 变量)
-    3. 最新文章
-    4. 分类
-    5. 标签云
-    6. 归档
-    7. 网站资讯
-
-  头像/名称/简介/社交链接: 修改 _config.fluid.yml 中 about 段落
--->
-
-<div class="widget-panel" id="widget-panel">
-  <div class="widget-panel-inner">
-
-    <!-- 1. 博主信息卡片 -->
-    <div class="widget-card widget-profile">
-      <span class="widget-avatar-shell">
-        <img
-          class="widget-avatar"
-          src="/img/site/avatar.png"
-          alt="avatar"
-          onerror="this.style.display='none'"
-        />
-      </span>
-      <div class="widget-profile-info">
-        <p class="widget-name">RickyDuran</p>
-        <p class="widget-bio">To know yourself.</p>
-      </div>
-
-      <!-- 文章 / 标签 / 分类 统计 -->
-      <div class="widget-profile-stats">
-        <a href="/archives" class="widget-stat-item">
-          <span class="widget-stat-num">42</span>
-          <span class="widget-stat-label">文章</span>
-        </a>
-        <span class="widget-stat-divider"></span>
-        <a href="/tags" class="widget-stat-item">
-          <span class="widget-stat-num">11</span>
-          <span class="widget-stat-label">标签</span>
-        </a>
-        <span class="widget-stat-divider"></span>
-        <a href="/categories" class="widget-stat-item">
-          <span class="widget-stat-num">18</span>
-          <span class="widget-stat-label">分类</span>
-        </a>
-      </div>
-
-      <!-- Follow Me 按钮 -->
-      <a href="https://github.com/RickyDuran-zh" target="_blank" rel="noopener" class="widget-follow-btn">
-        <i class="fa-brands fa-github"></i> Follow Me
-      </a>
-
-      
-      <div class="widget-social">
-        
-          
-            <a href="https://github.com/RickyDuran-zh" title="GitHub" target="_blank" rel="noopener" class="widget-social-link">
-              <i class="fa-brands fa-github"></i>
-            </a>
-          
-        
-      </div>
-      
-    </div>
-
-    <!-- 2. 公告 -->
-    <div class="widget-card widget-announcement">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-bullhorn widget-announce-icon" aria-hidden="true"></i> 公告
-      </h4>
-      <div class="widget-announcement-text">
-        转码 or 读博 or 出道？不定期碎碎念 (`・ω・´)
-      </div>
-    </div>
-
-    <!-- 3. 最新文章 -->
-    <div class="widget-card widget-recent-posts">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-newspaper"></i> 最新文章
-      </h4>
-      <ul class="widget-list widget-recent-list">
-        
-        
-          <li>
-            <a href="/2026/11/25/%E9%95%9C%E5%83%8F%E6%9E%84%E5%BB%BA%E4%B8%8E%E9%83%A8%E5%B1%9E/" title="镜像构建与部属" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover1.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">镜像构建与部属</span>
-                <span class="widget-post-date">11-25</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/11/20/System-Call-mmap/" title="System Call: mmap" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/0.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">System Call: mmap</span>
-                <span class="widget-post-date">11-20</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/11/20/MCU-RTOS%20%E5%AD%A6%E4%B9%A0/" title="MCU + RTOS 学习" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">MCU + RTOS 学习</span>
-                <span class="widget-post-date">11-20</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/11/07/%E5%86%85%E6%A0%B8%E6%9C%BA%E5%88%B6%E8%A7%A3%E6%9E%90-%E9%94%81/" title="内核机制解析-锁" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover3.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">内核机制解析-锁</span>
-                <span class="widget-post-date">11-07</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/10/28/%E7%BD%91%E7%BB%9C%E5%85%B1%E4%BA%ABssh%E5%BC%80%E5%8F%91%E6%9D%BF/" title="网络共享ssh开发板 + vnc 远程桌面" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-10-28/0.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">网络共享ssh开发板 + vnc 远程桌面</span>
-                <span class="widget-post-date">10-28</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/10/14/Linux-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/" title="Linux 常用命令" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover2.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">Linux 常用命令</span>
-                <span class="widget-post-date">10-14</span>
-              </span>
-            </a>
-          </li>
-        
-      </ul>
-    </div>
-
-    <!-- 4. 分类 -->
-    
-    <div class="widget-card widget-categories">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-folder-open"></i> 分类
-      </h4>
-      <ul class="widget-list">
-        
-          <li>
-            <a href="/categories/IMX6ULL/">
-              <span class="widget-cat-name">IMX6ULL</span>
-              <span class="widget-cat-count">11</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/%E5%88%B7%E9%A2%98/">
-              <span class="widget-cat-name">刷题</span>
-              <span class="widget-cat-count">7</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/%E9%9A%8F%E7%AC%94/">
-              <span class="widget-cat-name">随笔</span>
-              <span class="widget-cat-count">5</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/Linux/">
-              <span class="widget-cat-name">Linux</span>
-              <span class="widget-cat-count">4</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/RK3588S2/">
-              <span class="widget-cat-name">RK3588S2</span>
-              <span class="widget-cat-count">4</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/CPP/">
-              <span class="widget-cat-name">CPP</span>
-              <span class="widget-cat-count">3</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/Tools/">
-              <span class="widget-cat-name">Tools</span>
-              <span class="widget-cat-count">2</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/Kernel/">
-              <span class="widget-cat-name">Kernel</span>
-              <span class="widget-cat-count">2</span>
-            </a>
-          </li>
-        
-      </ul>
-    </div>
-    
-
-    <!-- 5. 标签云（迷你版） -->
-    
-    <div class="widget-card widget-tags">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-hashtag"></i> 标签
-      </h4>
-      <div class="widget-tag-cloud">
-        
-          <a href="/tags/%E6%8A%80%E6%9C%AF/" class="widget-tag-item" style="font-size: 1.262857142857143rem">
-            #技术
-          </a>
-        
-          <a href="/tags/%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91/" class="widget-tag-item" style="font-size: 1.0057142857142858rem">
-            #项目开发
-          </a>
-        
-          <a href="/tags/%E7%AE%97%E6%B3%95/" class="widget-tag-item" style="font-size: 0.9199999999999999rem">
-            #算法
-          </a>
-        
-          <a href="/tags/%E7%94%9F%E6%B4%BB/" class="widget-tag-item" style="font-size: 0.8628571428571429rem">
-            #生活
-          </a>
-        
-          <a href="/tags/Language-Philosophy/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
-            #Language Philosophy
-          </a>
-        
-          <a href="/tags/Tutorial/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
-            #Tutorial
-          </a>
-        
-          <a href="/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%88%86%E4%BA%AB/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
-            #工作流分享
-          </a>
-        
-          <a href="/tags/%E6%8A%80%E6%9C%AF%E5%AD%A6%E4%B9%A0/" class="widget-tag-item" style="font-size: 0.7771428571428571rem">
-            #技术学习
-          </a>
-        
-          <a href="/tags/%E8%AF%BE%E7%A8%8B%E8%87%AA%E5%AD%A6/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
-            #课程自学
-          </a>
-        
-          <a href="/tags/%E6%8A%80%E6%9C%AF%E8%A7%A3%E6%9E%90/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
-            #技术解析
-          </a>
-        
-          <a href="/tags/%E5%85%AB%E8%82%A1/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
-            #八股
-          </a>
-        
-      </div>
-    </div>
-    
-
-    <!-- 6. 归档 -->
-    <div class="widget-card widget-archives">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-calendar-days"></i> 归档
-      </h4>
-      <ul class="widget-list">
-        
-        
-        
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 11 月</span>
-              <span class="widget-archive-count">4 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 10 月</span>
-              <span class="widget-archive-count">2 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 09 月</span>
-              <span class="widget-archive-count">1 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 08 月</span>
-              <span class="widget-archive-count">5 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 07 月</span>
-              <span class="widget-archive-count">5 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 06 月</span>
-              <span class="widget-archive-count">10 篇</span>
-            </a>
-          </li>
-        
-      </ul>
-      <a href="/archives" class="widget-more-link">
-        查看全部归档 <i class="fa-solid fa-chevron-right"></i>
-      </a>
-    </div>
-
-    <!-- 7. 网站资讯 -->
-    <div class="widget-card widget-site-info">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-chart-pie"></i> 网站资讯
-      </h4>
-      <div class="widget-info-grid">
-        <div class="widget-info-item">
-          <span class="widget-info-value">42</span>
-          <span class="widget-info-label">文章</span>
-        </div>
-        <div class="widget-info-item">
-          <span class="widget-info-value">11</span>
-          <span class="widget-info-label">标签</span>
-        </div>
-        <div class="widget-info-item">
-          <span class="widget-info-value">18</span>
-          <span class="widget-info-label">分类</span>
-        </div>
-        <div class="widget-info-item">
-          <span class="widget-info-value widget-info-running" id="site-running-days">--</span>
-          <span class="widget-info-label">运行天数</span>
-        </div>
-      </div>
-      
-      <div class="widget-info-footer">
-        <span>最后更新：2026-11-25</span>
-      </div>
-      
-    </div>
-
-  </div>
-</div>
-
-<script>
-(function() {
-  'use strict';
-  var panel = document.getElementById('widget-panel');
-  if (!panel) return;
-  var isPostPage = Boolean(document.querySelector('.markdown-body'));
-  if (isPostPage) {
-    panel.remove();
-    return;
-  }
-
-  // 将 Widget 移入内容容器，作为 Flex 双栏的侧边栏
-  function placeWidget() {
-    var container = document.querySelector('.container.nopadding-x-md');
-    if (!container) return;
-
-    if (window.innerWidth >= 1200) {
-      // 大屏：移入容器末尾 → CSS Flex 并排
-      if (panel.parentNode !== container) {
-        container.appendChild(panel);
-      }
-      container.classList.add('has-widget');
-      panel.style.display = '';
-    } else {
-      // 小屏：放在主内容容器之后、页脚之前
-      container.classList.remove('has-widget');
-      if (panel.previousElementSibling !== container) {
-        container.insertAdjacentElement('afterend', panel);
-      }
-      panel.style.display = '';
-    }
-  }
-
-  // DOM 就绪后执行
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', placeWidget);
-  } else {
-    placeWidget();
-  }
-  window.addEventListener('resize', placeWidget, { passive: true });
-
-  // 计算网站运行天数
-  (function() {
-    var el = document.getElementById('site-running-days');
-    if (!el) return;
-    var firstPostDate = '2026-04-28';
-    if (!firstPostDate) { el.textContent = '--'; return; }
-    var start = new Date(firstPostDate);
-    var now = new Date();
-    var days = Math.floor((now - start) / (1000 * 60 * 60 * 24));
-    if (days >= 365) {
-      var years = Math.floor(days / 365);
-      var remain = days % 365;
-      el.textContent = years + '年' + (remain > 30 ? Math.floor(remain / 30) + '月' : '');
-    } else if (days >= 30) {
-      el.textContent = Math.floor(days / 30) + '月';
-    } else {
-      el.textContent = days + '天';
-    }
-  })();
-})();
-</script>
+  
 
 
   <noscript>

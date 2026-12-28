@@ -5,7 +5,10 @@
 
 
 
-<head><!-- hexo injector head_begin start --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><!-- hexo injector head_begin end -->
+<head>
+<link rel="preload" as="image" fetchpriority="high" href="/img/responsive/e82334b50bdc837d10a9-755-q90.webp">
+<link rel="preconnect" href="https://lib.baomitu.com">
+<!-- hexo injector head_begin start --><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"><!-- hexo injector head_begin end -->
   <meta charset="UTF-8">
 
   <link rel="apple-touch-icon" sizes="76x76" href="/img/site/apple-touch-icon.png">
@@ -308,7 +311,7 @@
   
 
 <div id="banner" class="banner" parallax=true
-     style="background: url('/img/posts/shared/imx6ull.png') no-repeat center center; background-size: cover;">
+     style="background: url('/img/responsive/e82334b50bdc837d10a9-755-q90.webp') no-repeat center center; background-size: cover;">
   <div class="full-bg-img">
     <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
       <div class="banner-text text-center fade-in-up">
@@ -399,11 +402,11 @@
                 <h2 id="概述"><a href="#概述" class="headerlink" title="概述"></a>概述</h2><blockquote>
 <p>EdgeGuard-6ULL RGB 5寸(分辨率 800 * 480)电容触摸屏，分别打通了显示和触摸的逻辑链路，可以捕获触摸点的坐标位置上报内核，并在 LCD 屏幕上刷新显示。后续考虑加入 qt UI 进行页面的切换。</p>
 </blockquote>
-<h2 id="一、RGB-5寸电容触摸屏"><a href="#一、RGB-5寸电容触摸屏" class="headerlink" title="一、RGB 5寸电容触摸屏"></a>一、RGB 5寸电容触摸屏</h2><h3 id="1-硬件相关"><a href="#1-硬件相关" class="headerlink" title="1.硬件相关"></a>1.硬件相关</h3><p><img src="/../img/posts/2026-05-20/01-pinout.png" srcset="/img/loading.gif" lazyload alt="引脚图"></p>
+<h2 id="一、RGB-5寸电容触摸屏"><a href="#一、RGB-5寸电容触摸屏" class="headerlink" title="一、RGB 5寸电容触摸屏"></a>一、RGB 5寸电容触摸屏</h2><h3 id="1-硬件相关"><a href="#1-硬件相关" class="headerlink" title="1.硬件相关"></a>1.硬件相关</h3><p><img decoding="async" src="/../img/posts/2026-05-20/01-pinout.png" srcset="/img/loading.gif" lazyload alt="引脚图"></p>
 <h3 id="2-显示链路"><a href="#2-显示链路" class="headerlink" title="2.显示链路"></a>2.显示链路</h3><p>24位数据流，<strong>LCD data 引脚和 LCD 相关控制引脚，背光引脚</strong>。PWM 子系统 + FrameBuffer(本质就是一块物理内存)。</p>
 <h4 id="a-显示原理"><a href="#a-显示原理" class="headerlink" title="(a).显示原理"></a>(a).显示原理</h4><p>用户往 FrameBuffer(&#x2F;dev&#x2F;fb0) 中写数据(mmap), LCD 控制器(eLCDIF)读取数据通过施加电压改变液晶的分子排列从而控制某一颜色的透光亮从而达到显相的目的, PWM 子系统调节背光控制屏幕的亮度。</p>
 <h4 id="b-设备树配置"><a href="#b-设备树配置" class="headerlink" title="(b).设备树配置"></a>(b).设备树配置</h4><figure class="highlight dts"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br><span class="line">53</span><br><span class="line">54</span><br><span class="line">55</span><br><span class="line">56</span><br><span class="line">57</span><br><span class="line">58</span><br><span class="line">59</span><br><span class="line">60</span><br><span class="line">61</span><br><span class="line">62</span><br><span class="line">63</span><br><span class="line">64</span><br><span class="line">65</span><br><span class="line">66</span><br><span class="line">67</span><br><span class="line">68</span><br><span class="line">69</span><br><span class="line">70</span><br><span class="line">71</span><br><span class="line">72</span><br><span class="line">73</span><br><span class="line">74</span><br><span class="line">75</span><br><span class="line">76</span><br><span class="line">77</span><br><span class="line">78</span><br><span class="line">79</span><br><span class="line">80</span><br><span class="line">81</span><br><span class="line">82</span><br><span class="line">83</span><br><span class="line">84</span><br><span class="line">85</span><br><span class="line">86</span><br><span class="line">87</span><br><span class="line">88</span><br><span class="line">89</span><br><span class="line">90</span><br><span class="line">91</span><br><span class="line">92</span><br><span class="line">93</span><br><span class="line">94</span><br><span class="line">95</span><br></pre></td><td class="code"><pre><code class="hljs dts"><span class="hljs-variable">&amp;iomxc</span><span class="hljs-punctuation">&#123;</span><br><span class="hljs-symbol">    pinctrl_pwm1:</span> <span class="hljs-title class_">pwm1grp</span> <span class="hljs-punctuation">&#123;</span><br>        <span class="hljs-attr">fsl,pins</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;</span><br><span class="hljs-params">              MX6UL_PAD_GPIO1_IO08__PWM1_OUT <span class="hljs-number">0x110b0</span></span><br><span class="hljs-params">        &gt;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-punctuation">&#125;;</span><br><span class="hljs-symbol">    pinctrl_lcdif_dat:</span> <span class="hljs-title class_">lcdifdatgrp</span> <span class="hljs-punctuation">&#123;</span><br>        <span class="hljs-attr">fsl,pins</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;</span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA00__LCDIF_DATA00  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA01__LCDIF_DATA01  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA02__LCDIF_DATA02  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA03__LCDIF_DATA03  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA04__LCDIF_DATA04  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA05__LCDIF_DATA05  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA06__LCDIF_DATA06  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA07__LCDIF_DATA07  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA08__LCDIF_DATA08  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA09__LCDIF_DATA09  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA10__LCDIF_DATA10  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA11__LCDIF_DATA11  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA12__LCDIF_DATA12  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA13__LCDIF_DATA13  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA14__LCDIF_DATA14  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA15__LCDIF_DATA15  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA16__LCDIF_DATA16  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA17__LCDIF_DATA17  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA18__LCDIF_DATA18  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA19__LCDIF_DATA19  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA20__LCDIF_DATA20  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA21__LCDIF_DATA21  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA22__LCDIF_DATA22  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_DATA23__LCDIF_DATA23  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">        &gt;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-punctuation">&#125;;</span><br><span class="hljs-symbol">	pinctrl_lcdif_ctrl:</span> <span class="hljs-title class_">lcdifctrlgrp</span> <span class="hljs-punctuation">&#123;</span><br>        <span class="hljs-attr">fsl,pins</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;</span><br><span class="hljs-params">            MX6UL_PAD_LCD_CLK__LCDIF_CLK        <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_ENABLE__LCDIF_ENABLE  <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_HSYNC__LCDIF_HSYNC    <span class="hljs-number">0x79</span></span><br><span class="hljs-params">            MX6UL_PAD_LCD_VSYNC__LCDIF_VSYNC    <span class="hljs-number">0x79</span></span><br><span class="hljs-params">        &gt;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-punctuation">&#125;;</span><br><span class="hljs-punctuation">&#125;</span><br><br><span class="hljs-variable">&amp;pwm1</span> <span class="hljs-punctuation">&#123;</span><br>    <span class="hljs-attr">pinctrl-names</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;default&quot;</span><span class="hljs-punctuation">;</span><br>    pinctrl<span class="hljs-number">-0</span> = <span class="hljs-params">&lt;<span class="hljs-variable">&amp;pinctrl_pwm1</span>&gt;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-attr">status</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;okay&quot;</span><span class="hljs-punctuation">;</span><br><span class="hljs-punctuation">&#125;;</span><br><br><span class="hljs-variable">&amp;lcdif</span> <span class="hljs-punctuation">&#123;</span><br>    <span class="hljs-attr">pinctrl-names</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;default&quot;</span><span class="hljs-punctuation">;</span><br>    pinctrl<span class="hljs-number">-0</span> = <span class="hljs-params">&lt;<span class="hljs-variable">&amp;pinctrl_lcdif_dat</span></span><br><span class="hljs-params">                 <span class="hljs-variable">&amp;pinctrl_lcdif_ctrl</span>&gt;</span><span class="hljs-punctuation">;</span><br><br>    <span class="hljs-attr">display</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-variable">&amp;display0</span>&gt;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-attr">status</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;okay&quot;</span><span class="hljs-punctuation">;</span><br><span class="hljs-symbol"></span><br><span class="hljs-symbol">    display0:</span> <span class="hljs-title class_">display</span> <span class="hljs-punctuation">&#123;</span><br>        <span class="hljs-attr">bits-per-pixel</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">32</span>&gt;</span><span class="hljs-punctuation">;</span><br>        <span class="hljs-attr">bus-width</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">24</span>&gt;</span><span class="hljs-punctuation">;</span><br><br>        <span class="hljs-title class_">display-timings</span> <span class="hljs-punctuation">&#123;</span><br>            <span class="hljs-attr">native-mode</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-variable">&amp;timing0</span>&gt;</span><span class="hljs-punctuation">;</span><br><span class="hljs-symbol"></span><br><span class="hljs-symbol">            timing0:</span> <span class="hljs-title class_">timing0</span> <span class="hljs-punctuation">&#123;</span><br>                <span class="hljs-attr">clock-frequency</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">33000000</span>&gt;</span><span class="hljs-punctuation">;</span><br><br>                <span class="hljs-attr">hactive</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">800</span>&gt;</span><span class="hljs-punctuation">;</span><br>                <span class="hljs-attr">vactive</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">480</span>&gt;</span><span class="hljs-punctuation">;</span><br><br>                <span class="hljs-attr">hfront-porch</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">40</span>&gt;</span><span class="hljs-punctuation">;</span><br>                <span class="hljs-attr">hback-porch</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">88</span>&gt;</span><span class="hljs-punctuation">;</span><br>                <span class="hljs-attr">hsync-len</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">48</span>&gt;</span><span class="hljs-punctuation">;</span><br><br>                <span class="hljs-attr">vfront-porch</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">13</span>&gt;</span><span class="hljs-punctuation">;</span><br>                <span class="hljs-attr">vback-porch</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">32</span>&gt;</span><span class="hljs-punctuation">;</span><br>                <span class="hljs-attr">vsync-len</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">3</span>&gt;</span><span class="hljs-punctuation">;</span><br><br>                <span class="hljs-attr">hsync-active</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">0</span>&gt;</span><span class="hljs-punctuation">;</span><br>                <span class="hljs-attr">vsync-active</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">0</span>&gt;</span><span class="hljs-punctuation">;</span><br>                <span class="hljs-attr">de-active</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">1</span>&gt;</span><span class="hljs-punctuation">;</span><br>                <span class="hljs-attr">pixelclk-active</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">0</span>&gt;</span><span class="hljs-punctuation">;</span><br>            <span class="hljs-punctuation">&#125;;</span><br>        <span class="hljs-punctuation">&#125;;</span><br>    <span class="hljs-punctuation">&#125;;</span><br><span class="hljs-punctuation">&#125;;</span><br><br>backlight<span class="hljs-punctuation">&#123;</span><br>		<span class="hljs-attr">compatible</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;pwm-backlight&quot;</span><span class="hljs-punctuation">;</span><br>		<span class="hljs-attr">pwms</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-variable">&amp;pwm1</span> <span class="hljs-number">0</span> <span class="hljs-number">5000000</span>&gt;</span><span class="hljs-punctuation">;</span><br>		<span class="hljs-attr">brightness-levels</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">0</span> <span class="hljs-number">4</span> <span class="hljs-number">8</span> <span class="hljs-number">16</span> <span class="hljs-number">32</span> <span class="hljs-number">64</span> <span class="hljs-number">128</span> <span class="hljs-number">255</span>&gt;</span><span class="hljs-punctuation">;</span><br>		<span class="hljs-attr">default-brightness-level</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;<span class="hljs-number">6</span>&gt;</span><span class="hljs-punctuation">;</span><br>		<span class="hljs-attr">status</span> <span class="hljs-operator">=</span> <span class="hljs-string">&quot;okay&quot;</span><span class="hljs-punctuation">;</span><br>	<span class="hljs-punctuation">&#125;;</span><br></code></pre></td></tr></table></figure>
-<h3 id="3-触摸链路"><a href="#3-触摸链路" class="headerlink" title="3.触摸链路"></a>3.触摸链路</h3><p>触摸芯片 GT9157, I2C 地址 0x14。<strong>I2C 数据和时钟引脚，中断和复位引脚</strong>。I2C 子系统计算坐标 + Input 子系统上报坐标事件。<br>IRQ : GPIO5_IO09 &#x2F; RST : GPIO3_IO04<br><img src="/../img/posts/2026-05-20/02-gt9157-function.png" srcset="/img/loading.gif" lazyload alt="GT9157 芯片功能"></p>
+<h3 id="3-触摸链路"><a href="#3-触摸链路" class="headerlink" title="3.触摸链路"></a>3.触摸链路</h3><p>触摸芯片 GT9157, I2C 地址 0x14。<strong>I2C 数据和时钟引脚，中断和复位引脚</strong>。I2C 子系统计算坐标 + Input 子系统上报坐标事件。<br>IRQ : GPIO5_IO09 &#x2F; RST : GPIO3_IO04<br><img decoding="async" src="/../img/posts/2026-05-20/02-gt9157-function.png" srcset="/img/loading.gif" lazyload alt="GT9157 芯片功能"></p>
 <h4 id="a-触摸原理"><a href="#a-触摸原理" class="headerlink" title="(a).触摸原理"></a>(a).触摸原理</h4><p>I2C 获取触摸点的坐标信息，通过中断引脚进入中断上下文。在中断上下文中上报坐标事件，用户从 &#x2F;dev&#x2F;input&#x2F;event1 中获取具体的坐标信息。</p>
 <h4 id="b-设备树配置-1"><a href="#b-设备树配置-1" class="headerlink" title="(b).设备树配置"></a>(b).设备树配置</h4><figure class="highlight dts"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><code class="hljs dts"><span class="hljs-variable">&amp;iomuxc</span><span class="hljs-punctuation">&#123;</span><br><span class="hljs-symbol">    pinctrl_i2c1:</span> <span class="hljs-title class_">i2c1grp</span> <span class="hljs-punctuation">&#123;</span><br>		<span class="hljs-attr">fsl,pins</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;</span><br><span class="hljs-params">			MX6UL_PAD_UART4_TX_DATA__I2C1_SCL  <span class="hljs-number">0x4001b8b0</span></span><br><span class="hljs-params">			MX6UL_PAD_UART4_RX_DATA__I2C1_SDA  <span class="hljs-number">0x4001b8b0</span></span><br><span class="hljs-params">		&gt;</span><span class="hljs-punctuation">;</span><br>	<span class="hljs-punctuation">&#125;;</span><br><span class="hljs-symbol">    pinctrl_gt9157_rst:</span> <span class="hljs-title class_">gt9157rstgrp</span> <span class="hljs-punctuation">&#123;</span><br>        <span class="hljs-attr">fsl,pins</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;</span><br><span class="hljs-params">            MX6UL_PAD_LCD_RESET__GPIO3_IO04 <span class="hljs-number">0x10b0</span></span><br><span class="hljs-params">        &gt;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-punctuation">&#125;;</span><br><span class="hljs-punctuation">&#125;</span><br><span class="hljs-variable">&amp;iomuxc_snvs</span><span class="hljs-punctuation">&#123;</span><br><span class="hljs-symbol">    pinctrl_gt9157_irq:</span> <span class="hljs-title class_">gt9157irqgrp</span> <span class="hljs-punctuation">&#123;</span><br>        <span class="hljs-attr">fsl,pins</span> <span class="hljs-operator">=</span> <span class="hljs-params">&lt;</span><br><span class="hljs-params">            MX6ULL_PAD_SNVS_TAMPER9__GPIO5_IO09 <span class="hljs-number">0x1b0b0</span></span><br><span class="hljs-params">        &gt;</span><span class="hljs-punctuation">;</span><br>    <span class="hljs-punctuation">&#125;;</span><br><span class="hljs-punctuation">&#125;</span><br></code></pre></td></tr></table></figure>
 <h3 id="4-实验结果"><a href="#4-实验结果" class="headerlink" title="4.实验结果"></a>4.实验结果</h3><video controls preload="metadata" style="width:100%; max-width:900px; border-radius:12px;" title="电容触摸屏触摸和显示测试">
@@ -612,7 +615,7 @@
 
       <div class="widget-profile-stats">
         <a href="/archives" class="widget-stat-item">
-          <span class="widget-stat-num">42</span>
+          <span class="widget-stat-num">43</span>
           <span class="widget-stat-label">文章</span>
         </a>
         <span class="widget-stat-divider"></span>
@@ -622,7 +625,7 @@
         </a>
         <span class="widget-stat-divider"></span>
         <a href="/categories" class="widget-stat-item">
-          <span class="widget-stat-num">18</span>
+          <span class="widget-stat-num">19</span>
           <span class="widget-stat-label">分类</span>
         </a>
       </div>
@@ -672,11 +675,28 @@
         
         
           <li>
+            <a href="/2026/12/28/%E5%86%85%E6%A0%B8%E5%AD%A6%E4%B9%A0-DMA-IOMMU/" title="内核学习- DMA &amp;&amp; IOMMU" class="widget-recent-link">
+              
+              <span class="widget-recent-cover">
+                
+                  <span class="widget-recent-cover-placeholder">
+                    <i class="fa-solid fa-file-lines"></i>
+                  </span>
+                
+              </span>
+              <span class="widget-recent-info">
+                <span class="widget-post-title">内核学习- DMA &amp;&amp; IOMMU</span>
+                <span class="widget-post-date">12-28</span>
+              </span>
+            </a>
+          </li>
+        
+          <li>
             <a href="/2026/11/25/%E9%95%9C%E5%83%8F%E6%9E%84%E5%BB%BA%E4%B8%8E%E9%83%A8%E5%B1%9E/" title="镜像构建与部属" class="widget-recent-link">
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-11-20/cover1.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/0f1e0b75e5f34a0f5209-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -691,7 +711,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-11-20/0.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/12948571a469ba16a2c6-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -706,7 +726,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-11-20/cover.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/070f741fe2fcedfc5bc6-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -721,7 +741,7 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-11-20/cover3.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/fd1a18ce0f47f17e64ca-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
@@ -736,27 +756,12 @@
               
               <span class="widget-recent-cover">
                 
-                  <img src="/img/posts/2026-10-28/0.png" alt="" loading="lazy" />
+                  <img src="/img/responsive/c55623819db9706fd347-160-q82.webp" decoding="async" alt="" loading="lazy" />
                 
               </span>
               <span class="widget-recent-info">
                 <span class="widget-post-title">网络共享ssh开发板 + vnc 远程桌面</span>
                 <span class="widget-post-date">10-28</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/10/14/Linux-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/" title="Linux 常用命令" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover2.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">Linux 常用命令</span>
-                <span class="widget-post-date">10-14</span>
               </span>
             </a>
           </li>
@@ -1069,465 +1074,7 @@
 <script  src="/js/boot.js" ></script>
 
 
-  <!--
-  首页右侧 Widget 信息面板
-  嵌入页面内部，随页面一起滚动
-  仅在大屏非文章页显示
-
-  卡片顺序:
-    1. 博主信息
-    2. 公告 (编辑公告文字请修改下方 ANNOUNCEMENT 变量)
-    3. 最新文章
-    4. 分类
-    5. 标签云
-    6. 归档
-    7. 网站资讯
-
-  头像/名称/简介/社交链接: 修改 _config.fluid.yml 中 about 段落
--->
-
-<div class="widget-panel" id="widget-panel">
-  <div class="widget-panel-inner">
-
-    <!-- 1. 博主信息卡片 -->
-    <div class="widget-card widget-profile">
-      <span class="widget-avatar-shell">
-        <img
-          class="widget-avatar"
-          src="/img/site/avatar.png"
-          alt="avatar"
-          onerror="this.style.display='none'"
-        />
-      </span>
-      <div class="widget-profile-info">
-        <p class="widget-name">RickyDuran</p>
-        <p class="widget-bio">To know yourself.</p>
-      </div>
-
-      <!-- 文章 / 标签 / 分类 统计 -->
-      <div class="widget-profile-stats">
-        <a href="/archives" class="widget-stat-item">
-          <span class="widget-stat-num">42</span>
-          <span class="widget-stat-label">文章</span>
-        </a>
-        <span class="widget-stat-divider"></span>
-        <a href="/tags" class="widget-stat-item">
-          <span class="widget-stat-num">11</span>
-          <span class="widget-stat-label">标签</span>
-        </a>
-        <span class="widget-stat-divider"></span>
-        <a href="/categories" class="widget-stat-item">
-          <span class="widget-stat-num">18</span>
-          <span class="widget-stat-label">分类</span>
-        </a>
-      </div>
-
-      <!-- Follow Me 按钮 -->
-      <a href="https://github.com/RickyDuran-zh" target="_blank" rel="noopener" class="widget-follow-btn">
-        <i class="fa-brands fa-github"></i> Follow Me
-      </a>
-
-      
-      <div class="widget-social">
-        
-          
-            <a href="https://github.com/RickyDuran-zh" title="GitHub" target="_blank" rel="noopener" class="widget-social-link">
-              <i class="fa-brands fa-github"></i>
-            </a>
-          
-        
-      </div>
-      
-    </div>
-
-    <!-- 2. 公告 -->
-    <div class="widget-card widget-announcement">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-bullhorn widget-announce-icon" aria-hidden="true"></i> 公告
-      </h4>
-      <div class="widget-announcement-text">
-        转码 or 读博 or 出道？不定期碎碎念 (`・ω・´)
-      </div>
-    </div>
-
-    <!-- 3. 最新文章 -->
-    <div class="widget-card widget-recent-posts">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-newspaper"></i> 最新文章
-      </h4>
-      <ul class="widget-list widget-recent-list">
-        
-        
-          <li>
-            <a href="/2026/11/25/%E9%95%9C%E5%83%8F%E6%9E%84%E5%BB%BA%E4%B8%8E%E9%83%A8%E5%B1%9E/" title="镜像构建与部属" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover1.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">镜像构建与部属</span>
-                <span class="widget-post-date">11-25</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/11/20/System-Call-mmap/" title="System Call: mmap" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/0.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">System Call: mmap</span>
-                <span class="widget-post-date">11-20</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/11/20/MCU-RTOS%20%E5%AD%A6%E4%B9%A0/" title="MCU + RTOS 学习" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">MCU + RTOS 学习</span>
-                <span class="widget-post-date">11-20</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/11/07/%E5%86%85%E6%A0%B8%E6%9C%BA%E5%88%B6%E8%A7%A3%E6%9E%90-%E9%94%81/" title="内核机制解析-锁" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover3.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">内核机制解析-锁</span>
-                <span class="widget-post-date">11-07</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/10/28/%E7%BD%91%E7%BB%9C%E5%85%B1%E4%BA%ABssh%E5%BC%80%E5%8F%91%E6%9D%BF/" title="网络共享ssh开发板 + vnc 远程桌面" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-10-28/0.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">网络共享ssh开发板 + vnc 远程桌面</span>
-                <span class="widget-post-date">10-28</span>
-              </span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/2026/10/14/Linux-%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4/" title="Linux 常用命令" class="widget-recent-link">
-              
-              <span class="widget-recent-cover">
-                
-                  <img src="/img/posts/2026-11-20/cover2.png" alt="" loading="lazy" />
-                
-              </span>
-              <span class="widget-recent-info">
-                <span class="widget-post-title">Linux 常用命令</span>
-                <span class="widget-post-date">10-14</span>
-              </span>
-            </a>
-          </li>
-        
-      </ul>
-    </div>
-
-    <!-- 4. 分类 -->
-    
-    <div class="widget-card widget-categories">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-folder-open"></i> 分类
-      </h4>
-      <ul class="widget-list">
-        
-          <li>
-            <a href="/categories/IMX6ULL/">
-              <span class="widget-cat-name">IMX6ULL</span>
-              <span class="widget-cat-count">11</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/%E5%88%B7%E9%A2%98/">
-              <span class="widget-cat-name">刷题</span>
-              <span class="widget-cat-count">7</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/%E9%9A%8F%E7%AC%94/">
-              <span class="widget-cat-name">随笔</span>
-              <span class="widget-cat-count">5</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/Linux/">
-              <span class="widget-cat-name">Linux</span>
-              <span class="widget-cat-count">4</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/RK3588S2/">
-              <span class="widget-cat-name">RK3588S2</span>
-              <span class="widget-cat-count">4</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/CPP/">
-              <span class="widget-cat-name">CPP</span>
-              <span class="widget-cat-count">3</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/Tools/">
-              <span class="widget-cat-name">Tools</span>
-              <span class="widget-cat-count">2</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/categories/Kernel/">
-              <span class="widget-cat-name">Kernel</span>
-              <span class="widget-cat-count">2</span>
-            </a>
-          </li>
-        
-      </ul>
-    </div>
-    
-
-    <!-- 5. 标签云（迷你版） -->
-    
-    <div class="widget-card widget-tags">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-hashtag"></i> 标签
-      </h4>
-      <div class="widget-tag-cloud">
-        
-          <a href="/tags/%E6%8A%80%E6%9C%AF/" class="widget-tag-item" style="font-size: 1.262857142857143rem">
-            #技术
-          </a>
-        
-          <a href="/tags/%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91/" class="widget-tag-item" style="font-size: 1.0057142857142858rem">
-            #项目开发
-          </a>
-        
-          <a href="/tags/%E7%AE%97%E6%B3%95/" class="widget-tag-item" style="font-size: 0.9199999999999999rem">
-            #算法
-          </a>
-        
-          <a href="/tags/%E7%94%9F%E6%B4%BB/" class="widget-tag-item" style="font-size: 0.8628571428571429rem">
-            #生活
-          </a>
-        
-          <a href="/tags/Language-Philosophy/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
-            #Language Philosophy
-          </a>
-        
-          <a href="/tags/Tutorial/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
-            #Tutorial
-          </a>
-        
-          <a href="/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81%E5%88%86%E4%BA%AB/" class="widget-tag-item" style="font-size: 0.8057142857142857rem">
-            #工作流分享
-          </a>
-        
-          <a href="/tags/%E6%8A%80%E6%9C%AF%E5%AD%A6%E4%B9%A0/" class="widget-tag-item" style="font-size: 0.7771428571428571rem">
-            #技术学习
-          </a>
-        
-          <a href="/tags/%E8%AF%BE%E7%A8%8B%E8%87%AA%E5%AD%A6/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
-            #课程自学
-          </a>
-        
-          <a href="/tags/%E6%8A%80%E6%9C%AF%E8%A7%A3%E6%9E%90/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
-            #技术解析
-          </a>
-        
-          <a href="/tags/%E5%85%AB%E8%82%A1/" class="widget-tag-item" style="font-size: 0.7485714285714286rem">
-            #八股
-          </a>
-        
-      </div>
-    </div>
-    
-
-    <!-- 6. 归档 -->
-    <div class="widget-card widget-archives">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-calendar-days"></i> 归档
-      </h4>
-      <ul class="widget-list">
-        
-        
-        
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 11 月</span>
-              <span class="widget-archive-count">4 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 10 月</span>
-              <span class="widget-archive-count">2 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 09 月</span>
-              <span class="widget-archive-count">1 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 08 月</span>
-              <span class="widget-archive-count">5 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 07 月</span>
-              <span class="widget-archive-count">5 篇</span>
-            </a>
-          </li>
-        
-          <li>
-            <a href="/archives">
-              <span class="widget-archive-month">2026 年 06 月</span>
-              <span class="widget-archive-count">10 篇</span>
-            </a>
-          </li>
-        
-      </ul>
-      <a href="/archives" class="widget-more-link">
-        查看全部归档 <i class="fa-solid fa-chevron-right"></i>
-      </a>
-    </div>
-
-    <!-- 7. 网站资讯 -->
-    <div class="widget-card widget-site-info">
-      <h4 class="widget-title">
-        <i class="fa-solid fa-chart-pie"></i> 网站资讯
-      </h4>
-      <div class="widget-info-grid">
-        <div class="widget-info-item">
-          <span class="widget-info-value">42</span>
-          <span class="widget-info-label">文章</span>
-        </div>
-        <div class="widget-info-item">
-          <span class="widget-info-value">11</span>
-          <span class="widget-info-label">标签</span>
-        </div>
-        <div class="widget-info-item">
-          <span class="widget-info-value">18</span>
-          <span class="widget-info-label">分类</span>
-        </div>
-        <div class="widget-info-item">
-          <span class="widget-info-value widget-info-running" id="site-running-days">--</span>
-          <span class="widget-info-label">运行天数</span>
-        </div>
-      </div>
-      
-      <div class="widget-info-footer">
-        <span>最后更新：2026-11-25</span>
-      </div>
-      
-    </div>
-
-  </div>
-</div>
-
-<script>
-(function() {
-  'use strict';
-  var panel = document.getElementById('widget-panel');
-  if (!panel) return;
-  var isPostPage = Boolean(document.querySelector('.markdown-body'));
-  if (isPostPage) {
-    panel.remove();
-    return;
-  }
-
-  // 将 Widget 移入内容容器，作为 Flex 双栏的侧边栏
-  function placeWidget() {
-    var container = document.querySelector('.container.nopadding-x-md');
-    if (!container) return;
-
-    if (window.innerWidth >= 1200) {
-      // 大屏：移入容器末尾 → CSS Flex 并排
-      if (panel.parentNode !== container) {
-        container.appendChild(panel);
-      }
-      container.classList.add('has-widget');
-      panel.style.display = '';
-    } else {
-      // 小屏：放在主内容容器之后、页脚之前
-      container.classList.remove('has-widget');
-      if (panel.previousElementSibling !== container) {
-        container.insertAdjacentElement('afterend', panel);
-      }
-      panel.style.display = '';
-    }
-  }
-
-  // DOM 就绪后执行
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', placeWidget);
-  } else {
-    placeWidget();
-  }
-  window.addEventListener('resize', placeWidget, { passive: true });
-
-  // 计算网站运行天数
-  (function() {
-    var el = document.getElementById('site-running-days');
-    if (!el) return;
-    var firstPostDate = '2026-04-28';
-    if (!firstPostDate) { el.textContent = '--'; return; }
-    var start = new Date(firstPostDate);
-    var now = new Date();
-    var days = Math.floor((now - start) / (1000 * 60 * 60 * 24));
-    if (days >= 365) {
-      var years = Math.floor(days / 365);
-      var remain = days % 365;
-      el.textContent = years + '年' + (remain > 30 ? Math.floor(remain / 30) + '月' : '');
-    } else if (days >= 30) {
-      el.textContent = Math.floor(days / 30) + '月';
-    } else {
-      el.textContent = days + '天';
-    }
-  })();
-})();
-</script>
+  
 
 
   <noscript>
